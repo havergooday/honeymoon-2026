@@ -107,6 +107,16 @@
     background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; font-size: 0.95rem;
   }
   .today-link.show { display: inline-block; }
+  .hero-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .hero-links .today-link { margin-top: 0; }
+  .sights-link {
+    display: inline-block; padding: 10px 16px; border-radius: 999px; text-decoration: none;
+    font-weight: 600; font-size: 0.95rem; border: 2px solid var(--ink); color: var(--ink); background: var(--card);
+  }
+  .sights-more {
+    display: inline-block; margin-top: 12px; padding: 8px 14px; border-radius: 8px; text-decoration: none;
+    font-weight: 700; font-size: 0.92rem; color: #fff; background: var(--c);
+  }
 
   /* ---------- Sections ---------- */
   section.block { padding: 36px 0 8px; }
@@ -297,7 +307,7 @@
   }
   @media print {
     body { background: #fff; font-size: 12px; }
-    .today-link, .route, button.show-big:not(.phrase), dialog.big { display: none; }
+    .today-link, .sights-link, .sights-more, .route, button.show-big:not(.phrase), dialog.big { display: none; }
     details.sights { break-inside: avoid; }
     details.more { border: 0; }
     details.more > summary::before { content: ""; }
@@ -322,7 +332,10 @@
     </ol>
   </nav>
 
-  <a class="today-link" id="todayLink" href="#">오늘 일정 보기</a>
+  <div class="hero-links">
+    <a class="today-link" id="todayLink" href="#">오늘 일정 보기</a>
+    <a class="sights-link" href="sights.html">가볼 만한 곳 사진으로 보기</a>
+  </div>
 </header>
 
 <main class="wrap">
@@ -389,20 +402,21 @@
           <p class="note">자유 시간: 12/28 저녁, 12/29(스냅 촬영 외), 12/30 투어 후, 12/31 종일, 1/1 오전</p>
           <img src="img/sights-paris.jpg" width="600" height="440" loading="lazy" alt="파리 가볼 만한 곳 번호 지도">
           <ol class="sg">
-          <li><span class="sg-n">1</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Basilique+du+Sacr%C3%A9-C%C5%93ur%2C+Paris" target="_blank" rel="noopener"><strong>사크레쾨르 대성당</strong></a><span class="sg-tag">숙소에서 걸어갈 수 있어요</span><span class="sg-d">몽마르트르 언덕 꼭대기의 하얀 성당. 계단 앞에서 파리 시내가 내려다보입니다.</span></span></li>
-          <li><span class="sg-n">2</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Palais+Garnier%2C+Paris" target="_blank" rel="noopener"><strong>오페라 가르니에, 갤러리 라파예트</strong></a><span class="sg-tag">숙소에서 약 1km</span><span class="sg-d">화려한 오페라 극장과 유리 돔 백화점이 길 하나 사이에 있습니다.</span></span></li>
-          <li><span class="sg-n">3</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+du+Louvre%2C+Paris" target="_blank" rel="noopener"><strong>루브르 박물관</strong></a><span class="sg-tag">12/30 가이드 투어</span><span class="sg-d">모나리자가 있는 세계 최대급 박물관. 화요일 휴관.</span></span></li>
-          <li><span class="sg-n">4</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+d%27Orsay%2C+Paris" target="_blank" rel="noopener"><strong>오르세 미술관</strong></a><span class="sg-d">옛 기차역을 고친 인상파 미술관. 월요일 휴관.</span></span></li>
-          <li><span class="sg-n">5</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Cath%C3%A9drale+Notre-Dame+de+Paris%2C+Paris" target="_blank" rel="noopener"><strong>노트르담 대성당</strong></a><span class="sg-tag">12/30 투어 코스</span><span class="sg-d">2024년 12월 다시 문을 연 대성당. 입장 무료이고 줄이 길 수 있습니다.</span></span></li>
-          <li><span class="sg-n">6</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Sainte-Chapelle%2C+Paris" target="_blank" rel="noopener"><strong>생트샤펠</strong></a><span class="sg-d">벽 전체가 스테인드글라스인 작은 성당. 노트르담에서 걸어서 5분.</span></span></li>
-          <li><span class="sg-n">7</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Centre+Pompidou%2C+Paris" target="_blank" rel="noopener"><strong>퐁피두 센터</strong></a><span class="sg-d">2025년 9월부터 2030년까지 공사로 문을 닫았습니다. 지나가며 외관만 볼 수 있어요.</span></span></li>
-          <li><span class="sg-n">8</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Place+des+Vosges%2C+Paris" target="_blank" rel="noopener"><strong>마레 지구, 보주 광장</strong></a><span class="sg-d">파리에서 가장 오래된 광장과 골목 상점·카페가 모인 동네.</span></span></li>
-          <li><span class="sg-n">9</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+des+Invalides%2C+Paris" target="_blank" rel="noopener"><strong>앵발리드</strong></a><span class="sg-d">금색 돔 아래 나폴레옹 묘가 있는 군사 박물관.</span></span></li>
-          <li><span class="sg-n">10</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Arc+de+Triomphe%2C+Paris" target="_blank" rel="noopener"><strong>개선문, 샹젤리제 거리</strong></a><span class="sg-tag">12/30 투어 코스</span><span class="sg-d">개선문 위 전망대에서 방사형 거리가 한눈에 보입니다.</span></span></li>
-          <li><span class="sg-n">11</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Tour+Eiffel%2C+Paris" target="_blank" rel="noopener"><strong>에펠탑</strong></a><span class="sg-tag">12/29 스냅 촬영</span><span class="sg-d">전망대에 오르거나 아래 공원에서 올려다보기.</span></span></li>
-          <li><span class="sg-n">12</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Place+du+Trocad%C3%A9ro%2C+Paris" target="_blank" rel="noopener"><strong>트로카데로 광장</strong></a><span class="sg-tag">12/29 스냅 촬영</span><span class="sg-d">에펠탑을 정면으로 보는 전망 명소, 샤이오궁 앞.</span></span></li>
+          <li><span class="sg-n">1</span><span class="sg-b"><a href="sights.html#sacre-coeur"><strong>사크레쾨르 대성당</strong></a><span class="sg-tag">숙소에서 걸어갈 수 있어요</span><span class="sg-d">몽마르트르 언덕 꼭대기의 하얀 성당. 계단 앞에서 파리 시내가 내려다보입니다.</span></span></li>
+          <li><span class="sg-n">2</span><span class="sg-b"><a href="sights.html#garnier"><strong>오페라 가르니에, 갤러리 라파예트</strong></a><span class="sg-tag">숙소에서 약 1km</span><span class="sg-d">화려한 오페라 극장과 유리 돔 백화점이 길 하나 사이에 있습니다.</span></span></li>
+          <li><span class="sg-n">3</span><span class="sg-b"><a href="sights.html#louvre"><strong>루브르 박물관</strong></a><span class="sg-tag">12/30 가이드 투어</span><span class="sg-d">모나리자가 있는 세계 최대급 박물관. 화요일 휴관.</span></span></li>
+          <li><span class="sg-n">4</span><span class="sg-b"><a href="sights.html#orsay"><strong>오르세 미술관</strong></a><span class="sg-d">옛 기차역을 고친 인상파 미술관. 월요일 휴관.</span></span></li>
+          <li><span class="sg-n">5</span><span class="sg-b"><a href="sights.html#notre-dame"><strong>노트르담 대성당</strong></a><span class="sg-tag">12/30 투어 코스</span><span class="sg-d">2024년 12월 다시 문을 연 대성당. 입장 무료이고 줄이 길 수 있습니다.</span></span></li>
+          <li><span class="sg-n">6</span><span class="sg-b"><a href="sights.html#sainte-chapelle"><strong>생트샤펠</strong></a><span class="sg-d">벽 전체가 스테인드글라스인 작은 성당. 노트르담에서 걸어서 5분.</span></span></li>
+          <li><span class="sg-n">7</span><span class="sg-b"><a href="sights.html#pompidou"><strong>퐁피두 센터</strong></a><span class="sg-d">2025년 9월부터 2030년까지 공사로 문을 닫았습니다. 지나가며 외관만 볼 수 있어요.</span></span></li>
+          <li><span class="sg-n">8</span><span class="sg-b"><a href="sights.html#vosges"><strong>마레 지구, 보주 광장</strong></a><span class="sg-d">파리에서 가장 오래된 광장과 골목 상점·카페가 모인 동네.</span></span></li>
+          <li><span class="sg-n">9</span><span class="sg-b"><a href="sights.html#invalides"><strong>앵발리드</strong></a><span class="sg-d">금색 돔 아래 나폴레옹 묘가 있는 군사 박물관.</span></span></li>
+          <li><span class="sg-n">10</span><span class="sg-b"><a href="sights.html#arc"><strong>개선문, 샹젤리제 거리</strong></a><span class="sg-tag">12/30 투어 코스</span><span class="sg-d">개선문 위 전망대에서 방사형 거리가 한눈에 보입니다.</span></span></li>
+          <li><span class="sg-n">11</span><span class="sg-b"><a href="sights.html#eiffel"><strong>에펠탑</strong></a><span class="sg-tag">12/29 스냅 촬영</span><span class="sg-d">전망대에 오르거나 아래 공원에서 올려다보기.</span></span></li>
+          <li><span class="sg-n">12</span><span class="sg-b"><a href="sights.html#trocadero"><strong>트로카데로 광장</strong></a><span class="sg-tag">12/29 스냅 촬영</span><span class="sg-d">에펠탑을 정면으로 보는 전망 명소, 샤이오궁 앞.</span></span></li>
           </ol>
-          <p class="note">이름을 누르면 Google 지도가 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <p class="note">이름을 누르면 사진과 자세한 설명이 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <a class="sights-more" href="sights.html#paris">파리 명소 사진과 설명 보기</a>
         </div>
       </details>
     </div>
@@ -511,16 +525,17 @@
           <p class="note">자유 시간: 1/1 저녁, 1/2 투어 후 오후. 본섬 안은 걷거나 수상버스(바포레토)로 다닙니다.</p>
           <img src="img/sights-venezia.jpg" width="600" height="438" loading="lazy" alt="베네치아 가볼 만한 곳 번호 지도">
           <ol class="sg">
-          <li><span class="sg-n">1</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Venezia+Santa+Lucia%2C+Venezia" target="_blank" rel="noopener"><strong>산타루치아역</strong></a><span class="sg-tag">본섬 가는 길</span><span class="sg-d">본섬 입구 기차역. 숙소 앞 메스트레역에서 기차로 약 10분.</span></span></li>
-          <li><span class="sg-n">2</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Ca%27+d%27Oro%2C+Venezia" target="_blank" rel="noopener"><strong>카 도로</strong></a><span class="sg-d">대운하 옆 고딕 양식의 '황금의 집'.</span></span></li>
-          <li><span class="sg-n">3</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Ponte+di+Rialto%2C+Venezia" target="_blank" rel="noopener"><strong>리알토 다리</strong></a><span class="sg-tag">1/2 투어 코스</span><span class="sg-d">대운하를 건너는 가장 유명한 다리, 주변에 시장과 상점.</span></span></li>
-          <li><span class="sg-n">4</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Piazza+San+Marco%2C+Venezia" target="_blank" rel="noopener"><strong>산마르코 광장, 대성당</strong></a><span class="sg-tag">1/2 투어 코스</span><span class="sg-d">베네치아의 중심 광장과 금빛 모자이크 대성당.</span></span></li>
-          <li><span class="sg-n">5</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Palazzo+Ducale%2C+Venezia" target="_blank" rel="noopener"><strong>두칼레 궁전, 탄식의 다리</strong></a><span class="sg-tag">1/2 투어 코스</span><span class="sg-d">옛 총독 궁전과 감옥으로 이어지는 다리.</span></span></li>
-          <li><span class="sg-n">6</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+della+Salute%2C+Venezia" target="_blank" rel="noopener"><strong>산타 마리아 델라 살루테</strong></a><span class="sg-d">대운하 입구의 하얀 돔 성당.</span></span></li>
-          <li><span class="sg-n">7</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Peggy+Guggenheim+Collection%2C+Venezia" target="_blank" rel="noopener"><strong>페기 구겐하임 미술관</strong></a><span class="sg-d">대운하 옆 저택의 현대미술관. 화요일 휴관.</span></span></li>
-          <li><span class="sg-n">8</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Gallerie+dell%27Accademia+di+Venezia%2C+Venezia" target="_blank" rel="noopener"><strong>아카데미아 미술관</strong></a><span class="sg-d">베네치아 회화 미술관. 앞의 아카데미아 다리는 대운하 전망 명소.</span></span></li>
+          <li><span class="sg-n">1</span><span class="sg-b"><a href="sights.html#santa-lucia"><strong>산타루치아역</strong></a><span class="sg-tag">본섬 가는 길</span><span class="sg-d">본섬 입구 기차역. 숙소 앞 메스트레역에서 기차로 약 10분.</span></span></li>
+          <li><span class="sg-n">2</span><span class="sg-b"><a href="sights.html#ca-doro"><strong>카 도로</strong></a><span class="sg-d">대운하 옆 고딕 양식의 '황금의 집'.</span></span></li>
+          <li><span class="sg-n">3</span><span class="sg-b"><a href="sights.html#rialto"><strong>리알토 다리</strong></a><span class="sg-tag">1/2 투어 코스</span><span class="sg-d">대운하를 건너는 가장 유명한 다리, 주변에 시장과 상점.</span></span></li>
+          <li><span class="sg-n">4</span><span class="sg-b"><a href="sights.html#san-marco"><strong>산마르코 광장, 대성당</strong></a><span class="sg-tag">1/2 투어 코스</span><span class="sg-d">베네치아의 중심 광장과 금빛 모자이크 대성당.</span></span></li>
+          <li><span class="sg-n">5</span><span class="sg-b"><a href="sights.html#ducale"><strong>두칼레 궁전, 탄식의 다리</strong></a><span class="sg-tag">1/2 투어 코스</span><span class="sg-d">옛 총독 궁전과 감옥으로 이어지는 다리.</span></span></li>
+          <li><span class="sg-n">6</span><span class="sg-b"><a href="sights.html#salute"><strong>산타 마리아 델라 살루테</strong></a><span class="sg-d">대운하 입구의 하얀 돔 성당.</span></span></li>
+          <li><span class="sg-n">7</span><span class="sg-b"><a href="sights.html#guggenheim"><strong>페기 구겐하임 미술관</strong></a><span class="sg-d">대운하 옆 저택의 현대미술관. 화요일 휴관.</span></span></li>
+          <li><span class="sg-n">8</span><span class="sg-b"><a href="sights.html#accademia-ve"><strong>아카데미아 미술관</strong></a><span class="sg-d">베네치아 회화 미술관. 앞의 아카데미아 다리는 대운하 전망 명소.</span></span></li>
           </ol>
-          <p class="note">이름을 누르면 Google 지도가 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <p class="note">이름을 누르면 사진과 자세한 설명이 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <a class="sights-more" href="sights.html#venezia">베네치아 명소 사진과 설명 보기</a>
         </div>
       </details>
     </div>
@@ -587,18 +602,19 @@
           <p class="note">자유 시간: 1/3 오후, 1/4 종일, 1/5 낮. 1/4(월)에는 우피치·아카데미아·피티 궁전이 쉽니다.</p>
           <img src="img/sights-firenze.jpg" width="600" height="550" loading="lazy" alt="피렌체 가볼 만한 곳 번호 지도">
           <ol class="sg">
-          <li><span class="sg-n">1</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+Novella%2C+Firenze" target="_blank" rel="noopener"><strong>산타 마리아 노벨라 성당</strong></a><span class="sg-tag">숙소 근처</span><span class="sg-d">역 바로 앞의 성당.</span></span></li>
-          <li><span class="sg-n">2</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Mercato+Centrale+Firenze%2C+Firenze" target="_blank" rel="noopener"><strong>중앙시장</strong></a><span class="sg-tag">숙소 근처</span><span class="sg-d">1층은 식료품 시장, 2층은 푸드코트.</span></span></li>
-          <li><span class="sg-n">3</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Galleria+dell%27Accademia+di+Firenze%2C+Firenze" target="_blank" rel="noopener"><strong>아카데미아 미술관</strong></a><span class="sg-d">미켈란젤로의 다비드상. 월요일 휴관.</span></span></li>
-          <li><span class="sg-n">4</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Cattedrale+di+Santa+Maria+del+Fiore%2C+Firenze" target="_blank" rel="noopener"><strong>두오모, 세례당, 조토의 종탑</strong></a><span class="sg-d">피렌체의 상징인 붉은 돔. 돔과 종탑에 오르려면 예약이 필요합니다.</span></span></li>
-          <li><span class="sg-n">5</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Piazza+della+Signoria%2C+Firenze" target="_blank" rel="noopener"><strong>시뇨리아 광장, 베키오 궁전</strong></a><span class="sg-d">조각상이 늘어선 광장과 시청 궁전.</span></span></li>
-          <li><span class="sg-n">6</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Galleria+degli+Uffizi%2C+Firenze" target="_blank" rel="noopener"><strong>우피치 미술관</strong></a><span class="sg-tag">1/5 추천</span><span class="sg-d">르네상스 회화의 보물창고. 월요일 휴관이라 1/5(화)를 권합니다.</span></span></li>
-          <li><span class="sg-n">7</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Ponte+Vecchio%2C+Firenze" target="_blank" rel="noopener"><strong>베키오 다리</strong></a><span class="sg-d">다리 위에 금은방이 늘어선 오래된 다리.</span></span></li>
-          <li><span class="sg-n">8</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Palazzo+Pitti%2C+Firenze" target="_blank" rel="noopener"><strong>피티 궁전, 보볼리 정원</strong></a><span class="sg-d">메디치 가문의 궁전과 뒤편 정원. 월요일 휴관.</span></span></li>
-          <li><span class="sg-n">9</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Croce%2C+Firenze" target="_blank" rel="noopener"><strong>산타 크로체 성당</strong></a><span class="sg-d">미켈란젤로와 갈릴레이의 무덤이 있는 성당.</span></span></li>
-          <li><span class="sg-n">10</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Piazzale+Michelangelo%2C+Firenze" target="_blank" rel="noopener"><strong>미켈란젤로 광장</strong></a><span class="sg-tag">해 질 녘 추천</span><span class="sg-d">강 건너 언덕 위 전망대. 해 질 녘 피렌체 전경이 유명합니다.</span></span></li>
+          <li><span class="sg-n">1</span><span class="sg-b"><a href="sights.html#smn"><strong>산타 마리아 노벨라 성당</strong></a><span class="sg-tag">숙소 근처</span><span class="sg-d">역 바로 앞의 성당.</span></span></li>
+          <li><span class="sg-n">2</span><span class="sg-b"><a href="sights.html#mercato"><strong>중앙시장</strong></a><span class="sg-tag">숙소 근처</span><span class="sg-d">1층은 식료품 시장, 2층은 푸드코트.</span></span></li>
+          <li><span class="sg-n">3</span><span class="sg-b"><a href="sights.html#accademia-fi"><strong>아카데미아 미술관</strong></a><span class="sg-d">미켈란젤로의 다비드상. 월요일 휴관.</span></span></li>
+          <li><span class="sg-n">4</span><span class="sg-b"><a href="sights.html#duomo"><strong>두오모, 세례당, 조토의 종탑</strong></a><span class="sg-d">피렌체의 상징인 붉은 돔. 돔과 종탑에 오르려면 예약이 필요합니다.</span></span></li>
+          <li><span class="sg-n">5</span><span class="sg-b"><a href="sights.html#signoria"><strong>시뇨리아 광장, 베키오 궁전</strong></a><span class="sg-d">조각상이 늘어선 광장과 시청 궁전.</span></span></li>
+          <li><span class="sg-n">6</span><span class="sg-b"><a href="sights.html#uffizi"><strong>우피치 미술관</strong></a><span class="sg-tag">1/5 추천</span><span class="sg-d">르네상스 회화의 보물창고. 월요일 휴관이라 1/5(화)를 권합니다.</span></span></li>
+          <li><span class="sg-n">7</span><span class="sg-b"><a href="sights.html#ponte-vecchio"><strong>베키오 다리</strong></a><span class="sg-d">다리 위에 금은방이 늘어선 오래된 다리.</span></span></li>
+          <li><span class="sg-n">8</span><span class="sg-b"><a href="sights.html#pitti"><strong>피티 궁전, 보볼리 정원</strong></a><span class="sg-d">메디치 가문의 궁전과 뒤편 정원. 월요일 휴관.</span></span></li>
+          <li><span class="sg-n">9</span><span class="sg-b"><a href="sights.html#santa-croce"><strong>산타 크로체 성당</strong></a><span class="sg-d">미켈란젤로와 갈릴레이의 무덤이 있는 성당.</span></span></li>
+          <li><span class="sg-n">10</span><span class="sg-b"><a href="sights.html#michelangelo"><strong>미켈란젤로 광장</strong></a><span class="sg-tag">해 질 녘 추천</span><span class="sg-d">강 건너 언덕 위 전망대. 해 질 녘 피렌체 전경이 유명합니다.</span></span></li>
           </ol>
-          <p class="note">이름을 누르면 Google 지도가 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <p class="note">이름을 누르면 사진과 자세한 설명이 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <a class="sights-more" href="sights.html#firenze">피렌체 명소 사진과 설명 보기</a>
         </div>
       </details>
     </div>
@@ -650,20 +666,21 @@
           <p class="note">자유 시간: 1/5 저녁, 1/6 종일(이탈리아 공휴일, 바티칸 휴관), 1/7 투어 후, 1/8 오전</p>
           <img src="img/sights-roma.jpg" width="611" height="400" loading="lazy" alt="로마 가볼 만한 곳 번호 지도">
           <ol class="sg">
-          <li><span class="sg-n">1</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+Maggiore%2C+Roma" target="_blank" rel="noopener"><strong>산타 마리아 마조레 대성당</strong></a><span class="sg-tag">숙소에서 걸어서 약 5분</span><span class="sg-d">로마 4대 성당 중 하나.</span></span></li>
-          <li><span class="sg-n">2</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Colosseo%2C+Roma" target="_blank" rel="noopener"><strong>콜로세움</strong></a><span class="sg-tag">1/7 투어 코스(외관)</span><span class="sg-d">고대 원형 경기장. 내부 입장은 시간 지정 예약이 필요합니다.</span></span></li>
-          <li><span class="sg-n">3</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Foro+Romano%2C+Roma" target="_blank" rel="noopener"><strong>포로 로마노, 팔라티노 언덕</strong></a><span class="sg-tag">1/7 투어 코스(외관)</span><span class="sg-d">고대 로마의 중심가 유적. 콜로세움과 통합권.</span></span></li>
-          <li><span class="sg-n">4</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Bocca+della+Verit%C3%A0%2C+Roma" target="_blank" rel="noopener"><strong>진실의 입</strong></a><span class="sg-d">거짓말하면 손을 문다는 석판.</span></span></li>
-          <li><span class="sg-n">5</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Altare+della+Patria%2C+Roma" target="_blank" rel="noopener"><strong>비토리아노, 베네치아 광장</strong></a><span class="sg-d">하얀 대리석 기념관, 테라스에서 시내 전망.</span></span></li>
-          <li><span class="sg-n">6</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Fontana+di+Trevi%2C+Roma" target="_blank" rel="noopener"><strong>트레비 분수</strong></a><span class="sg-tag">1/7 투어 코스</span><span class="sg-d">동전을 던지는 분수. 분수 바로 앞 구역은 1인 €2(2026년 2월부터), 광장에서 보는 것은 무료.</span></span></li>
-          <li><span class="sg-n">7</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Piazza+di+Spagna%2C+Roma" target="_blank" rel="noopener"><strong>스페인 계단</strong></a><span class="sg-tag">1/7 투어 코스</span><span class="sg-d">계단 위 성당에서 내려다보는 풍경. 계단에 앉으면 벌금이 있습니다.</span></span></li>
-          <li><span class="sg-n">8</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Pantheon+Roma%2C+Roma" target="_blank" rel="noopener"><strong>판테온</strong></a><span class="sg-d">2천 년 된 돔 신전. 입장료 €7(2026년 7월부터).</span></span></li>
-          <li><span class="sg-n">9</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Piazza+Navona%2C+Roma" target="_blank" rel="noopener"><strong>나보나 광장</strong></a><span class="sg-d">분수 세 개가 있는 길쭉한 광장.</span></span></li>
-          <li><span class="sg-n">10</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Castel+Sant%27Angelo%2C+Roma" target="_blank" rel="noopener"><strong>산탄젤로 성</strong></a><span class="sg-d">테베레강 옆 원형 성채, 다리 위 천사상.</span></span></li>
-          <li><span class="sg-n">11</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Pietro%2C+Roma" target="_blank" rel="noopener"><strong>성 베드로 대성당, 바티칸 박물관</strong></a><span class="sg-tag">1/7 투어</span><span class="sg-d">바티칸 박물관은 일요일 휴관(마지막 일요일 제외), 1/6 휴관.</span></span></li>
-          <li><span class="sg-n">12</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&query=Trastevere%2C+Roma" target="_blank" rel="noopener"><strong>트라스테베레</strong></a><span class="sg-tag">저녁 추천</span><span class="sg-d">강 건너 골목 동네. 저녁 식사와 산책에 좋습니다.</span></span></li>
+          <li><span class="sg-n">1</span><span class="sg-b"><a href="sights.html#maggiore"><strong>산타 마리아 마조레 대성당</strong></a><span class="sg-tag">숙소에서 걸어서 약 5분</span><span class="sg-d">로마 4대 성당 중 하나.</span></span></li>
+          <li><span class="sg-n">2</span><span class="sg-b"><a href="sights.html#colosseo"><strong>콜로세움</strong></a><span class="sg-tag">1/7 투어 코스(외관)</span><span class="sg-d">고대 원형 경기장. 내부 입장은 시간 지정 예약이 필요합니다.</span></span></li>
+          <li><span class="sg-n">3</span><span class="sg-b"><a href="sights.html#foro"><strong>포로 로마노, 팔라티노 언덕</strong></a><span class="sg-tag">1/7 투어 코스(외관)</span><span class="sg-d">고대 로마의 중심가 유적. 콜로세움과 통합권.</span></span></li>
+          <li><span class="sg-n">4</span><span class="sg-b"><a href="sights.html#bocca"><strong>진실의 입</strong></a><span class="sg-d">거짓말하면 손을 문다는 석판.</span></span></li>
+          <li><span class="sg-n">5</span><span class="sg-b"><a href="sights.html#vittoriano"><strong>비토리아노, 베네치아 광장</strong></a><span class="sg-d">하얀 대리석 기념관, 테라스에서 시내 전망.</span></span></li>
+          <li><span class="sg-n">6</span><span class="sg-b"><a href="sights.html#trevi"><strong>트레비 분수</strong></a><span class="sg-tag">1/7 투어 코스</span><span class="sg-d">동전을 던지는 분수. 분수 바로 앞 구역은 1인 €2(2026년 2월부터), 광장에서 보는 것은 무료.</span></span></li>
+          <li><span class="sg-n">7</span><span class="sg-b"><a href="sights.html#spagna"><strong>스페인 계단</strong></a><span class="sg-tag">1/7 투어 코스</span><span class="sg-d">계단 위 성당에서 내려다보는 풍경. 계단에 앉으면 벌금이 있습니다.</span></span></li>
+          <li><span class="sg-n">8</span><span class="sg-b"><a href="sights.html#pantheon"><strong>판테온</strong></a><span class="sg-d">2천 년 된 돔 신전. 입장료 €7(2026년 7월부터).</span></span></li>
+          <li><span class="sg-n">9</span><span class="sg-b"><a href="sights.html#navona"><strong>나보나 광장</strong></a><span class="sg-d">분수 세 개가 있는 길쭉한 광장.</span></span></li>
+          <li><span class="sg-n">10</span><span class="sg-b"><a href="sights.html#santangelo"><strong>산탄젤로 성</strong></a><span class="sg-d">테베레강 옆 원형 성채, 다리 위 천사상.</span></span></li>
+          <li><span class="sg-n">11</span><span class="sg-b"><a href="sights.html#san-pietro"><strong>성 베드로 대성당, 바티칸 박물관</strong></a><span class="sg-tag">1/7 투어</span><span class="sg-d">바티칸 박물관은 일요일 휴관(마지막 일요일 제외), 1/6 휴관.</span></span></li>
+          <li><span class="sg-n">12</span><span class="sg-b"><a href="sights.html#trastevere"><strong>트라스테베레</strong></a><span class="sg-tag">저녁 추천</span><span class="sg-d">강 건너 골목 동네. 저녁 식사와 산책에 좋습니다.</span></span></li>
           </ol>
-          <p class="note">이름을 누르면 Google 지도가 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <p class="note">이름을 누르면 사진과 자세한 설명이 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+          <a class="sights-more" href="sights.html#roma">로마 명소 사진과 설명 보기</a>
         </div>
       </details>
     </div>

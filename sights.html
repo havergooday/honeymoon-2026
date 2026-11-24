@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#172033">
+<title>가볼 만한 곳 — 파리에서 로마까지</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/pretendard-subset.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Pretendard Variable"; src: url("fonts/pretendard-subset.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; src: url("fonts/noto-serif-kr-subset.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+  :root {
+    --paper: #F5F6F8; --card: #FFFFFF; --ink: #172033; --muted: #5D6678; --line: #DCE0E7;
+    --paris: #34508F; --venezia: #157F86; --firenze: #A0721A; --roma: #9E2F37;
+    --serif: "Noto Serif KR", "Apple SD Gothic Neo", serif;
+    --sans: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.65; word-break: keep-all; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--paris); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  .c-paris { --c: var(--paris); } .c-venezia { --c: var(--venezia); } .c-firenze { --c: var(--firenze); } .c-roma { --c: var(--roma); }
+
+  /* 상단 */
+  .top { padding: 20px 0 8px; }
+  .back { display: inline-block; font-size: 0.92rem; font-weight: 600; color: var(--muted); text-decoration: none; padding: 6px 0; }
+  .back:hover { color: var(--ink); text-decoration: underline; }
+  .top h1 { font-family: var(--serif); font-weight: 900; font-size: clamp(2.1rem, 7vw, 3.2rem); line-height: 1.15; letter-spacing: -0.02em; margin: 14px 0 8px; }
+  .top p { margin: 0; color: var(--muted); }
+
+  /* 도시 탭: 메인 페이지 경로 라인과 같은 모양 */
+  nav.tabs { position: sticky; top: 0; z-index: 5; background: rgba(245, 246, 248, 0.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); margin-top: 22px; }
+  nav.tabs ol { list-style: none; margin: 0 auto; padding: 14px 20px 10px; max-width: 980px; display: grid; grid-template-columns: repeat(4, 1fr); }
+  nav.tabs li { position: relative; }
+  nav.tabs li::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 4px; background: var(--c); opacity: 0.35; }
+  nav.tabs li:last-child::before { right: auto; width: 20px; }
+  nav.tabs a { position: relative; display: block; padding-top: 28px; text-decoration: none; }
+  nav.tabs a::before { content: ""; position: absolute; top: 1px; left: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--card); border: 4px solid var(--c); box-sizing: border-box; }
+  nav.tabs .city { display: block; font-family: var(--serif); font-weight: 700; font-size: 1.02rem; line-height: 1.3; color: var(--muted); }
+  nav.tabs .cnt { display: block; font-size: 0.78rem; color: var(--muted); }
+  nav.tabs a[aria-current="true"] .city { color: var(--c); }
+  nav.tabs a[aria-current="true"]::before { background: var(--c); }
+  nav.tabs li:has(a[aria-current="true"])::before { opacity: 1; }
+
+  /* 도시 */
+  section.city { padding: 30px 0 10px; scroll-margin-top: 90px; }
+  .js section.city { display: none; }
+  .js section.city.show { display: block; }
+  .city-head h2 { font-family: var(--serif); font-weight: 900; font-size: clamp(2rem, 7vw, 2.8rem); line-height: 1.15; margin: 0; color: var(--c); }
+  .city-head h2 .orig { font-family: var(--sans); font-weight: 500; font-size: 1rem; color: var(--muted); margin-left: 10px; letter-spacing: 0.02em; }
+  .city-head .dates { margin: 6px 0 10px; font-size: 0.9rem; color: var(--muted); }
+  .city-head .lead { margin: 0; max-width: 46em; }
+  .intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; margin: 20px 0 26px; align-items: start; }
+  @media (max-width: 760px) { .intro { grid-template-columns: 1fr; } }
+  .plan { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 0 0 10px 10px; padding: 14px 16px; }
+  .plan h3 { margin: 0 0 8px; font-size: 1rem; }
+  .plan ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .plan li { display: grid; grid-template-columns: 74px 1fr; gap: 8px; font-size: 0.92rem; }
+  .plan .d { font-weight: 700; color: var(--c); white-space: nowrap; }
+  .citymap { margin: 0; }
+  .citymap img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+  .citymap figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+
+  /* 명소 카드 */
+  .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 18px; }
+  @media (max-width: 680px) { .cards { grid-template-columns: 1fr; } }
+  article.sight { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; scroll-margin-top: 90px; display: flex; flex-direction: column; }
+  article.sight figure { position: relative; margin: 0; }
+  article.sight img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E6E8EC; }
+  article.sight .num {
+    position: absolute; left: 14px; bottom: 22px; width: 36px; height: 36px; border-radius: 50%;
+    background: var(--c); color: #fff; border: 3px solid #fff; display: grid; place-items: center;
+    font-weight: 800; font-size: 1rem;
+  }
+  article.sight figcaption { font-size: 0.7rem; color: var(--muted); padding: 4px 14px 0; text-align: right; }
+  article.sight figcaption a { text-decoration: none; }
+  article.sight figcaption a:hover { text-decoration: underline; }
+  .sight .body { padding: 6px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; min-height: 4px; }
+  .must { font-size: 0.75rem; font-weight: 800; color: #fff; background: var(--c); padding: 3px 8px; border-radius: 5px; }
+  .when { font-size: 0.75rem; font-weight: 700; color: var(--muted); background: #ECEDF1; padding: 3px 8px; border-radius: 5px; }
+  .sight h3 { font-family: var(--serif); font-weight: 700; font-size: 1.35rem; line-height: 1.3; margin: 8px 0 0; }
+  .sight .orig { margin: 2px 0 10px; font-size: 0.85rem; color: var(--muted); }
+  .sight .hook { margin: 0 0 6px; font-weight: 700; color: var(--c); }
+  .sight .desc { margin: 0 0 12px; }
+  .sight dl { margin: 0 0 12px; display: grid; grid-template-columns: 68px 1fr; gap: 6px 10px; font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 12px; }
+  .sight dt { color: var(--muted); font-weight: 600; }
+  .sight dd { margin: 0; }
+  .maplink { margin-top: auto; align-self: flex-start; font-size: 0.9rem; font-weight: 700; color: var(--c); }
+
+  footer { padding: 40px 0 56px; color: var(--muted); font-size: 0.82rem; }
+  footer p { margin: 0 0 6px; }
+  @media print { nav.tabs { display: none; } .js section.city { display: block; } article.sight { break-inside: avoid; } }
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<div class="wrap top">
+  <a class="back" href="./">일정으로 돌아가기</a>
+  <h1>가볼 만한 곳</h1>
+  <p>처음 가는 유럽, 도시마다 꼭 볼 곳과 그 느낌을 사진으로 모았습니다.</p>
+</div>
+
+<nav class="tabs" aria-label="도시 고르기">
+  <ol>
+    <li class="c-paris"><a href="#paris" data-city="paris"><span class="city">파리</span><span class="cnt">12곳</span></a></li><li class="c-venezia"><a href="#venezia" data-city="venezia"><span class="city">베네치아</span><span class="cnt">8곳</span></a></li><li class="c-firenze"><a href="#firenze" data-city="firenze"><span class="city">피렌체</span><span class="cnt">10곳</span></a></li><li class="c-roma"><a href="#roma" data-city="roma"><span class="city">로마</span><span class="cnt">12곳</span></a></li>
+  </ol>
+</nav>
+
+<main class="wrap">
+  <section class="city c-paris" id="paris" aria-label="파리 명소">
+    <header class="city-head">
+      <h2>파리<span class="orig" lang="fr">Paris</span></h2>
+      <p class="dates">12/28 ~ 1/1, 4박, 명소 12곳 중 처음이면 꼭 볼 곳 6곳</p>
+      <p class="lead">센강을 따라 박물관과 성당, 언덕 위 전망대가 이어지는 도시입니다. 숙소(9구)는 몽마르트르 언덕과 오페라 사이에 있어 북쪽 명소는 걸어서 갈 수 있습니다.</p>
+    </header>
+    <div class="intro">
+      <div class="plan">
+        <h3>이렇게 돌아보면 좋아요</h3>
+        <ol>
+          <li><span class="d">12/29 (화)</span><span>스냅 촬영(에펠탑·트로카데로) 뒤 앵발리드를 거쳐 오르세 미술관으로. 루브르가 쉬는 화요일이라 오르세가 좋습니다.</span></li>
+          <li><span class="d">12/30 (수)</span><span>가이드 투어로 루브르와 시내(개선문, 노트르담)를 돌고, 저녁엔 바토무슈 유람선.</span></li>
+          <li><span class="d">12/31 (목)</span><span>숙소에서 걸어서 몽마르트르·사크레쾨르, 오페라·라파예트를 거쳐 마레 지구로. 밤 샹젤리제는 새해맞이 인파로 매우 붐빕니다.</span></li>
+          <li><span class="d">1/1 (금)</span><span>오전에 숙소 근처 산책 후 공항으로.</span></li>
+        </ol>
+      </div>
+      <figure class="citymap">
+        <img src="img/sights-paris.jpg" width="600" height="440" loading="lazy" alt="파리 명소 번호 지도">
+        <figcaption>번호는 아래 명소 번호와 같습니다. 네모는 숙소입니다.</figcaption>
+      </figure>
+    </div>
+    <div class="cards">
+      <article class="sight" id="sacre-coeur">
+        <figure>
+          <img src="img/sights/sacre-coeur.jpg" width="720" height="540" loading="lazy" alt="사크레쾨르 대성당 사진">
+          <span class="num">1</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg" target="_blank" rel="noopener">Tonchino</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">숙소에서 걸어갈 수 있어요</span></div>
+          <h3>사크레쾨르 대성당</h3>
+          <p class="orig" lang="fr">Basilique du Sacré-Cœur</p>
+          <p class="hook">파리에서 가장 높은 언덕 위, 하얀 돔</p>
+          <p class="desc">몽마르트르 언덕 꼭대기에 1914년 완공된 대성당입니다. 성당 앞 계단에 앉으면 파리 시내가 한눈에 내려다보여, 해 질 녘이면 사람들이 모여듭니다. 뒤편 테르트르 광장에는 거리 화가들이 그림을 그립니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>숙소에서 걸어서 20분 정도(오르막). Anvers역(2호선)에서 내려 푸니쿨라(지하철 표로 탑승)를 타도 됩니다.</dd>
+            <dt>알아둘 것</dt><dd>성당 입장은 무료, 돔 전망대는 유료. 계단 주변에서 팔에 실 팔찌를 감는 강매가 있으니 손을 내주지 마세요.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Basilique+du+Sacr%C3%A9-C%C5%93ur%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="garnier">
+        <figure>
+          <img src="img/sights/garnier.jpg" width="720" height="540" loading="lazy" alt="오페라 가르니에, 갤러리 라파예트 사진">
+          <span class="num">2</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Paris_Opera_full_frontal_architecture,_May_2009.jpg" target="_blank" rel="noopener">Peter Rivera</a>, CC BY 2.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">숙소에서 약 1km</span></div>
+          <h3>오페라 가르니에, 갤러리 라파예트</h3>
+          <p class="orig" lang="fr">Palais Garnier</p>
+          <p class="hook">황금빛 대계단의 오페라 극장</p>
+          <p class="desc">1875년 문을 연 오페라 극장으로 &#x27;오페라의 유령&#x27;의 배경입니다. 대리석 대계단과 샤갈이 그린 천장화가 유명합니다. 바로 뒤 갤러리 라파예트 백화점은 화려한 유리 돔이 있고, 옥상 테라스에서 에펠탑까지 보입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>숙소에서 걸어서 15분. Opéra역(3·7·8호선).</dd>
+            <dt>알아둘 것</dt><dd>극장 내부 관람은 유료이며 공연·리허설 날은 일부 공간이 닫힐 수 있습니다. 12월엔 백화점 돔 아래 대형 크리스마스트리가 섭니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Palais+Garnier%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="louvre">
+        <figure>
+          <img src="img/sights/louvre.jpg" width="720" height="540" loading="lazy" alt="루브르 박물관 사진">
+          <span class="num">3</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg" target="_blank" rel="noopener">Benh LIEU SONG ( Flickr )</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">12/30 가이드 투어</span></div>
+          <h3>루브르 박물관</h3>
+          <p class="orig" lang="fr">Musée du Louvre</p>
+          <p class="hook">유리 피라미드 아래 모나리자</p>
+          <p class="desc">옛 왕궁을 박물관으로 쓰는 세계 최대급 박물관입니다. 모나리자, 밀로의 비너스, 사모트라케의 니케를 볼 수 있습니다. 하루에 다 볼 수 없을 만큼 넓으니 보고 싶은 작품을 먼저 정해 두세요.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Palais-Royal–Musée du Louvre역(1·7호선).</dd>
+            <dt>알아둘 것</dt><dd>화요일 휴관. 12/30 가이드 투어에 내부 관람이 들어 있습니다(입장료는 따로).</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+du+Louvre%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="orsay">
+        <figure>
+          <img src="img/sights/orsay.jpg" width="720" height="540" loading="lazy" alt="오르세 미술관 사진">
+          <span class="num">4</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Orsay_Museum_Allee_Centrale_Central_Hall.jpg" target="_blank" rel="noopener">Djngsf</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">12/29 추천</span></div>
+          <h3>오르세 미술관</h3>
+          <p class="orig" lang="fr">Musée d&#x27;Orsay</p>
+          <p class="hook">기차역이 미술관이 되었다</p>
+          <p class="desc">1900년 만국박람회 때 지은 기차역을 고쳐 1986년에 연 미술관입니다. 모네, 르누아르, 고흐, 드가 같은 인상파 작품이 모여 있습니다. 꼭대기 층 대형 시계 창 너머로 센강과 몽마르트르가 보입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>RER C선 Musée d&#x27;Orsay역, 또는 12호선 Solférino역. 루브르에서 센강 건너편입니다.</dd>
+            <dt>알아둘 것</dt><dd>월요일 휴관. 루브르가 쉬는 12/29(화)에 가기 좋습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+d%27Orsay%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="notre-dame">
+        <figure>
+          <img src="img/sights/notre-dame.jpg" width="720" height="540" loading="lazy" alt="노트르담 대성당 사진">
+          <span class="num">5</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg" target="_blank" rel="noopener">Ali Sabbagh</a>, CC0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">12/30 투어 코스</span></div>
+          <h3>노트르담 대성당</h3>
+          <p class="orig" lang="fr">Cathédrale Notre-Dame de Paris</p>
+          <p class="hook">화재를 딛고 다시 문을 연 성당</p>
+          <p class="desc">센강 가운데 시테섬에 있는 고딕 대성당입니다. 2019년 화재 뒤 복원을 마치고 2024년 12월 다시 문을 열었습니다. 정면의 두 탑과 장미창, 뒤편의 버팀벽이 아름답습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Cité역(4호선), 또는 RER Saint-Michel Notre-Dame역.</dd>
+            <dt>알아둘 것</dt><dd>입장 무료. 줄이 길 수 있어 공식 사이트에서 무료로 입장 시간을 예약할 수 있습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Cath%C3%A9drale+Notre-Dame+de+Paris%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="sainte-chapelle">
+        <figure>
+          <img src="img/sights/sainte-chapelle.jpg" width="720" height="540" loading="lazy" alt="생트샤펠 사진">
+          <span class="num">6</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg" target="_blank" rel="noopener">Didier B ( Sam67fr )</a>, CC BY-SA 2.5</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>생트샤펠</h3>
+          <p class="orig" lang="fr">Sainte-Chapelle</p>
+          <p class="hook">벽 전체가 스테인드글라스</p>
+          <p class="desc">13세기 루이 9세가 지은 왕실 예배당입니다. 위층에 오르면 벽이 거의 모두 스테인드글라스여서 빛의 상자 안에 들어온 느낌입니다. 맑은 날 낮에 가야 색이 가장 선명합니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>노트르담에서 걸어서 5분. Cité역(4호선).</dd>
+            <dt>알아둘 것</dt><dd>유료. 법원 건물과 같은 입구라 보안 검색 줄이 있습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sainte-Chapelle%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="pompidou">
+        <figure>
+          <img src="img/sights/pompidou.jpg" width="720" height="540" loading="lazy" alt="퐁피두 센터 사진">
+          <span class="num">7</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Centre_Pompidou_@_Beaubourg_@_Paris_(15448205062).jpg" target="_blank" rel="noopener">Guilhem Vellut from Annecy, France</a>, CC BY 2.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">휴관 중</span></div>
+          <h3>퐁피두 센터</h3>
+          <p class="orig" lang="fr">Centre Pompidou</p>
+          <p class="hook">배관이 밖으로 드러난 건물</p>
+          <p class="desc">1977년 문을 연 현대미술관으로, 배관과 에스컬레이터를 건물 바깥에 드러낸 디자인으로 유명합니다. 앞 광장과 옆의 스트라빈스키 분수도 볼거리입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Rambuteau역(11호선). 마레 지구와 붙어 있습니다.</dd>
+            <dt>알아둘 것</dt><dd>2025년 9월부터 2030년까지 공사로 문을 닫았습니다. 마레 지구 가는 길에 외관만 보세요.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Centre+Pompidou%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="vosges">
+        <figure>
+          <img src="img/sights/vosges.jpg" width="720" height="540" loading="lazy" alt="마레 지구, 보주 광장 사진">
+          <span class="num">8</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Place_des_Vosges_vue_a%C3%A9rienne.png" target="_blank" rel="noopener">Des Racines et des Ailes</a>, CC BY 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>마레 지구, 보주 광장</h3>
+          <p class="orig" lang="fr">Place des Vosges</p>
+          <p class="hook">붉은 벽돌 아케이드의 오래된 광장</p>
+          <p class="desc">1612년 완성된 파리에서 가장 오래된 계획 광장입니다. 아케이드 아래 갤러리와 카페가 있고, 빅토르 위고가 살던 집도 있습니다. 주변 마레 지구는 골목마다 작은 상점과 카페가 많아 걷기 좋습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Saint-Paul역(1호선) 또는 Bastille역.</dd>
+            <dt>알아둘 것</dt><dd>마레 지구는 일요일에도 문을 여는 상점이 많습니다. 빅토르 위고의 집은 무료입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Place+des+Vosges%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="invalides">
+        <figure>
+          <img src="img/sights/invalides.jpg" width="720" height="540" loading="lazy" alt="앵발리드 사진">
+          <span class="num">9</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:H%C3%B4tel_des_Invalides_from_the_Eiffel_Tower,_23_July_2009.jpg" target="_blank" rel="noopener">CaBLe27</a>, CC BY 2.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>앵발리드</h3>
+          <p class="orig" lang="fr">Hôtel des Invalides</p>
+          <p class="hook">금빛 돔 아래 나폴레옹</p>
+          <p class="desc">루이 14세가 상이군인을 위해 지은 시설로, 지금은 군사 박물관입니다. 금빛 돔 성당 아래에 나폴레옹의 묘가 있습니다. 앞쪽 잔디밭을 따라가면 알렉상드르 3세교가 나옵니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Invalides역 또는 Varenne역(13호선). 에펠탑에서 걸어서 20분.</dd>
+            <dt>알아둘 것</dt><dd>유료. 에펠탑·오르세와 묶어 하루 동선으로 좋습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+des+Invalides%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="arc">
+        <figure>
+          <img src="img/sights/arc.jpg" width="720" height="540" loading="lazy" alt="개선문, 샹젤리제 거리 사진">
+          <span class="num">10</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg" target="_blank" rel="noopener">ZeusUpsistos</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">12/30 투어 코스</span></div>
+          <h3>개선문, 샹젤리제 거리</h3>
+          <p class="orig" lang="fr">Arc de Triomphe</p>
+          <p class="hook">열두 갈래 길이 모이는 개선문</p>
+          <p class="desc">나폴레옹이 승전을 기념해 짓기 시작해 1836년 완공했습니다. 계단 284개를 오르면 옥상 전망대에서 샹젤리제를 비롯한 방사형 거리가 한눈에 보입니다. 아래에는 무명용사의 묘가 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Charles de Gaulle–Étoile역(1·2·6호선). 개선문은 지하도로 건너갑니다(도로로 건너지 마세요).</dd>
+            <dt>알아둘 것</dt><dd>전망대는 유료. 겨울엔 샹젤리제에 조명 장식이 켜집니다. 12/31 밤엔 새해맞이 행사로 매우 붐빕니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Arc+de+Triomphe%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="eiffel">
+        <figure>
+          <img src="img/sights/eiffel.jpg" width="720" height="540" loading="lazy" alt="에펠탑 사진">
+          <span class="num">11</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg" target="_blank" rel="noopener">Benh LIEU SONG</a>, Public domain</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">12/29 스냅 촬영</span></div>
+          <h3>에펠탑</h3>
+          <p class="orig" lang="fr">Tour Eiffel</p>
+          <p class="hook">파리 하면 떠오르는 바로 그 탑</p>
+          <p class="desc">1889년 만국박람회 때 세운 약 330m 철탑입니다. 2층 전망대와 꼭대기 전망대에서 파리 전체가 보입니다. 해가 지면 매 정시마다 5분 동안 탑 전체가 반짝입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Bir-Hakeim역(6호선) 또는 Trocadéro역(6·9호선)에서 강을 건너갑니다.</dd>
+            <dt>알아둘 것</dt><dd>전망대는 공식 사이트에서 시간 예약을 권합니다. 12/29 스냅 촬영 장소입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Tour+Eiffel%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="trocadero">
+        <figure>
+          <img src="img/sights/trocadero.jpg" width="720" height="540" loading="lazy" alt="트로카데로 광장, 샤이오궁 사진">
+          <span class="num">12</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Palais_de_Chaillot_-_20150801_16h02_(10625).jpg" target="_blank" rel="noopener">William Crochot (Medium69)</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">12/29 스냅 촬영</span></div>
+          <h3>트로카데로 광장, 샤이오궁</h3>
+          <p class="orig" lang="fr">Place du Trocadéro</p>
+          <p class="hook">에펠탑을 정면으로 담는 사진 명소</p>
+          <p class="desc">샤이오궁 테라스에서 센강 건너 에펠탑이 정면으로 보이는 대표적인 사진 명소입니다. 아침 일찍은 한산하고, 밤에는 반짝이는 에펠탑을 보기 좋습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Trocadéro역(6·9호선) 바로 앞.</dd>
+            <dt>알아둘 것</dt><dd>사람이 몰리는 곳이라 소매치기를 조심하세요.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Place+du+Trocad%C3%A9ro%2C+Paris" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="city c-venezia" id="venezia" aria-label="베네치아 명소">
+    <header class="city-head">
+      <h2>베네치아<span class="orig" lang="it">Venezia</span></h2>
+      <p class="dates">1/1 ~ 1/3, 2박, 명소 8곳 중 처음이면 꼭 볼 곳 4곳</p>
+      <p class="lead">118개 섬이 다리로 이어진 물의 도시입니다. 숙소는 육지 쪽 메스트레에 있어, 본섬(산타루치아역)까지 기차로 약 10분 걸립니다. 본섬 안은 걷거나 수상버스(바포레토)로 다닙니다.</p>
+    </header>
+    <div class="intro">
+      <div class="plan">
+        <h3>이렇게 돌아보면 좋아요</h3>
+        <ol>
+          <li><span class="d">1/1 (금)</span><span>저녁에 도착해 휴식. 기운이 남으면 기차로 본섬에 가서 산마르코 광장 야경.</span></li>
+          <li><span class="d">1/2 (토)</span><span>오전 가이드 투어(산마르코, 두칼레 궁전, 리알토, 곤돌라). 오후엔 아카데미아 다리를 건너 살루테 성당과 구겐하임 미술관.</span></li>
+          <li><span class="d">1/3 (일)</span><span>오전 10시대 열차로 피렌체 이동.</span></li>
+        </ol>
+      </div>
+      <figure class="citymap">
+        <img src="img/sights-venezia.jpg" width="600" height="438" loading="lazy" alt="베네치아 명소 번호 지도">
+        <figcaption>번호는 아래 명소 번호와 같습니다. 네모는 숙소입니다.</figcaption>
+      </figure>
+    </div>
+    <div class="cards">
+      <article class="sight" id="santa-lucia">
+        <figure>
+          <img src="img/sights/santa-lucia.jpg" width="720" height="540" loading="lazy" alt="산타루치아역 사진">
+          <span class="num">1</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Stazione_di_Venezia_Santa_Lucia_-_panoramio_-_Mister_No_(1).jpg" target="_blank" rel="noopener">Mister No</a>, CC BY 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">본섬 가는 길</span></div>
+          <h3>산타루치아역</h3>
+          <p class="orig" lang="it">Venezia Santa Lucia</p>
+          <p class="hook">역 문을 나서면 바로 대운하</p>
+          <p class="desc">본섬 서쪽 끝에 있는 기차역입니다. 역 앞 계단에 서면 대운하와 스칼치 다리가 눈앞에 펼쳐져, 베네치아에 왔다는 실감이 납니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>숙소 앞 메스트레역에서 기차로 약 10분. 표는 역 자동판매기에서 삽니다.</dd>
+            <dt>알아둘 것</dt><dd>역 앞 수상버스 1·2번 노선이 대운하를 따라 리알토와 산마르코까지 갑니다. 1번은 천천히 모든 정류장에 섭니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Venezia+Santa+Lucia%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="ca-doro">
+        <figure>
+          <img src="img/sights/ca-doro.jpg" width="720" height="540" loading="lazy" alt="카 도로 사진">
+          <span class="num">2</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Ca%27_d%27Oro_facciata.jpg" target="_blank" rel="noopener">Didier Descouens</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>카 도로</h3>
+          <p class="orig" lang="it">Ca&#x27; d&#x27;Oro</p>
+          <p class="hook">대운하의 레이스 같은 고딕 저택</p>
+          <p class="desc">15세기에 지은 고딕 양식 저택으로, 처음 지을 때 정면을 금박으로 꾸며 &#x27;황금의 집&#x27;이라 불립니다. 지금은 미술관으로, 2층 발코니에서 대운하를 내려다볼 수 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>수상버스 Ca&#x27; d&#x27;Oro 정류장 바로 앞.</dd>
+            <dt>알아둘 것</dt><dd>유료. 대운하를 지나는 수상버스에서 정면을 보는 것만으로도 충분히 아름답습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Ca%27+d%27Oro%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="rialto">
+        <figure>
+          <img src="img/sights/rialto.jpg" width="720" height="540" loading="lazy" alt="리알토 다리 사진">
+          <span class="num">3</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg" target="_blank" rel="noopener">kallerna</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/2 투어 코스</span></div>
+          <h3>리알토 다리</h3>
+          <p class="orig" lang="it">Ponte di Rialto</p>
+          <p class="hook">대운하를 건너는 하얀 돌다리</p>
+          <p class="desc">1591년 완성된 대운하에서 가장 오래된 다리입니다. 다리 위에 상점이 늘어서 있고, 난간에서 보는 대운하 풍경이 베네치아의 대표 장면입니다. 다리 옆에는 오래된 리알토 시장이 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>수상버스 Rialto 정류장. 산마르코 광장에서 골목을 따라 걸어서 10분.</dd>
+            <dt>알아둘 것</dt><dd>낮에는 매우 붐비니 사진은 이른 아침이나 저녁에 찍기 좋습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Ponte+di+Rialto%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="san-marco">
+        <figure>
+          <img src="img/sights/san-marco.jpg" width="720" height="540" loading="lazy" alt="산마르코 광장, 대성당 사진">
+          <span class="num">4</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg" target="_blank" rel="noopener">Matthias Süßen</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/2 투어 코스</span></div>
+          <h3>산마르코 광장, 대성당</h3>
+          <p class="orig" lang="it">Piazza San Marco</p>
+          <p class="hook">나폴레옹이 &#x27;유럽의 응접실&#x27;이라 불렀다는 광장</p>
+          <p class="desc">베네치아의 중심 광장입니다. 금빛 모자이크로 덮인 산마르코 대성당과 높은 종탑이 서 있습니다. 1720년 문을 연 카페 플로리안 같은 오래된 카페가 광장을 둘러쌉니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>수상버스 San Marco 정류장. 산타루치아역에서 수상버스로 30분 남짓.</dd>
+            <dt>알아둘 것</dt><dd>대성당 입장은 유료. 겨울엔 바닷물이 차오르는 &#x27;아쿠아 알타&#x27;로 광장이 잠길 수 있는데, 그때는 임시 발판이 놓입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Piazza+San+Marco%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="ducale">
+        <figure>
+          <img src="img/sights/ducale.jpg" width="720" height="540" loading="lazy" alt="두칼레 궁전, 탄식의 다리 사진">
+          <span class="num">5</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg" target="_blank" rel="noopener">Didier Descouens</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/2 투어 코스</span></div>
+          <h3>두칼레 궁전, 탄식의 다리</h3>
+          <p class="orig" lang="it">Palazzo Ducale</p>
+          <p class="hook">총독의 궁전과 마지막 한숨의 다리</p>
+          <p class="desc">베네치아 공화국 총독의 관저이자 정부 청사였습니다. 화려한 회의실을 지나면 감옥으로 이어지는데, 그 사이 다리가 탄식의 다리입니다. 죄수들이 이 다리 창으로 마지막 바깥 풍경을 보며 한숨지었다는 이야기가 전합니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>산마르코 광장 바로 옆.</dd>
+            <dt>알아둘 것</dt><dd>내부는 유료이며 예약을 권합니다. 탄식의 다리는 바깥 다리(Ponte della Paglia)에서 보는 모습이 유명합니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Palazzo+Ducale%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="salute">
+        <figure>
+          <img src="img/sights/salute.jpg" width="720" height="540" loading="lazy" alt="산타 마리아 델라 살루테 성당 사진">
+          <span class="num">6</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco.jpg" target="_blank" rel="noopener">Wolfgang Moroder</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/2 오후 추천</span></div>
+          <h3>산타 마리아 델라 살루테 성당</h3>
+          <p class="orig" lang="it">Basilica di Santa Maria della Salute</p>
+          <p class="hook">대운하 입구를 지키는 하얀 돔</p>
+          <p class="desc">1630년 흑사병이 끝나기를 기원하며 짓기 시작한 바로크 성당입니다. 산마르코 광장 건너편이나 아카데미아 다리 위에서 바라보는 모습이 엽서 같은 풍경입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>아카데미아 다리에서 걸어서 10분. 수상버스 Salute 정류장.</dd>
+            <dt>알아둘 것</dt><dd>성당 본당 입장은 무료입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+della+Salute%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="guggenheim">
+        <figure>
+          <img src="img/sights/guggenheim.jpg" width="720" height="540" loading="lazy" alt="페기 구겐하임 미술관 사진">
+          <span class="num">7</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:PI5DAE~2_-_CopyPeggy_Guggenheim_Museum.JPG" target="_blank" rel="noopener">G.Lanting</a>, CC BY 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">1/2 오후 추천</span></div>
+          <h3>페기 구겐하임 미술관</h3>
+          <p class="orig" lang="it">Peggy Guggenheim Collection</p>
+          <p class="hook">운하 옆 하얀 저택의 현대미술</p>
+          <p class="desc">미국 수집가 페기 구겐하임이 살던 운하 옆 저택입니다. 피카소, 달리, 폴록 같은 20세기 작가의 작품을 아담한 공간에서 볼 수 있고, 대운하를 향한 테라스가 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>아카데미아 다리에서 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>화요일 휴관. 투어가 끝난 1/2(토) 오후에 가기 좋습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Peggy+Guggenheim+Collection%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="accademia-ve">
+        <figure>
+          <img src="img/sights/accademia-ve.jpg" width="720" height="540" loading="lazy" alt="아카데미아 미술관, 아카데미아 다리 사진">
+          <span class="num">8</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Accademia_(Venice).jpg" target="_blank" rel="noopener">Didier Descouens</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>아카데미아 미술관, 아카데미아 다리</h3>
+          <p class="orig" lang="it">Gallerie dell&#x27;Accademia di Venezia</p>
+          <p class="hook">베네치아 화가들의 보물창고</p>
+          <p class="desc">벨리니, 티치아노, 틴토레토 같은 베네치아 화가들의 그림을 모은 미술관입니다. 바로 앞 나무 아치의 아카데미아 다리는 대운하 끝으로 살루테 성당이 보이는 전망 명소입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>수상버스 Accademia 정류장.</dd>
+            <dt>알아둘 것</dt><dd>미술관은 유료. 다리 위 전망은 누구나 무료로 볼 수 있습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Gallerie+dell%27Accademia+di+Venezia%2C+Venezia" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="city c-firenze" id="firenze" aria-label="피렌체 명소">
+    <header class="city-head">
+      <h2>피렌체<span class="orig" lang="it">Firenze</span></h2>
+      <p class="dates">1/3 ~ 1/5, 2박, 명소 10곳 중 처음이면 꼭 볼 곳 6곳</p>
+      <p class="lead">르네상스가 시작된 도시로, 주요 명소가 걸어서 30분 안에 모여 있습니다. 숙소가 산타 마리아 노벨라역 바로 옆이라 어디든 걸어서 다니기 좋습니다.</p>
+    </header>
+    <div class="intro">
+      <div class="plan">
+        <h3>이렇게 돌아보면 좋아요</h3>
+        <ol>
+          <li><span class="d">1/3 (일)</span><span>점심쯤 도착. 중앙시장에서 점심, 아카데미아 미술관(다비드상), 두오모 외관을 보고 해 질 녘(17시 전후) 미켈란젤로 광장.</span></li>
+          <li><span class="d">1/4 (월)</span><span>우피치·아카데미아·피티 궁전이 쉬는 날. 두오모 돔 오르기(예약), 시뇨리아 광장, 베키오 다리, 산타 크로체 성당.</span></li>
+          <li><span class="d">1/5 (화)</span><span>오전 우피치 미술관(예약), 오후 피티 궁전이나 쇼핑 뒤 18시대 열차로 로마.</span></li>
+        </ol>
+      </div>
+      <figure class="citymap">
+        <img src="img/sights-firenze.jpg" width="600" height="550" loading="lazy" alt="피렌체 명소 번호 지도">
+        <figcaption>번호는 아래 명소 번호와 같습니다. 네모는 숙소입니다.</figcaption>
+      </figure>
+    </div>
+    <div class="cards">
+      <article class="sight" id="smn">
+        <figure>
+          <img src="img/sights/smn.jpg" width="720" height="540" loading="lazy" alt="산타 마리아 노벨라 성당 사진">
+          <span class="num">1</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Florence,_Santa_Maria_Novella,_facade.jpg" target="_blank" rel="noopener">Armin Kleiner</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">숙소 근처</span></div>
+          <h3>산타 마리아 노벨라 성당</h3>
+          <p class="orig" lang="it">Basilica di Santa Maria Novella</p>
+          <p class="hook">역 앞에서 만나는 르네상스</p>
+          <p class="desc">기차역 이름의 주인공인 성당입니다. 흰색과 초록 대리석으로 꾸민 정면이 아름답고, 안에는 선 원근법을 쓴 초기 걸작으로 꼽히는 마사초의 &#x27;성 삼위일체&#x27;가 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>숙소에서 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>유료. 도착한 날 가볍게 둘러보기 좋습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+Novella%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="mercato">
+        <figure>
+          <img src="img/sights/mercato.jpg" width="720" height="540" loading="lazy" alt="중앙시장 사진">
+          <span class="num">2</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_01.jpg" target="_blank" rel="noopener">Sailko</a>, CC BY 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">숙소 근처</span></div>
+          <h3>중앙시장</h3>
+          <p class="orig" lang="it">Mercato Centrale Firenze</p>
+          <p class="hook">1층은 시장, 2층은 푸드코트</p>
+          <p class="desc">19세기 철골과 유리로 지은 시장 건물입니다. 1층은 고기·치즈·채소 가게, 2층은 파스타·피자·와인을 파는 푸드코트입니다. 피렌체 명물인 곱창 샌드위치(람프레도토)도 맛볼 수 있습니다. 주변 골목엔 가죽 제품 노점이 늘어서 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>숙소에서 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>노점 가죽 제품은 흥정이 필요하고 품질이 제각각입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Mercato+Centrale+Firenze%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="accademia-fi">
+        <figure>
+          <img src="img/sights/accademia-fi.jpg" width="720" height="540" loading="lazy" alt="아카데미아 미술관 사진">
+          <span class="num">3</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:David_at_the_Galleria_dell%27Accademia_(61351).jpg" target="_blank" rel="noopener">Rhododendrites</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/3 또는 1/5</span></div>
+          <h3>아카데미아 미술관</h3>
+          <p class="orig" lang="it">Galleria dell&#x27;Accademia di Firenze</p>
+          <p class="hook">진짜 다비드상을 만나는 곳</p>
+          <p class="desc">미켈란젤로가 1504년 완성한 다비드상 원본이 있는 곳입니다. 높이 5m가 넘는 대리석상을 실제로 보면 크기와 섬세함에 놀랍니다. 시뇨리아 광장에 있는 다비드상은 복제품입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>두오모에서 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>월요일 휴관. 줄이 길어 시간 지정 예약을 권합니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Galleria+dell%27Accademia+di+Firenze%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="duomo">
+        <figure>
+          <img src="img/sights/duomo.jpg" width="720" height="540" loading="lazy" alt="두오모, 세례당, 조토의 종탑 사진">
+          <span class="num">4</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg" target="_blank" rel="noopener">Gary Campbell-Hall</a>, CC BY 2.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/4 추천</span></div>
+          <h3>두오모, 세례당, 조토의 종탑</h3>
+          <p class="orig" lang="it">Cattedrale di Santa Maria del Fiore</p>
+          <p class="hook">피렌체 어디서나 보이는 붉은 돔</p>
+          <p class="desc">브루넬레스키가 15세기에 올린 거대한 벽돌 돔이 피렌체의 상징입니다. 계단 463개를 올라 돔 꼭대기에 서면 붉은 지붕의 도시가 펼쳐집니다. 앞의 산 조반니 세례당에는 &#x27;천국의 문&#x27;이라 불리는 청동 문이 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>숙소에서 걸어서 10분.</dd>
+            <dt>알아둘 것</dt><dd>성당 내부는 무료. 돔과 종탑 오르기는 유료이며 돔은 시간 지정 예약이 필수입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Cattedrale+di+Santa+Maria+del+Fiore%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="signoria">
+        <figure>
+          <img src="img/sights/signoria.jpg" width="720" height="540" loading="lazy" alt="시뇨리아 광장, 베키오 궁전 사진">
+          <span class="num">5</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Piazza_Signoria_-_Firenze.jpg" target="_blank" rel="noopener">Zolli</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span></div>
+          <h3>시뇨리아 광장, 베키오 궁전</h3>
+          <p class="orig" lang="it">Piazza della Signoria</p>
+          <p class="hook">야외 조각 미술관 같은 광장</p>
+          <p class="desc">피렌체 정치의 중심 광장입니다. 시청인 베키오 궁전 앞에 다비드상 복제품과 넵튠 분수가 있고, 옆 란치 회랑에는 걸작 조각들이 서 있어 무료로 볼 수 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>두오모에서 걸어서 5분. 우피치 바로 옆.</dd>
+            <dt>알아둘 것</dt><dd>베키오 궁전과 탑 전망대는 유료입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Piazza+della+Signoria%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="uffizi">
+        <figure>
+          <img src="img/sights/uffizi.jpg" width="720" height="540" loading="lazy" alt="우피치 미술관 사진">
+          <span class="num">6</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Florence,_Italy_-_panoramio_(125).jpg" target="_blank" rel="noopener">Arek N.</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/5 추천</span></div>
+          <h3>우피치 미술관</h3>
+          <p class="orig" lang="it">Galleria degli Uffizi</p>
+          <p class="hook">보티첼리의 비너스를 만나는 곳</p>
+          <p class="desc">메디치 가문의 사무실(우피치)로 지은 건물입니다. 보티첼리의 &#x27;비너스의 탄생&#x27;과 &#x27;봄&#x27;, 레오나르도 다 빈치, 미켈란젤로, 라파엘로의 작품이 있습니다. 2~3시간은 잡으세요.</p>
+          <dl>
+            <dt>가는 법</dt><dd>시뇨리아 광장 바로 옆.</dd>
+            <dt>알아둘 것</dt><dd>월요일 휴관이라 1/5(화)를 권합니다. 시간 지정 예약을 강하게 권합니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Galleria+degli+Uffizi%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="ponte-vecchio">
+        <figure>
+          <img src="img/sights/ponte-vecchio.jpg" width="720" height="540" loading="lazy" alt="베키오 다리 사진">
+          <span class="num">7</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg" target="_blank" rel="noopener">Ingo Mehling</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span></div>
+          <h3>베키오 다리</h3>
+          <p class="orig" lang="it">Ponte Vecchio</p>
+          <p class="hook">다리 위에 집이 있는 다리</p>
+          <p class="desc">1345년 지금 모습으로 다시 지은 피렌체에서 가장 오래된 다리입니다. 다리 위에 금은방이 늘어서 있습니다. 2차 세계대전 때 피렌체에서 유일하게 폭파되지 않은 다리입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>우피치에서 걸어서 3분.</dd>
+            <dt>알아둘 것</dt><dd>해 질 녘 옆 산타 트리니타 다리에서 바라보는 모습이 가장 아름답습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Ponte+Vecchio%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="pitti">
+        <figure>
+          <img src="img/sights/pitti.jpg" width="720" height="540" loading="lazy" alt="피티 궁전, 보볼리 정원 사진">
+          <span class="num">8</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg" target="_blank" rel="noopener">Almaak</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">1/5 추천</span></div>
+          <h3>피티 궁전, 보볼리 정원</h3>
+          <p class="orig" lang="it">Palazzo Pitti</p>
+          <p class="hook">메디치 가문의 궁전과 정원</p>
+          <p class="desc">은행가 피티가 짓고 메디치 가문이 사들여 살았던 궁전입니다. 라파엘로의 그림이 있는 팔라티나 미술관과 뒤편 언덕의 보볼리 정원을 볼 수 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>베키오 다리를 건너 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>월요일 휴관. 미술관과 정원은 입장권이 따로입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Palazzo+Pitti%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="santa-croce">
+        <figure>
+          <img src="img/sights/santa-croce.jpg" width="720" height="540" loading="lazy" alt="산타 크로체 성당 사진">
+          <span class="num">9</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_la_Santa_Cruz,_Florencia,_Italia,_2022-09-18,_DD_95.jpg" target="_blank" rel="noopener">Diego Delso</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>산타 크로체 성당</h3>
+          <p class="orig" lang="it">Basilica di Santa Croce</p>
+          <p class="hook">피렌체의 위인들이 잠든 곳</p>
+          <p class="desc">미켈란젤로, 갈릴레이, 마키아벨리의 무덤이 있는 성당입니다. 조토의 프레스코가 남아 있고, 앞 광장은 탁 트여 쉬어 가기 좋습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>두오모에서 걸어서 15분.</dd>
+            <dt>알아둘 것</dt><dd>유료. 성당 뒤편에 가죽 공방(가죽 학교)이 있습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Croce%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="michelangelo">
+        <figure>
+          <img src="img/sights/michelangelo.jpg" width="720" height="540" loading="lazy" alt="미켈란젤로 광장 사진">
+          <span class="num">10</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Panorama_di_Firenze_centro_visto_dal_Piazzale_Michelangelo.jpg" target="_blank" rel="noopener">PROPOLI87</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">해 질 녘 추천</span></div>
+          <h3>미켈란젤로 광장</h3>
+          <p class="orig" lang="it">Piazzale Michelangelo</p>
+          <p class="hook">피렌체가 한 장에 담기는 전망대</p>
+          <p class="desc">아르노강 남쪽 언덕 위 광장입니다. 두오모, 베키오 궁전, 강과 다리들이 한 장면에 담깁니다. 해 질 녘 붉게 물드는 도시가 가장 유명합니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>베키오 다리에서 걸어서 20~30분(오르막), 또는 12·13번 버스.</dd>
+            <dt>알아둘 것</dt><dd>1월 초 해 지는 시각은 17시 전후입니다. 미리 올라가 자리를 잡으세요.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Piazzale+Michelangelo%2C+Firenze" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="city c-roma" id="roma" aria-label="로마 명소">
+    <header class="city-head">
+      <h2>로마<span class="orig" lang="it">Roma</span></h2>
+      <p class="dates">1/5 ~ 1/8, 3박, 명소 12곳 중 처음이면 꼭 볼 곳 5곳</p>
+      <p class="lead">2천 년 넘는 유적이 도시 곳곳에 살아 있는 곳입니다. 숙소는 테르미니역 옆이라 지하철과 버스로 어디든 가기 편합니다. 성당에 들어갈 때는 어깨와 무릎을 가리는 옷을 입으세요.</p>
+    </header>
+    <div class="intro">
+      <div class="plan">
+        <h3>이렇게 돌아보면 좋아요</h3>
+        <ol>
+          <li><span class="d">1/6 (수)</span><span>이탈리아 공휴일(주현절), 바티칸은 휴관. 콜로세움·포로 로마노(예약) → 진실의 입 → 비토리아노 → 판테온 → 나보나 광장.</span></li>
+          <li><span class="d">1/7 (목)</span><span>전용차량 가이드 투어(바티칸, 트레비 분수, 스페인 계단). 저녁엔 트라스테베레에서 식사.</span></li>
+          <li><span class="d">1/8 (금)</span><span>오전에 숙소 앞 산타 마리아 마조레 성당이나 쇼핑 후 공항으로.</span></li>
+        </ol>
+      </div>
+      <figure class="citymap">
+        <img src="img/sights-roma.jpg" width="611" height="400" loading="lazy" alt="로마 명소 번호 지도">
+        <figcaption>번호는 아래 명소 번호와 같습니다. 네모는 숙소입니다.</figcaption>
+      </figure>
+    </div>
+    <div class="cards">
+      <article class="sight" id="maggiore">
+        <figure>
+          <img src="img/sights/maggiore.jpg" width="720" height="540" loading="lazy" alt="산타 마리아 마조레 대성당 사진">
+          <span class="num">1</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg" target="_blank" rel="noopener">NikonZ7II</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">숙소에서 걸어서 5분</span></div>
+          <h3>산타 마리아 마조레 대성당</h3>
+          <p class="orig" lang="it">Basilica di Santa Maria Maggiore</p>
+          <p class="hook">숙소 앞의 로마 4대 성당</p>
+          <p class="desc">로마 4대 대성당 가운데 하나입니다. 5세기 모자이크와 금박 천장이 화려한데, 천장의 금은 신대륙에서 처음 가져온 금이라는 이야기가 전합니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>숙소에서 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>입장 무료. 어깨·무릎을 가리는 복장이 필요합니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+Maggiore%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="colosseo">
+        <figure>
+          <img src="img/sights/colosseo.jpg" width="720" height="540" loading="lazy" alt="콜로세움 사진">
+          <span class="num">2</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg" target="_blank" rel="noopener">FeaturedPics</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/6 추천</span></div>
+          <h3>콜로세움</h3>
+          <p class="orig" lang="it">Colosseo</p>
+          <p class="hook">5만 명이 함성을 지르던 원형 경기장</p>
+          <p class="desc">서기 80년 완공된 고대 원형 경기장으로, 5만 명 넘는 관중이 검투사 경기를 보았습니다. 2천 년 가까이 버텨 온 거대한 아치 벽을 직접 보면 압도됩니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Colosseo역(지하철 B선). 숙소에서 지하철로 두 정거장.</dd>
+            <dt>알아둘 것</dt><dd>내부는 공식 사이트 시간 지정 예약이 필수이며, 포로 로마노·팔라티노와 통합권입니다. 1/7 투어에서는 외관을 봅니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Colosseo%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="foro">
+        <figure>
+          <img src="img/sights/foro.jpg" width="720" height="540" loading="lazy" alt="포로 로마노, 팔라티노 언덕 사진">
+          <span class="num">3</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg" target="_blank" rel="noopener">Wolfgang Moroder</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/6 추천</span></div>
+          <h3>포로 로마노, 팔라티노 언덕</h3>
+          <p class="orig" lang="it">Foro Romano</p>
+          <p class="hook">고대 로마의 중심가를 걷다</p>
+          <p class="desc">신전, 원로원, 개선문이 늘어서 있던 고대 로마의 중심지 유적입니다. 황제들의 궁전이 있던 팔라티노 언덕에 오르면 유적 전체가 내려다보입니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>콜로세움 바로 옆.</dd>
+            <dt>알아둘 것</dt><dd>콜로세움과 통합권. 그늘이 없고 길이 울퉁불퉁하니 편한 신발을 신으세요. 뒤편 캄피돌리오 언덕에서는 무료로 내려다볼 수 있습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Foro+Romano%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="bocca">
+        <figure>
+          <img src="img/sights/bocca.jpg" width="720" height="540" loading="lazy" alt="진실의 입 사진">
+          <span class="num">4</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Et%C3%A0_imperiale,_chiusino_a_forma_di_mascherone_di_divinit%C3%A0_fluviale,_detta_bocca_della_verit%C3%A0,_collocata_qui_nel_1632.jpg" target="_blank" rel="noopener">Sailko</a>, CC BY 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>진실의 입</h3>
+          <p class="orig" lang="it">Bocca della Verità</p>
+          <p class="hook">거짓말하면 손을 문다는 돌 가면</p>
+          <p class="desc">고대 하수구 뚜껑으로 쓰였다고 알려진 대리석 가면입니다. 영화 &#x27;로마의 휴일&#x27;에서 손을 넣는 장면으로 유명해졌습니다. 산타 마리아 인 코스메딘 성당 입구에 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>포로 로마노에서 걸어서 10분. 대전차 경기장 바로 옆.</dd>
+            <dt>알아둘 것</dt><dd>사진을 찍으려는 줄이 있습니다. 짧게 들르는 곳입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Bocca+della+Verit%C3%A0%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="vittoriano">
+        <figure>
+          <img src="img/sights/vittoriano.jpg" width="720" height="540" loading="lazy" alt="비토리아노, 베네치아 광장 사진">
+          <span class="num">5</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Vittoriano_Altare_della_Patria_2013-09-16.jpg" target="_blank" rel="noopener">Max_Ryazanov</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>비토리아노, 베네치아 광장</h3>
+          <p class="orig" lang="it">Altare della Patria</p>
+          <p class="hook">하얀 대리석의 &#x27;로마 웨딩케이크&#x27;</p>
+          <p class="desc">통일 이탈리아의 첫 국왕 비토리오 에마누엘레 2세를 기리는 거대한 기념관입니다. 테라스에 오르면 포로 로마노와 로마 시내가 보이고, 꼭대기 유리 엘리베이터 전망대도 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>포로 로마노 북쪽 끝, 베네치아 광장.</dd>
+            <dt>알아둘 것</dt><dd>테라스는 무료, 꼭대기 전망대는 유료입니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Altare+della+Patria%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="trevi">
+        <figure>
+          <img src="img/sights/trevi.jpg" width="720" height="540" loading="lazy" alt="트레비 분수 사진">
+          <span class="num">6</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg" target="_blank" rel="noopener">NikonZ7II</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/7 투어 코스</span></div>
+          <h3>트레비 분수</h3>
+          <p class="orig" lang="it">Fontana di Trevi</p>
+          <p class="hook">동전을 던지면 로마에 다시 온다</p>
+          <p class="desc">1762년 완성된 바로크 분수입니다. 분수를 등지고 오른손으로 왼쪽 어깨 너머로 동전을 던지면 로마에 다시 온다는 이야기가 있습니다. 밤 조명 아래 모습도 아름답습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Barberini역(A선)에서 걸어서 10분.</dd>
+            <dt>알아둘 것</dt><dd>분수 바로 앞 구역은 1인 €2(2026년 2월부터), 광장에서 보는 것은 무료입니다. 이른 아침과 늦은 밤이 덜 붐빕니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Fontana+di+Trevi%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="spagna">
+        <figure>
+          <img src="img/sights/spagna.jpg" width="720" height="540" loading="lazy" alt="스페인 계단 사진">
+          <span class="num">7</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_(Rome)_0004.jpg" target="_blank" rel="noopener">Arnaud 25</a>, CC BY-SA 3.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">1/7 투어 코스</span></div>
+          <h3>스페인 계단</h3>
+          <p class="orig" lang="it">Piazza di Spagna</p>
+          <p class="hook">&#x27;로마의 휴일&#x27; 속 그 계단</p>
+          <p class="desc">트리니타 데이 몬티 성당으로 오르는 135개의 계단입니다. 아래에는 배 모양의 바르카차 분수, 앞에는 명품 상점이 늘어선 콘도티 거리가 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Spagna역(A선) 바로 앞.</dd>
+            <dt>알아둘 것</dt><dd>계단에 앉거나 음식을 먹으면 벌금이 있습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Piazza+di+Spagna%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="pantheon">
+        <figure>
+          <img src="img/sights/pantheon.jpg" width="720" height="540" loading="lazy" alt="판테온 사진">
+          <span class="num">8</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg" target="_blank" rel="noopener">NikonZ7II</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/6 추천</span></div>
+          <h3>판테온</h3>
+          <p class="orig" lang="it">Pantheon</p>
+          <p class="hook">2천 년 된 돔, 하늘로 열린 구멍</p>
+          <p class="desc">2세기 초 하드리아누스 황제 때 다시 지은 신전으로, 지금은 성당입니다. 지름 43m 돔 한가운데 뚫린 둥근 구멍(오쿨루스)으로 햇빛이 쏟아집니다. 화가 라파엘로의 무덤도 있습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>나보나 광장에서 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>입장료 €7(2026년 7월부터). 비 오는 날엔 구멍으로 빗줄기가 떨어지는 모습을 볼 수 있습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Pantheon%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="navona">
+        <figure>
+          <img src="img/sights/navona.jpg" width="720" height="540" loading="lazy" alt="나보나 광장 사진">
+          <span class="num">9</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg" target="_blank" rel="noopener">NikonZ7II</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">1/6 추천</span></div>
+          <h3>나보나 광장</h3>
+          <p class="orig" lang="it">Piazza Navona</p>
+          <p class="hook">고대 경기장 모양 그대로의 광장</p>
+          <p class="desc">고대 도미티아누스 경기장 터에 만들어져 길쭉한 모양입니다. 가운데 베르니니의 &#x27;4대강 분수&#x27;가 있고, 거리 화가와 카페가 광장을 채웁니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>판테온에서 걸어서 5분.</dd>
+            <dt>알아둘 것</dt><dd>해마다 보통 주현절(1/6)까지 크리스마스 마켓이 열립니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Piazza+Navona%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="santangelo">
+        <figure>
+          <img src="img/sights/santangelo.jpg" width="720" height="540" loading="lazy" alt="산탄젤로 성 사진">
+          <span class="num">10</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg" target="_blank" rel="noopener">Livioandronico2013</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"></div>
+          <h3>산탄젤로 성</h3>
+          <p class="orig" lang="it">Castel Sant&#x27;Angelo</p>
+          <p class="hook">천사가 지키는 강가의 성</p>
+          <p class="desc">하드리아누스 황제의 무덤으로 지어져 교황의 요새로 쓰인 원형 성입니다. 꼭대기 테라스에서 바티칸과 테베레강이 보입니다. 앞 산탄젤로 다리에는 천사상들이 줄지어 섭니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>바티칸에서 걸어서 10분.</dd>
+            <dt>알아둘 것</dt><dd>성 내부는 유료. 다리와 성의 야경이 아름답습니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Castel+Sant%27Angelo%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="san-pietro">
+        <figure>
+          <img src="img/sights/san-pietro.jpg" width="720" height="540" loading="lazy" alt="성 베드로 대성당, 바티칸 박물관 사진">
+          <span class="num">11</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg" target="_blank" rel="noopener">Alvesgaspar</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="must">처음이면 꼭</span><span class="when">1/7 투어</span></div>
+          <h3>성 베드로 대성당, 바티칸 박물관</h3>
+          <p class="orig" lang="it">Basilica di San Pietro</p>
+          <p class="hook">세계에서 가장 큰 성당과 시스티나 천장화</p>
+          <p class="desc">가톨릭의 중심인 성 베드로 대성당에는 미켈란젤로가 설계한 돔과 &#x27;피에타&#x27;가 있습니다. 바티칸 박물관에서는 시스티나 성당의 &#x27;천지창조&#x27;와 &#x27;최후의 심판&#x27;을 봅니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>1/7 전용차량 가이드 투어로 방문합니다.</dd>
+            <dt>알아둘 것</dt><dd>어깨·무릎을 가리는 복장이 필요합니다. 박물관은 일요일(마지막 일요일 제외)과 1/6에 휴관합니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Pietro%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+      <article class="sight" id="trastevere">
+        <figure>
+          <img src="img/sights/trastevere.jpg" width="720" height="540" loading="lazy" alt="트라스테베레 사진">
+          <span class="num">12</span>
+          <figcaption>사진: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg" target="_blank" rel="noopener">Jensens</a>, Public domain</figcaption>
+        </figure>
+        <div class="body">
+          <div class="badges"><span class="when">저녁 추천</span></div>
+          <h3>트라스테베레</h3>
+          <p class="orig" lang="it">Trastevere</p>
+          <p class="hook">강 건너 골목의 로마 저녁</p>
+          <p class="desc">담쟁이 덮인 좁은 골목과 작은 식당이 모인 동네입니다. 금빛 모자이크가 있는 산타 마리아 인 트라스테베레 성당과 분수 광장이 중심입니다. 저녁 식사와 산책에 가장 좋습니다.</p>
+          <dl>
+            <dt>가는 법</dt><dd>Largo Argentina에서 8번 트램, 또는 택시.</dd>
+            <dt>알아둘 것</dt><dd>인기 식당은 저녁 예약을 권합니다.</dd>
+          </dl>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Trastevere%2C+Roma" target="_blank" rel="noopener">Google 지도에서 위치 보기</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>사진: Wikimedia Commons (CC BY 2.0, CC BY 3.0, CC BY-SA 2.5, CC BY-SA 3.0, CC BY-SA 4.0, CC0, Public domain). 사진마다 아래에 저작자와 라이선스를 적었고, 누르면 원본 페이지로 이동합니다.</p>
+  <p>지도: © OpenStreetMap contributors. 설명은 위키백과와 각 명소 공식 안내를 참고해 정리했습니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
+  <p><a href="./">일정으로 돌아가기</a></p>
+</footer>
+
+<script>
+  // 도시 탭: 주소의 #paris 같은 표시로 보여 줄 도시를 고른다.
+  (function () {
+    var keys = ["paris", "venezia", "firenze", "roma"];
+    function show() {
+      var h = location.hash.slice(1), city = keys[0], target = null;
+      if (keys.indexOf(h) >= 0) city = h;
+      else if (h) {
+        target = document.getElementById(h);
+        var sec = target && target.closest("section.city");
+        if (sec) city = sec.id;
+      }
+      document.querySelectorAll("section.city").forEach(function (s) { s.classList.toggle("show", s.id === city); });
+      document.querySelectorAll("nav.tabs a").forEach(function (a) { a.setAttribute("aria-current", a.dataset.city === city ? "true" : "false"); });
+      jump(target || (h ? document.getElementById(city) : null));
+    }
+    // 상단 도시 탭에 가리지 않도록 그 높이만큼 띄워서 이동한다.
+    function jump(el) {
+      if (!el) return;
+      var nav = document.querySelector("nav.tabs");
+      var y = el.getBoundingClientRect().top + window.scrollY - (nav ? nav.offsetHeight : 0) - 12;
+      window.scrollTo({ top: y, behavior: "instant" });
+    }
+    window.addEventListener("hashchange", show);
+    window.addEventListener("load", function () { if (location.hash) show(); });
+    show();
+  })();
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "127.0.0.1" || location.hostname === "localhost")) {
+    navigator.serviceWorker.register("sw.js");
+  }
+</script>
+</body>
+</html>

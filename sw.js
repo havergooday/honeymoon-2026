@@ -1,11 +1,12 @@
 // 오프라인 저장용 서비스 워커
 // - 페이지(HTML): 인터넷이 되면 항상 새로 받고, 끊겼을 때만 저장본을 보여 준다.
 // - 그림·글꼴·아이콘: 저장본을 먼저 쓴다. 이 파일들을 바꾸면 VERSION 숫자를 올린다.
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = "honeymoon-" + VERSION;
 const ASSETS = [
   "./",
   "index.html",
+  "sights.html",
   "manifest.webmanifest",
   "fonts/pretendard-subset.woff2",
   "fonts/noto-serif-kr-subset.woff2",
@@ -20,6 +21,48 @@ const ASSETS = [
   "img/sights-venezia.jpg",
   "img/sights-firenze.jpg",
   "img/sights-roma.jpg",
+  "img/sights/sacre-coeur.jpg",
+  "img/sights/garnier.jpg",
+  "img/sights/louvre.jpg",
+  "img/sights/orsay.jpg",
+  "img/sights/notre-dame.jpg",
+  "img/sights/sainte-chapelle.jpg",
+  "img/sights/pompidou.jpg",
+  "img/sights/vosges.jpg",
+  "img/sights/invalides.jpg",
+  "img/sights/arc.jpg",
+  "img/sights/eiffel.jpg",
+  "img/sights/trocadero.jpg",
+  "img/sights/santa-lucia.jpg",
+  "img/sights/ca-doro.jpg",
+  "img/sights/rialto.jpg",
+  "img/sights/san-marco.jpg",
+  "img/sights/ducale.jpg",
+  "img/sights/salute.jpg",
+  "img/sights/guggenheim.jpg",
+  "img/sights/accademia-ve.jpg",
+  "img/sights/smn.jpg",
+  "img/sights/mercato.jpg",
+  "img/sights/accademia-fi.jpg",
+  "img/sights/duomo.jpg",
+  "img/sights/signoria.jpg",
+  "img/sights/uffizi.jpg",
+  "img/sights/ponte-vecchio.jpg",
+  "img/sights/pitti.jpg",
+  "img/sights/santa-croce.jpg",
+  "img/sights/michelangelo.jpg",
+  "img/sights/maggiore.jpg",
+  "img/sights/colosseo.jpg",
+  "img/sights/foro.jpg",
+  "img/sights/bocca.jpg",
+  "img/sights/vittoriano.jpg",
+  "img/sights/trevi.jpg",
+  "img/sights/spagna.jpg",
+  "img/sights/pantheon.jpg",
+  "img/sights/navona.jpg",
+  "img/sights/santangelo.jpg",
+  "img/sights/san-pietro.jpg",
+  "img/sights/trastevere.jpg",
 ];
 
 self.addEventListener("install", (event) => {
@@ -39,17 +82,22 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
 
   if (req.mode === "navigate") {
+    // 페이지마다 자기 주소로 저장한다(쿼리는 무시).
+    const url = new URL(req.url);
+    const key = url.origin + url.pathname;
     event.respondWith(
       fetch(req)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put("index.html", copy));
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put(key, copy));
+          }
           return res;
         })
-        .catch(() => caches.match("index.html"))
+        .catch(() => caches.match(key).then((hit) => hit || caches.match("index.html")))
     );
     return;
   }
 
-  event.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
+  event.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req)));
 });
