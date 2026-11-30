@@ -1,7 +1,7 @@
 // 오프라인 저장용 서비스 워커
 // - 페이지(HTML): 인터넷이 되면 항상 새로 받고, 끊겼을 때만 저장본을 보여 준다.
 // - 그림·글꼴·아이콘: 저장본을 먼저 쓴다. 이 파일들을 바꾸면 VERSION 숫자를 올린다.
-const VERSION = "v3";
+const VERSION = "v4";
 const CACHE = "honeymoon-" + VERSION;
 const ASSETS = [
   "./",
@@ -23,6 +23,29 @@ const ASSETS = [
   "img/sights-roma.jpg",
   "img/food-paris.jpg",
   "img/food-paris-zoom.jpg",
+  "img/emoji/1f1eb-1f1f7.png",
+  "img/emoji/1f1ee-1f1f9.png",
+  "img/emoji/1f1ef-1f1f5.png",
+  "img/emoji/1f309.png",
+  "img/emoji/1f330.png",
+  "img/emoji/1f35c.png",
+  "img/emoji/1f366.png",
+  "img/emoji/1f3ad.png",
+  "img/emoji/1f3d8.png",
+  "img/emoji/1f3db.png",
+  "img/emoji/1f3df.png",
+  "img/emoji/1f3f0.png",
+  "img/emoji/1f444.png",
+  "img/emoji/1f4f7.png",
+  "img/emoji/1f5bc.png",
+  "img/emoji/1f5fc.png",
+  "img/emoji/1f689.png",
+  "img/emoji/1f6d2.png",
+  "img/emoji/1f950.png",
+  "img/emoji/1f959.png",
+  "img/emoji/2615.png",
+  "img/emoji/26ea.png",
+  "img/emoji/26f2.png",
   "img/sights/sacre-coeur.jpg",
   "img/sights/garnier.jpg",
   "img/sights/louvre.jpg",
