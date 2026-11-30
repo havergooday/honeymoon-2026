@@ -42,6 +42,9 @@
   .st-alt { background: #ECEDF1; color: #3D4555; }
   .st-chk { background: #FFF1D0; color: #7A4B00; }
   .st-out { background: #F6E3E3; color: #8E2A2A; }
+  /* 직접 추천받은 식당 표시 */
+  .pick { display: inline-block; padding: 1px 8px; border-radius: 999px; background: #EEE7FB; color: #4B2390; box-shadow: inset 0 0 0 1.5px #B9A3E6; font-size: 0.78rem; font-weight: 800; line-height: 1.6; white-space: nowrap; vertical-align: 1px; margin-right: 4px; }
+  .card h4 .pick { vertical-align: 2px; }
   .score { display: inline-block; font-size: 0.8rem; font-weight: 800; color: var(--c, var(--ink)); white-space: nowrap; }
   .score small { font-weight: 600; color: var(--muted); }
 
@@ -146,7 +149,7 @@
   <h1>날짜별 자유시간·식사 추천</h1>
   <p>여행사 확정 일정은 그대로 두고, 그 사이 자유시간에 고를 수 있는 코스와 식당 후보를 모았습니다. 일정을 채우려는 목록이 아니라, 그날 상황에 맞춰 고르는 메뉴판입니다.</p>
   <div class="key" aria-label="표시 설명">
-    <span class="st st-fix">확정</span><span class="st st-rec" style="--c: var(--ink)">추천</span><span class="st st-alt">대안</span><span class="st st-chk">확인 필요</span><span class="st st-out">제외</span>
+    <span class="st st-fix">확정</span><span class="st st-rec" style="--c: var(--ink)">추천</span><span class="st st-alt">대안</span><span class="st st-chk">확인 필요</span><span class="st st-out">제외</span><span class="pick">★ 추천받은곳</span>
     <span>점수는 고르기 쉽게 매긴 주관 평가(100점)입니다.</span>
   </div>
 </div>
@@ -160,6 +163,7 @@
   var D, P, R;
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var CITY = { paris: "파리", venezia: "베네치아", firenze: "피렌체", roma: "로마" };
+  var PICK = '<span class="pick" title="직접 추천받아 둔 식당">★ 추천받은곳</span>';
   var gm = function (q) { return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q); };
 
   // 유로 금액 문자열 → 참고 원화
@@ -193,7 +197,7 @@
     return esc(s).replace(/(place|rest):([\w-]+)/g, function (all, kind, id) {
       var o = kind === "place" ? P[id] : R[id];
       if (!o) return id;
-      return '<a href="#' + (kind === "place" ? "p-" : "r-") + id + '">' + esc(kind === "place" ? o.ko : o.name) + "</a>";
+      return (kind === "rest" && o.pick ? PICK : "") + '<a href="#' + (kind === "place" ? "p-" : "r-") + id + '">' + esc(kind === "place" ? o.ko : o.name) + "</a>";
     });
   }
   function routeUrl(steps) {
@@ -248,7 +252,7 @@
     var links = '<div class="links">' + (r.maps_q ? '<a href="' + gm(r.maps_q) + '" target="_blank" rel="noopener">Google 지도</a>' : "") +
       (r.reserve_url ? '<a href="' + esc(r.reserve_url) + '" target="_blank" rel="noopener">예약</a>' : "") +
       (r.official_url ? '<a href="' + esc(r.official_url) + '" target="_blank" rel="noopener">공식 사이트</a>' : "") + "</div>";
-    return '<article class="card" id="r-' + esc(id) + '"><div class="bd"><h4>' + esc(r.name) + '<span class="o">' + esc(r.cuisine) + (r.area ? " · " + esc(r.area) : "") + "</span></h4>" +
+    return '<article class="card" id="r-' + esc(id) + '"><div class="bd"><h4>' + (r.pick ? PICK : "") + esc(r.name) + '<span class="o">' + esc(r.cuisine) + (r.area ? " · " + esc(r.area) : "") + "</span></h4>" +
       '<div class="row">' + (r.score ? '<span class="score">' + r.score.total + "<small>점</small></span>" : "") +
       (ds ? '<span class="st ' + stClass(ds) + '">' + esc(ds) + "</span>" : "") +
       (rating ? "<span>" + rating + "</span>" : "") + "</div>" +

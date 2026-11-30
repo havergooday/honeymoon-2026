@@ -5074,7 +5074,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "prunier": {
    "id": "prunier",
@@ -5134,7 +5135,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "antiquaires": {
    "id": "antiquaires",
@@ -5197,7 +5199,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "maison-park": {
    "id": "maison-park",
@@ -5247,7 +5250,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "biglove": {
    "id": "biglove",
@@ -5297,7 +5301,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "happatei": {
    "id": "happatei",
@@ -5349,7 +5354,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "mama-curry": {
    "id": "mama-curry",
@@ -5395,7 +5401,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "sanukiya": {
    "id": "sanukiya",
@@ -5450,7 +5457,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "kodawari-tsukiji": {
    "id": "kodawari-tsukiji",
@@ -5506,7 +5514,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "kodawari-ueno": {
    "id": "kodawari-ueno",
@@ -5552,7 +5561,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "stohrer": {
    "id": "stohrer",
@@ -5609,7 +5619,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "mille-un": {
    "id": "mille-un",
@@ -5660,7 +5671,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "oberkampf": {
    "id": "oberkampf",
@@ -5703,7 +5715,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "bac-a-glaces": {
    "id": "bac-a-glaces",
@@ -5749,7 +5762,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "pozzetto": {
    "id": "pozzetto",
@@ -5795,7 +5809,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "bachir": {
    "id": "bachir",
@@ -5845,7 +5860,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "dalbodree": {
    "id": "dalbodree",
@@ -5891,7 +5907,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "as-du-fallafel": {
    "id": "as-du-fallafel",
@@ -5951,7 +5968,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "angelina": {
    "id": "angelina",
@@ -6014,7 +6032,8 @@
     ]
    },
    "rating": null,
-   "city": "paris"
+   "city": "paris",
+   "pick": true
   },
   "soul-kitchen-plaza": {
    "id": "soul-kitchen-plaza",
