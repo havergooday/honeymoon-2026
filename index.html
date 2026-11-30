@@ -113,6 +113,11 @@
     display: inline-block; padding: 10px 16px; border-radius: 999px; text-decoration: none;
     font-weight: 600; font-size: 0.95rem; border: 2px solid var(--ink); color: var(--ink); background: var(--card);
   }
+  .plan-link {
+    display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px;
+    font-weight: 700; font-size: 0.92rem; color: var(--c); text-decoration: none;
+  }
+  .plan-link:hover { text-decoration: underline; }
   .sights-more {
     display: inline-block; margin-top: 12px; padding: 8px 14px; border-radius: 8px; text-decoration: none;
     font-weight: 700; font-size: 0.92rem; color: #fff; background: var(--c);
@@ -176,6 +181,7 @@
   .tag.inc { background: #E3EEE6; color: #2B6A3F; }
   .tag.gift { background: var(--c); color: #fff; }
   .tag.self { background: #ECEDF1; color: var(--muted); }
+  .tag.booked { background: var(--ink); color: #fff; }
   .note { font-size: 0.9rem; color: var(--muted); }
   .warn { font-size: 0.9rem; color: var(--roma); }
 
@@ -316,7 +322,7 @@
   }
   @media print {
     body { background: #fff; font-size: 12px; }
-    .today-link, .sights-link, .sights-more, .route, button.show-big:not(.phrase), dialog.big { display: none; }
+    .today-link, .sights-link, .sights-more, .plan-link, .route, button.show-big:not(.phrase), dialog.big { display: none; }
     details.sights { break-inside: avoid; }
     details.more { border: 0; }
     details.more > summary::before { content: ""; }
@@ -344,6 +350,7 @@
   <div class="hero-links">
     <a class="today-link" id="todayLink" href="#">오늘 일정 보기</a>
     <a class="sights-link" href="sights.html">가볼 만한 곳 사진으로 보기</a>
+    <a class="sights-link" href="plan.html">날짜별 자유시간·식사 추천</a>
   </div>
 </header>
 
@@ -497,6 +504,7 @@
           <li><span class="t soft">저녁</span><span>New Hotel Lafayette 체크인 후 자유 시간</span></li>
         </ul>
         <div class="meals">조식 기내식, 중식 기내식, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2026-12-28">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -518,6 +526,7 @@
           </div>
         </details>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2026-12-29">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -555,6 +564,7 @@
           </div>
         </details>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2026-12-30">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -567,6 +577,7 @@
           <li><span class="t soft">종일</span><span>파리 자유 관광 <span class="tag self">개별</span><br><span class="note">12/31과 1/1에는 현지 가이드 투어가 열리지 않습니다.</span></span></li>
         </ul>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2026-12-31">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -619,6 +630,7 @@
         </ul>
         <p class="note">유럽 내 항공은 저비용 항공 기준으로 위탁 수하물이 1인 1개, 15~20kg입니다. 짐이 더 있으면 탑승 한 달~2주 전(12/18 무렵)까지 항공사 웹사이트에서 추가 수하물을 신청해야 합니다.</p>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2027-01-01">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -645,6 +657,7 @@
           </div>
         </details>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2027-01-02">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -697,6 +710,7 @@
           <li><span class="t soft">오후</span><span>Hotel Albani Firenze에 짐을 두고 피렌체 자유 관광 <span class="tag self">개별</span><br><span class="note">체크인 시간 전이면 호텔에 짐을 맡기면 됩니다.</span></span></li>
         </ul>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2027-01-03">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -707,9 +721,11 @@
         <h4><span class="place">피렌체</span> 자유 관광</h4>
         <ul class="plan">
           <li><span class="t soft">종일</span><span>르네상스 거장들의 발자취를 따라 걷는 하루 <span class="tag self">개별</span><br>산타마리아노벨라 성당, 조토의 종탑, 두오모, 베키오 궁전, 베키오 다리, 미켈란젤로 광장</span></li>
+          <li><span class="t">19:00</span><span>Trattoria Zà Zà 저녁 식사 <span class="tag booked">예약 완료</span><br>2인 예약. 중앙시장 앞 Piazza del Mercato Centrale 26r, 호텔에서 직선 약 350m(걸어서 5분 안팎). <a href="https://www.google.com/maps/search/?api=1&amp;query=Trattoria+Z%C3%A0+Z%C3%A0%2C+Piazza+del+Mercato+Centrale+26r%2C+50123+Firenze" target="_blank" rel="noopener">Google 지도</a> · <a href="https://trattoriazaza.it" target="_blank" rel="noopener">공식 사이트</a></span></li>
         </ul>
         <p class="warn">우피치 미술관은 보통 월요일에 쉽니다. 우피치는 1/5(화) 낮에 다녀오는 것을 권합니다.</p>
-        <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <div class="meals">조식 호텔, 중식 자유, 석식 Trattoria Zà Zà (예약 완료)</div>
+        <a class="plan-link" href="plan.html#d2027-01-04">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -764,6 +780,7 @@
           <li><span class="t soft">20시 전후</span><span>로마 테르미니역 도착, Hotel Diana Roof Garden으로 걸어서 이동해 체크인 (약 10분)</span></li>
         </ul>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2027-01-05">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -784,6 +801,7 @@
         </details>
         <p class="note">1월 6일은 이탈리아 공휴일(주현절)이라 바티칸 박물관이 쉬고, 일부 상점·명소가 단축 운영할 수 있습니다.</p>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2027-01-06">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -809,6 +827,7 @@
           </div>
         </details>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
+        <a class="plan-link" href="plan.html#d2027-01-07">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 
@@ -823,6 +842,7 @@
           <li><span class="t">22:00</span><span>로마 출발, 아시아나 OZ562</span></li>
         </ul>
         <div class="meals">조식 호텔, 중식 자유, 석식 기내식</div>
+        <a class="plan-link" href="plan.html#d2027-01-08">이날 자유시간·식사 추천 →</a>
       </div>
     </article>
 

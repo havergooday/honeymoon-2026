@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#172033">
+<title>날짜별 자유시간·식사 추천 — 파리에서 로마까지</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/pretendard-subset.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Pretendard Variable"; src: url("fonts/pretendard-subset.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; src: url("fonts/noto-serif-kr-subset.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+  :root {
+    --paper: #F5F6F8; --card: #FFFFFF; --ink: #172033; --muted: #5D6678; --line: #DCE0E7;
+    --paris: #34508F; --venezia: #157F86; --firenze: #A0721A; --roma: #9E2F37;
+    --serif: "Noto Serif KR", "Apple SD Gothic Neo", serif;
+    --sans: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.65; word-break: keep-all; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--paris); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  .c-paris { --c: var(--paris); } .c-venezia { --c: var(--venezia); } .c-firenze { --c: var(--firenze); } .c-roma { --c: var(--roma); }
+
+  .top { padding: 20px 0 8px; }
+  .back { display: inline-block; font-size: 0.92rem; font-weight: 600; color: var(--muted); text-decoration: none; padding: 8px 0; }
+  .back:hover { color: var(--ink); text-decoration: underline; }
+  .top h1 { font-family: var(--serif); font-weight: 900; font-size: clamp(1.9rem, 6.5vw, 3rem); line-height: 1.2; letter-spacing: -0.02em; margin: 12px 0 8px; }
+  .top p { margin: 0 0 6px; color: var(--muted); }
+  .key { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 12px 0 0; font-size: 0.85rem; color: var(--muted); align-items: center; }
+
+  /* 상태 알약: 상태만 채색 */
+  .st { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; line-height: 1.6; white-space: nowrap; vertical-align: 1px; }
+  .st-fix { background: var(--ink); color: #fff; }
+  .st-rec { background: #fff; color: var(--c, var(--ink)); box-shadow: inset 0 0 0 1.5px var(--c, var(--ink)); }
+  .st-alt { background: #ECEDF1; color: #3D4555; }
+  .st-chk { background: #FFF1D0; color: #7A4B00; }
+  .st-out { background: #F6E3E3; color: #8E2A2A; }
+  .score { display: inline-block; font-size: 0.8rem; font-weight: 800; color: var(--c, var(--ink)); white-space: nowrap; }
+  .score small { font-weight: 600; color: var(--muted); }
+
+  /* 날짜 바로 가기 */
+  nav.days { position: sticky; top: 0; z-index: 5; background: rgba(245, 246, 248, 0.97); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); margin-top: 18px; }
+  nav.days ol { list-style: none; margin: 0 auto; padding: 10px 20px; max-width: 980px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: thin; }
+  nav.days a { display: block; min-width: 58px; padding: 6px 8px 5px; border-radius: 10px; text-decoration: none; text-align: center; border: 1px solid var(--line); background: var(--card); line-height: 1.25; }
+  nav.days .dd { display: block; font-weight: 800; font-size: 0.95rem; color: var(--ink); white-space: nowrap; }
+  nav.days .dc { display: block; font-size: 0.75rem; color: var(--c); font-weight: 700; }
+  nav.days a[aria-current="true"] { background: var(--c); border-color: var(--c); }
+  nav.days a[aria-current="true"] .dd, nav.days a[aria-current="true"] .dc { color: #fff; }
+
+  /* 날짜 */
+  section.day { padding: 26px 0 8px; scroll-margin-top: 80px; }
+  .js section.day { display: none; }
+  .js section.day.show { display: block; }
+  .day-head h2 { font-family: var(--serif); font-weight: 900; font-size: clamp(1.6rem, 6vw, 2.2rem); line-height: 1.2; margin: 0; color: var(--c); }
+  .day-head .sub { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; }
+  .day-head .theme { margin: 8px 0 0; font-weight: 600; }
+  h3.sec { font-size: 1.05rem; margin: 26px 0 10px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  h3.sec small { font-weight: 500; color: var(--muted); font-size: 0.85rem; }
+
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .box.fixed { border-top: 4px solid var(--ink); border-radius: 0 0 12px 12px; }
+  ul.fx { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  ul.fx li { display: grid; grid-template-columns: 64px 1fr; gap: 10px; font-size: 0.95rem; }
+  ul.fx .t { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .free { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); display: grid; gap: 4px; font-size: 0.93rem; }
+  .free b { color: var(--c); }
+
+  /* 예약 완료 식사 */
+  .booked { margin-top: 14px; background: var(--card); border: 2px solid var(--ink); border-radius: 12px; padding: 14px 16px; }
+  .booked h4 { margin: 0 0 4px; font-size: 1.1rem; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .booked .meta { font-size: 0.92rem; color: var(--muted); margin: 0 0 8px; }
+  .combo { display: grid; gap: 10px; margin: 10px 0; }
+  .combo > div { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .combo h5 { margin: 0 0 4px; font-size: 0.95rem; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .combo ul { margin: 0; padding-left: 1.1em; font-size: 0.9rem; }
+  .combo p { margin: 4px 0 0; font-size: 0.85rem; color: var(--muted); }
+
+  /* 코스 */
+  details.course { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 12px 12px 0; margin-bottom: 10px; }
+  details.course > summary { cursor: pointer; list-style: none; padding: 12px 14px; min-height: 44px; }
+  details.course > summary::-webkit-details-marker { display: none; }
+  details.course > summary .k { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--c); color: #fff; font-weight: 800; font-size: 0.85rem; margin-right: 8px; }
+  details.course > summary .ct { font-weight: 700; }
+  details.course > summary .cm { display: block; font-size: 0.85rem; color: var(--muted); margin-top: 2px; padding-left: 34px; }
+  .course-body { padding: 0 14px 14px 48px; font-size: 0.93rem; }
+  .course-body ol { margin: 0 0 8px; padding-left: 1.2em; }
+  .course-body ol li { margin: 2px 0; }
+  .course-body p { margin: 4px 0; }
+  .course-body .pc { color: var(--muted); }
+
+  /* 카드 */
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+  .card .ph { display: block; width: 100%; height: 150px; object-fit: cover; background: #E6E8EC; }
+  .card .bd { padding: 12px 14px; display: grid; gap: 4px; }
+  .grid > *, .card .bd { min-width: 0; }
+  .card .st, .booked .st { white-space: normal; border-radius: 10px; text-align: left; }
+  .card .why, .card .menu, .card h4 { overflow-wrap: anywhere; }
+  .card .cr { margin: 0; padding: 2px 10px 0; text-align: right; font-size: 0.75rem; color: var(--muted); }
+  .card .cr a { color: inherit; }
+  .card h4 { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+  .card h4 .o { display: block; font-weight: 500; font-size: 0.85rem; color: var(--muted); }
+  .card .row { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 0.85rem; color: var(--muted); }
+  .card .why { margin: 2px 0 0; font-size: 0.92rem; }
+  .card .menu { margin: 2px 0 0; font-size: 0.9rem; }
+  .card .menu b { font-weight: 700; }
+  .fit { display: inline-block; padding: 0 7px; border-radius: 6px; background: #ECEDF1; color: #3D4555; font-size: 0.78rem; font-weight: 700; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 4px; font-size: 0.88rem; font-weight: 700; }
+  .links a { text-decoration-color: var(--line); text-underline-offset: 3px; padding: 4px 0; }
+  details.more { border-top: 1px solid var(--line); }
+  details.more > summary { cursor: pointer; padding: 10px 14px; font-size: 0.88rem; font-weight: 700; color: var(--muted); min-height: 44px; display: flex; align-items: center; }
+  details.more dl { margin: 0; padding: 0 14px 12px; display: grid; grid-template-columns: 76px 1fr; gap: 4px 10px; font-size: 0.88rem; }
+  details.more dt { color: var(--muted); }
+  details.more dd { margin: 0; }
+  .src { font-size: 0.8rem; color: var(--muted); }
+  .src a { color: var(--muted); }
+
+  .slot { margin: 18px 0 8px; font-weight: 800; font-size: 0.98rem; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .slot small { font-weight: 500; color: var(--muted); font-size: 0.85rem; }
+  ul.notes { margin: 0; padding-left: 1.2em; font-size: 0.93rem; }
+  ul.notes li { margin: 3px 0; }
+
+  /* 공통 정보 */
+  section.common { padding: 34px 0 10px; border-top: 1px solid var(--line); margin-top: 30px; }
+  section.common h2 { font-family: var(--serif); font-size: 1.5rem; margin: 0 0 10px; }
+  section.common details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; }
+  section.common details > summary { cursor: pointer; padding: 12px 14px; font-weight: 700; min-height: 44px; }
+  section.common .in { padding: 0 14px 12px; font-size: 0.93rem; }
+  footer { padding: 30px 0 60px; font-size: 0.85rem; color: var(--muted); }
+  .loading { padding: 30px 0; color: var(--muted); }
+  @media print { nav.days { display: none; } .js section.day { display: block; } details { break-inside: avoid; } }
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<div class="wrap top">
+  <a class="back" id="backLink" href="./">← 일정으로 돌아가기</a>
+  <h1>날짜별 자유시간·식사 추천</h1>
+  <p>여행사 확정 일정은 그대로 두고, 그 사이 자유시간에 고를 수 있는 코스와 식당 후보를 모았습니다. 일정을 채우려는 목록이 아니라, 그날 상황에 맞춰 고르는 메뉴판입니다.</p>
+  <div class="key" aria-label="표시 설명">
+    <span class="st st-fix">확정</span><span class="st st-rec" style="--c: var(--ink)">추천</span><span class="st st-alt">대안</span><span class="st st-chk">확인 필요</span><span class="st st-out">제외</span>
+    <span>점수는 고르기 쉽게 매긴 주관 평가(100점)입니다.</span>
+  </div>
+</div>
+<nav class="days" aria-label="날짜 바로 가기"><ol id="dayNav"></ol></nav>
+<main class="wrap" id="main"><p class="loading">불러오는 중입니다…</p></main>
+<div class="wrap"><section class="common" id="common"></section></div>
+<footer class="wrap" id="foot"></footer>
+
+<script>
+(function () {
+  var D, P, R;
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var CITY = { paris: "파리", venezia: "베네치아", firenze: "피렌체", roma: "로마" };
+  var gm = function (q) { return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q); };
+
+  // 유로 금액 문자열 → 참고 원화
+  function krw(s) {
+    if (!s || s.indexOf("€") < 0 || !D.fx) return "";
+    var m = s.replace(/,/g, "").match(/\d+(?:\.\d+)?/g);
+    if (!m) return "";
+    var n = m.slice(0, 2).map(function (x) { return Math.round(parseFloat(x) * D.fx.rate / 10000 * 10) / 10; });
+    var f = function (v) { return (v >= 10 ? Math.round(v) : v) + ""; };
+    return "약 " + (n.length > 1 && n[1] > n[0] ? f(n[0]) + "~" + f(n[1]) : f(n[0])) + "만 원";
+  }
+  function stClass(s) {
+    s = s || "";
+    if (/예약 완료|확정/.test(s)) return "st-fix";
+    if (/^\s*(휴관|휴무|제외|불가|문 닫)/.test(s)) return "st-out";
+    if (/확인|미정|미발표|예년|예상|엇갈/.test(s)) return "st-chk";
+    if (/대안|우천|비 오는/.test(s)) return "st-alt";
+    return "st-rec";
+  }
+  function srcs(list) {
+    if (!list || !list.length) return "";
+    return '<p class="src">출처: ' + list.map(function (s) { return s.u ? '<a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t || "링크") + "</a>" : esc(s.t); }).join(" · ") + "</p>";
+  }
+  function dl(rows) {
+    var h = "";
+    rows.forEach(function (r) { if (r[1]) h += "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; });
+    return h ? "<dl>" + h + "</dl>" : "";
+  }
+  // 문장 속 place:id / rest:id 를 이름 링크로 바꾼다
+  function stepHtml(s) {
+    return esc(s).replace(/(place|rest):([\w-]+)/g, function (all, kind, id) {
+      var o = kind === "place" ? P[id] : R[id];
+      if (!o) return id;
+      return '<a href="#' + (kind === "place" ? "p-" : "r-") + id + '">' + esc(kind === "place" ? o.ko : o.name) + "</a>";
+    });
+  }
+  function routeUrl(steps) {
+    var q = [];
+    steps.forEach(function (s) {
+      // 한 단계에 여러 곳이 있으면(“A 또는 B”) 첫 번째만 동선에 넣는다
+      var m = /(place|rest):([\w-]+)/.exec(s);
+      if (!m) return;
+      var o = m[1] === "place" ? P[m[2]] : R[m[2]];
+      if (o && o.maps_q && q[q.length - 1] !== o.maps_q) q.push(o.maps_q);
+    });
+    if (q.length < 2) return "";
+    var u = "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=" + encodeURIComponent(q[0]) + "&destination=" + encodeURIComponent(q[q.length - 1]);
+    if (q.length > 2) u += "&waypoints=" + encodeURIComponent(q.slice(1, -1).slice(0, 8).join("|"));
+    return u;
+  }
+
+  function placeCard(id, date) {
+    var p = P[id]; if (!p) return "";
+    var ds = (p.dates && p.dates[date]) || "";
+    var img = p.img ? '<img class="ph" src="' + esc(p.img) + '" alt="" loading="lazy" width="720" height="540">' +
+      (p.credit ? '<p class="cr">사진: <a href="' + esc(p.credit.u) + '" target="_blank" rel="noopener">' + esc(p.credit.by) + ", " + esc(p.credit.lic) + "</a></p>" : "") : "";
+    var more = dl([
+      ["가는 법", esc(p.transport)], ["머무는 시간", esc(p.stay)], ["좋은 때", esc(p.best_time)], ["요금", esc(p.fee)],
+      ["운영", esc(p.hours)], ["예약", esc(p.reserve)], ["실내·외", p.indoor === true ? "실내" : p.indoor === false ? "실외" : ""],
+      ["체력", p.effort ? ["", "가벼움", "보통", "많이 걸음"][p.effort] : ""], ["주의", esc(p.caution)]
+    ]);
+    var links = '<div class="links">' + (p.maps_q ? '<a href="' + gm(p.maps_q) + '" target="_blank" rel="noopener">Google 지도</a>' : "") +
+      (p.reserve_url ? '<a href="' + esc(p.reserve_url) + '" target="_blank" rel="noopener">예약</a>' : "") +
+      (p.official_url ? '<a href="' + esc(p.official_url) + '" target="_blank" rel="noopener">공식 사이트</a>' : "") +
+      (p.sight ? '<a href="sights.html#' + esc(p.sight) + '">사진·설명</a>' : "") + "</div>";
+    return '<article class="card" id="p-' + esc(id) + '">' + img + '<div class="bd"><h4>' + esc(p.ko) + '<span class="o">' + esc(p.orig) + "</span></h4>" +
+      '<div class="row">' + (p.score ? '<span class="score">' + p.score.total + "<small>점</small></span>" : "") +
+      (ds ? '<span class="st ' + stClass(ds) + '">' + esc(ds) + "</span>" : "") +
+      (p.reserve && /필수|권장/.test(p.reserve) ? '<span class="st st-chk">예약 ' + esc(p.reserve) + "</span>" : "") + "</div>" +
+      '<div class="row">' + [p.stay && "약 " + esc(p.stay).replace(/^약\s*/, ""), p.fee && esc(p.fee.split(/[(,]/)[0]), p.kind && esc(p.kind)].filter(Boolean).join(" · ") + "</div>" +
+      '<p class="why">' + esc(p.why || p.summary) + "</p>" + links + "</div>" +
+      (more || p.sources ? '<details class="more"><summary>자세히</summary>' + more + '<div style="padding:0 14px 12px">' + srcs(p.sources) + "</div></details>" : "") + "</article>";
+  }
+
+  function restCard(id, date) {
+    var r = R[id]; if (!r) return "";
+    var ds = (r.dates && r.dates[date]) || "";
+    var menu = (r.menu || []).slice(0, 3).map(function (m) { return "<b>" + esc(m.n) + "</b>" + (m.p ? " " + esc(m.p) : ""); }).join(" · ");
+    var two = r.two ? "2인 " + esc(r.two) + (krw(r.two) ? " (" + krw(r.two) + ")" : "") : "";
+    var rating = r.rating && r.rating.v ? esc(r.rating.src || "평점") + " " + r.rating.v + (r.rating.n ? " (" + Number(r.rating.n).toLocaleString("ko-KR") + ")" : "") : "";
+    var more = dl([
+      ["메뉴", (r.menu || []).map(function (m) { return esc(m.n) + (m.p ? " " + esc(m.p) : ""); }).join("<br>")],
+      ["1인", esc(r.pp)], ["영업", esc(r.hours)], ["예약", esc(r.reserve)], ["위치", esc(r.address)], ["분위기", esc(r.vibe)],
+      ["후기", esc(r.reviews)], ["주의", esc(r.caution)]
+    ]);
+    var links = '<div class="links">' + (r.maps_q ? '<a href="' + gm(r.maps_q) + '" target="_blank" rel="noopener">Google 지도</a>' : "") +
+      (r.reserve_url ? '<a href="' + esc(r.reserve_url) + '" target="_blank" rel="noopener">예약</a>' : "") +
+      (r.official_url ? '<a href="' + esc(r.official_url) + '" target="_blank" rel="noopener">공식 사이트</a>' : "") + "</div>";
+    return '<article class="card" id="r-' + esc(id) + '"><div class="bd"><h4>' + esc(r.name) + '<span class="o">' + esc(r.cuisine) + (r.area ? " · " + esc(r.area) : "") + "</span></h4>" +
+      '<div class="row">' + (r.score ? '<span class="score">' + r.score.total + "<small>점</small></span>" : "") +
+      (ds ? '<span class="st ' + stClass(ds) + '">' + esc(ds) + "</span>" : "") +
+      (rating ? "<span>" + rating + "</span>" : "") + "</div>" +
+      (menu ? '<p class="menu">' + menu + "</p>" : "") +
+      (two ? '<div class="row">' + two + "</div>" : "") +
+      ((r.fits || []).length ? '<div class="row">' + r.fits.map(function (f) { return '<span class="fit">' + esc(f) + "</span>"; }).join(" ") + "</div>" : "") +
+      '<p class="why">' + esc(r.why) + "</p>" + links + "</div>" +
+      '<details class="more"><summary>자세히</summary>' + more + '<div style="padding:0 14px 12px">' + srcs(r.sources) + "</div></details></article>";
+  }
+
+  function bookedCard(b) {
+    var r = R[b.id] || {};
+    var combos = (b.combos || []).map(function (c) {
+      return "<div><h5><span>" + esc(c.key) + "</span><span>" + esc(c.total) + (krw(c.total) ? " · " + krw(c.total) : "") + "</span></h5><ul>" +
+        (c.items || []).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" + (c.note ? "<p>" + esc(c.note) + "</p>" : "") + "</div>";
+    }).join("");
+    var menu = (b.menu || []).map(function (m) { return "<b>" + esc(m.n) + "</b>" + (m.p ? " " + esc(m.p) : "") + (m.note ? '<br><span class="src">' + esc(m.note) + "</span>" : ""); }).join("<br>");
+    var ways = (b.from_michelangelo || []).map(function (w) {
+      return "<li><b>" + esc(w.how) + "</b> " + esc(w.time || "") + (w.depart ? "<br>출발: " + esc(w.depart) : "") + (w.route ? "<br>" + esc(w.route) : "") +
+        (w.ticket ? "<br>표: " + esc(w.ticket) : "") + (w.fare ? "<br>요금: " + esc(w.fare) : "") + (w.note ? '<br><span class="src">' + esc(w.note) + "</span>" : "") + "</li>"; }).join("");
+    return '<div class="booked" id="r-' + esc(b.id) + '"><h4><span class="st st-fix">예약 완료</span>' + esc(b.time) + " " + esc(r.name || b.name) + "</h4>" +
+      '<p class="meta">' + esc(b.people) + "인 · " + esc(r.address || "") + " · 예약번호 등 세부 내용은 예약 확인서를 보세요</p>" +
+      (b.recommended_plan ? '<p style="margin:0 0 8px;font-size:0.93rem"><b>도착 계획</b> ' + esc(b.recommended_plan) + "</p>" : "") +
+      (combos ? "<b>2인 추천 주문 조합</b>" + (b.price_basis ? ' <span class="st st-chk">가격 추정</span><p class="src" style="margin:4px 0 0">' + esc(b.price_basis) + "</p>" : "") + "<div class=\"combo\">" + combos + "</div>" : "") +
+      '<div class="links">' + (r.maps_q ? '<a href="' + gm(r.maps_q) + '" target="_blank" rel="noopener">Google 지도</a>' : "") + (r.official_url ? '<a href="' + esc(r.official_url) + '" target="_blank" rel="noopener">공식 사이트</a>' : "") + "</div>" +
+      '<details class="more"><summary>메뉴·가격, 가는 법, 주의사항</summary>' + dl([["메뉴", menu], ["자릿세", esc(b.coperto)], ["가는 법", ways ? "<ul class=\"notes\">" + ways + "</ul>" : ""], ["돌아가기", esc(b.back_to_hotel)],
+        ["팁", (b.tips || []).map(esc).join("<br>")]]) + '<div style="padding:0 14px 12px">' + srcs(b.sources) + "</div></details></div>";
+  }
+
+  function dayHtml(d) {
+    var h = '<section class="day c-' + d.city + '" id="' + d.id + '"><div class="day-head"><h2>' + esc(d.title) + '</h2><p class="sub">' + esc(d.sub) + "</p>" +
+      (d.theme ? '<p class="theme">' + esc(d.theme) + "</p>" : "") + "</div>";
+    // 확정 일정
+    h += '<h3 class="sec">확정 일정 <small>여행사 일정과 예약 완료만</small></h3><div class="box fixed"><ul class="fx">' +
+      (d.fixed || []).map(function (f) { return '<li><span class="t">' + esc(f.t) + "</span><span>" + esc(f.x) + (f.st ? ' <span class="st st-fix">' + esc(f.st) + "</span>" : "") + "</span></li>"; }).join("") + "</ul>";
+    if (d.free && d.free.length) {
+      h += '<div class="free">' + d.free.map(function (f) { return "<span><b>자유 " + esc(f.from) + "~" + esc(f.to) + "</b> " + esc(f.note || "") + "</span>"; }).join("") +
+        (d.meals_need ? "<span>개별 식사: " + esc(d.meals_need) + "</span>" : "") + "</div>";
+    }
+    h += "</div>";
+    (D.booked || []).forEach(function (b) { if (b.date === d.date) h += bookedCard(b); });
+    // 코스
+    if (d.courses && d.courses.length) {
+      h += '<h3 class="sec">자유시간 추천 코스 <small>하나를 골라 쓰는 선택지입니다</small></h3>';
+      d.courses.forEach(function (c, i) {
+        var ru = routeUrl(c.steps || []);
+        h += '<details class="course"' + (i === 0 ? " open" : "") + '><summary><span class="k">' + esc(c.key) + '</span><span class="ct">' + esc(c.title) + '</span><span class="cm">' + [c.dur, c.cost].filter(Boolean).map(esc).join(" · ") + "</span></summary>" +
+          '<div class="course-body"><ol>' + (c.steps || []).map(function (s) { return "<li>" + stepHtml(s) + "</li>"; }).join("") + "</ol>" +
+          (c.why ? "<p>" + esc(c.why) + "</p>" : "") + (c.pros ? '<p class="pc">좋은 점: ' + esc(c.pros) + "</p>" : "") + (c.cons ? '<p class="pc">아쉬운 점: ' + esc(c.cons) + "</p>" : "") +
+          (ru ? '<div class="links"><a href="' + ru + '" target="_blank" rel="noopener">코스 길 보기 (Google 지도)</a></div>' : "") + "</div></details>";
+      });
+    }
+    // 장소 후보
+    if (d.places && d.places.length) {
+      h += '<h3 class="sec">가볼 만한 곳 후보 <small>점수순</small></h3><div class="grid">' +
+        d.places.slice().sort(function (a, b) { return ((P[b] || {}).score || {}).total - ((P[a] || {}).score || {}).total; }).map(function (id) { return placeCard(id, d.date); }).join("") + "</div>";
+    }
+    // 식사 후보
+    if (d.meals && d.meals.length) {
+      h += '<h3 class="sec">식사 후보 <small>시간대별, 점수순</small></h3>';
+      d.meals.forEach(function (m) {
+        h += '<p class="slot">' + esc(m.slot) + (m.note ? " <small>" + esc(m.note) + "</small>" : "") + '</p><div class="grid">' +
+          (m.ids || []).slice().sort(function (a, b) { return ((R[b] || {}).score || {}).total - ((R[a] || {}).score || {}).total; }).map(function (id) { return restCard(id, d.date); }).join("") + "</div>";
+      });
+    }
+    if (d.notes && d.notes.length) h += '<h3 class="sec">알아둘 것</h3><div class="box"><ul class="notes">' + d.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul></div>";
+    return h + "</section>";
+  }
+
+  function commonHtml() {
+    var h = "<h2>여행 전체에 해당하는 정보</h2>";
+    var need = [], booked = {}, order = { paris: 0, venezia: 1, firenze: 2, roma: 3 };
+    (D.booked || []).forEach(function (b) { booked[b.id] = b; });
+    Object.keys(P).forEach(function (k) { var p = P[k]; if (p.reserve && /필수|권장/.test(p.reserve)) need.push({ lv: /필수/.test(p.reserve) ? "필수" : "권장", name: p.ko, u: p.reserve_url || p.official_url, city: p.city, href: "#p-" + k }); });
+    Object.keys(R).forEach(function (k) { var r = R[k]; if (booked[k]) return; if (r.reserve && /필수|권장/.test(r.reserve)) need.push({ lv: /필수/.test(r.reserve) ? "필수" : "권장", name: r.name, u: r.reserve_url || r.official_url, city: r.city, href: "#r-" + k }); });
+    need.sort(function (a, b) { return (order[a.city] - order[b.city]) || ((a.lv === "필수" ? 0 : 1) - (b.lv === "필수" ? 0 : 1)); });
+    var li = function (n) { return "<li><span class=\"st " + (n.lv === "필수" ? "st-chk" : "st-alt") + "\">" + n.lv + "</span> " + (n.u ? '<a href="' + esc(n.u) + '" target="_blank" rel="noopener">' + esc(n.name) + "</a>" : esc(n.name)) + "</li>"; };
+    var byCity = "";
+    ["paris", "venezia", "firenze", "roma"].forEach(function (c) {
+      var list = need.filter(function (n) { return n.city === c; });
+      if (list.length) byCity += "<p><b>" + CITY[c] + "</b></p><ul class=\"notes\">" + list.map(li).join("") + "</ul>";
+    });
+    var bk = (D.booked || []).map(function (b) { return '<li><span class="st st-fix">예약 완료</span> ' + esc(b.date) + " " + esc(b.time) + " " + esc((R[b.id] || {}).name || b.id) + " (" + esc(b.people) + "인)</li>"; }).join("");
+    h += "<details><summary>예약 완료 · 사전 예약이 필요하거나 권장되는 곳 (" + need.length + ")</summary><div class=\"in\">" +
+      (bk ? "<p><b>예약 완료</b></p><ul class=\"notes\">" + bk + "</ul>" : "") + "<p class=\"src\">필수는 미리 예약하지 않으면 들어가기 어렵거나 자리가 없을 가능성이 큰 곳, 권장은 줄을 줄이거나 자리를 확보하려면 예약하면 좋은 곳입니다.</p>" + byCity + "</div></details>";
+    if (D.events && D.events.length) h += "<details><summary>연말연시 행사</summary><div class=\"in\"><ul class=\"notes\">" + D.events.map(function (e) {
+      return "<li><span class=\"st " + stClass(e.status) + "\">" + esc(e.status) + "</span> <b>" + esc(e.date || "") + " " + esc(e.t) + "</b> — " + esc(e.detail) + srcs(e.sources) + "</li>"; }).join("") + "</ul></div></details>";
+    if (D.seasonal) h += "<details><summary>겨울·연말연시 주의사항</summary><div class=\"in\">" + Object.keys(D.seasonal).map(function (c) {
+      return "<p><b>" + esc(CITY[c] || c) + "</b></p><ul class=\"notes\">" + D.seasonal[c].map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>"; }).join("") + "</div></details>";
+    if (D.unverified) h += "<details><summary>아직 확인되지 않은 것</summary><div class=\"in\">" + Object.keys(D.unverified).map(function (c) {
+      return "<p><b>" + esc(CITY[c] || c) + "</b></p><ul class=\"notes\">" + D.unverified[c].map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>"; }).join("") + "</div></details>";
+    return h;
+  }
+
+  function show() {
+    var id = (location.hash || "").slice(1), target = null;
+    if (/^d\d{4}-\d\d-\d\d$/.test(id)) target = id;
+    var inner = id && document.getElementById(id);
+    if (!target && inner) { var sec = inner.closest("section.day"); if (sec) target = sec.id; }
+    if (!target) {
+      var t = new Date(), today = "d" + t.getFullYear() + "-" + ("0" + (t.getMonth() + 1)).slice(-2) + "-" + ("0" + t.getDate()).slice(-2);
+      target = document.getElementById(today) ? today : D.days[0].id;
+    }
+    document.querySelectorAll("section.day").forEach(function (s) { s.classList.toggle("show", s.id === target); });
+    document.querySelectorAll("nav.days a").forEach(function (a) { a.setAttribute("aria-current", a.getAttribute("href") === "#" + target ? "true" : "false"); });
+    var cur = document.querySelector('nav.days a[aria-current="true"]'); if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
+    document.getElementById("backLink").href = "./#" + target;
+    if (inner && inner.tagName !== "SECTION") {
+      var nav = document.querySelector("nav.days");
+      var dd = inner.closest("details"); if (dd) dd.open = true;
+      window.scrollTo({ top: inner.getBoundingClientRect().top + window.scrollY - (nav ? nav.offsetHeight : 0) - 10, behavior: "instant" });
+    }
+  }
+
+  fetch("data/plan.json").then(function (r) { return r.json(); }).then(function (data) {
+    D = data; P = data.places || {}; R = data.rests || {};
+    document.getElementById("dayNav").innerHTML = D.days.map(function (d) {
+      return '<li class="c-' + d.city + '"><a href="#' + d.id + '"><span class="dd">' + esc(d.nav) + '</span><span class="dc">' + esc(CITY[d.city]) + "</span></a></li>"; }).join("");
+    document.getElementById("main").innerHTML = D.days.map(dayHtml).join("");
+    document.getElementById("common").innerHTML = commonHtml();
+    document.getElementById("foot").innerHTML = esc(D.foot || "");
+    window.addEventListener("hashchange", show);
+    show();
+  }).catch(function () {
+    document.getElementById("main").innerHTML = '<p class="loading">추천 정보를 불러오지 못했습니다. 인터넷에 연결된 상태에서 한 번 열어 두면 다음부터는 끊겨도 열립니다.</p>';
+  });
+
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "127.0.0.1" || location.hostname === "localhost")) { navigator.serviceWorker.register("sw.js"); }
+})();
+</script>
+</body>
+</html>

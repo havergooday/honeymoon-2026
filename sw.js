@@ -1,12 +1,15 @@
 // 오프라인 저장용 서비스 워커
 // - 페이지(HTML): 인터넷이 되면 항상 새로 받고, 끊겼을 때만 저장본을 보여 준다.
+// - 데이터(JSON): 페이지처럼 인터넷 우선, 끊겼을 때만 저장본.
 // - 그림·글꼴·아이콘: 저장본을 먼저 쓴다. 이 파일들을 바꾸면 VERSION 숫자를 올린다.
-const VERSION = "v4";
+const VERSION = "v5";
 const CACHE = "honeymoon-" + VERSION;
 const ASSETS = [
   "./",
   "index.html",
   "sights.html",
+  "plan.html",
+  "data/plan.json",
   "manifest.webmanifest",
   "fonts/pretendard-subset.woff2",
   "fonts/noto-serif-kr-subset.woff2",
@@ -23,6 +26,29 @@ const ASSETS = [
   "img/sights-roma.jpg",
   "img/food-paris.jpg",
   "img/food-paris-zoom.jpg",
+  "img/plan/bargello.jpg",
+  "img/plan/borghese.jpg",
+  "img/plan/burano.jpg",
+  "img/plan/campo-fiori.jpg",
+  "img/plan/canal-grande.jpg",
+  "img/plan/cannaregio.jpg",
+  "img/plan/cappelle-medicee.jpg",
+  "img/plan/champs-elysees-nye.jpg",
+  "img/plan/galeries-lafayette.jpg",
+  "img/plan/grand-palais-glace.jpg",
+  "img/plan/monti.jpg",
+  "img/plan/murano.jpg",
+  "img/plan/officina-smn.jpg",
+  "img/plan/orangerie.jpg",
+  "img/plan/palazzo-massimo.jpg",
+  "img/plan/passages-couverts.jpg",
+  "img/plan/piazza-ferretto.jpg",
+  "img/plan/pincio.jpg",
+  "img/plan/pont-alexandre-iii.jpg",
+  "img/plan/san-miniato.jpg",
+  "img/plan/santo-spirito.jpg",
+  "img/plan/tuileries-noel.jpg",
+  "img/plan/zattere.jpg",
   "img/emoji/1f1eb-1f1f7.png",
   "img/emoji/1f1ee-1f1f9.png",
   "img/emoji/1f1ef-1f1f5.png",
@@ -120,6 +146,19 @@ self.addEventListener("fetch", (event) => {
           return res;
         })
         .catch(() => caches.match(key).then((hit) => hit || caches.match("index.html")))
+    );
+    return;
+  }
+
+  // 추천 데이터(JSON)는 자주 바뀌므로 페이지처럼 인터넷 우선, 끊기면 저장본
+  if (new URL(req.url).pathname.endsWith(".json")) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+          return res;
+        })
+        .catch(() => caches.match(req, { ignoreSearch: true }))
     );
     return;
   }
