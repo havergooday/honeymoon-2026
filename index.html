@@ -256,6 +256,9 @@
     background: #ECEDF1; color: var(--muted); font-size: 0.74rem; font-weight: 700;
   }
   .sg-d { display: block; font-size: 0.9rem; color: var(--muted); }
+  .sg-a { display: block; font-size: 0.8rem; color: var(--muted); }
+  .sg-cat { margin: 16px 0 8px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: 0.9rem; }
+  .sights-body img + .sg-cat { border-top: 0; padding-top: 0; }
 
   /* 크게 보여 주기 */
   button.show-big {
@@ -417,6 +420,60 @@
           </ol>
           <p class="note">이름을 누르면 사진과 자세한 설명이 열립니다. 휴관일과 입장료는 바뀔 수 있으니 가기 전에 확인하세요.</p>
           <a class="sights-more" href="sights.html#paris">파리 명소 사진과 설명 보기</a>
+        </div>
+      </details>
+      <details class="sights food">
+        <summary>맛집 19곳</summary>
+        <div class="sights-body">
+          <p class="note">찾아 둔 맛집을 지도에 번호로 표시했습니다. 이름을 누르면 Google 지도에서 열립니다. 영업시간과 휴무일은 출처마다 달라서 가기 전에 확인하세요.</p>
+          <img src="img/food-paris.jpg" width="600" height="440" loading="lazy" alt="파리 맛집 번호 지도. 점선 네모 안의 6, 7, 8, 15, 16, 19번은 아래 확대 지도에 있습니다.">
+          <img src="img/food-paris-zoom.jpg" width="600" height="430" loading="lazy" alt="오페라에서 루브르 사이 맛집 확대 지도: 6, 7, 8, 15, 16, 19번">
+          <p class="sg-cat">프랑스 요리</p>
+          <ol class="sg">
+          <li><span class="sg-n">1</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Sablaise%2C+28+Rue+Cler%2C+75007+Paris" target="_blank" rel="noopener"><strong>La Sablaise</strong></a><span class="sg-d">생선가게 옆 해산물 식당. 굴, 생선 요리를 편하게 먹는 곳.</span><span class="sg-a">28 Rue Cler, 75007 Paris</span></span></li>
+          <li><span class="sg-n">2</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Prunier%2C+16+Avenue+Victor+Hugo%2C+75116+Paris" target="_blank" rel="noopener"><strong>Restaurant Prunier</strong></a><span class="sg-d">1924년부터 이 자리를 지킨 캐비아·해산물 고급 식당. 아르데코 실내로 유명하고 개선문에서 가깝습니다.</span><span class="sg-a">16 Avenue Victor Hugo, 75116 Paris</span></span></li>
+          <li><span class="sg-n">3</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Les+Antiquaires%2C+13+Rue+du+Bac%2C+75007+Paris" target="_blank" rel="noopener"><strong>Les Antiquaires</strong></a><span class="sg-tag">오리 콩피 (곽범 추천)</span><span class="sg-d">오르세 미술관 근처 모퉁이의 비스트로·브라세리. 오리 콩피, 앙트르코트 같은 프랑스 기본 요리를 아침부터 늦게까지 합니다.</span><span class="sg-a">13 Rue du Bac, 75007 Paris</span></span></li>
+          <li><span class="sg-n">4</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+Park%2C+10+Rue+Desnouettes%2C+75015+Paris" target="_blank" rel="noopener"><strong>Maison Park</strong></a><span class="sg-d">프랑스 요리에 한식을 섞은 퓨전 코스. 15구 주택가의 작은 식당이라 예약하고 가는 편이 좋습니다.</span><span class="sg-a">10 Rue Desnouettes, 75015 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">이탈리아 요리</p>
+          <ol class="sg">
+          <li><span class="sg-n">5</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=BigLove+Caff%C3%A8%2C+30+Rue+Debelleyme%2C+75003+Paris" target="_blank" rel="noopener"><strong>BigLove Caffè</strong></a><span class="sg-d">빅 마마 그룹의 마레 지구 이탈리안. 채식 메뉴만 내고 피자와 브런치로 유명합니다. 줄이 길 수 있어요.</span><span class="sg-a">30 Rue Debelleyme, 75003 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">일본 음식</p>
+          <ol class="sg">
+          <li><span class="sg-n">6</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Happatei%2C+64+Rue+Sainte-Anne%2C+75002+Paris" target="_blank" rel="noopener"><strong>Happatei</strong></a><span class="sg-d">오코노미야키와 다코야키 전문점. 일본 식당이 모인 생탄 거리에 있고, 일요일은 쉽니다.</span><span class="sg-a">64 Rue Sainte-Anne, 75002 Paris</span></span></li>
+          <li><span class="sg-n">7</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mama+Curry%2C+13+Rue+Rameau%2C+75002+Paris" target="_blank" rel="noopener"><strong>Mama Curry</strong></a><span class="sg-d">일본식 카레 전문점. 돈가스 카레가 대표 메뉴이고, 카운터 열 석 남짓이라 금방 찹니다. 일부 사이트에 임시 휴업으로 나와 가기 전에 확인하세요.</span><span class="sg-a">13 Rue Rameau, 75002 Paris</span></span></li>
+          <li><span class="sg-n">8</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sanukiya%2C+9+Rue+d%27Argenteuil%2C+75001+Paris" target="_blank" rel="noopener"><strong>Sanukiya</strong></a><span class="sg-d">사누키식 우동 전문점. 직접 뽑은 면을 따뜻하게도 차갑게도 먹을 수 있습니다. 예약을 받지 않아 줄을 섭니다. 피라미드역에서 걸어서 몇 분.</span><span class="sg-a">9 Rue d&#x27;Argenteuil, 75001 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">제과점</p>
+          <ol class="sg">
+          <li><span class="sg-n">9</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Stohrer%2C+51+Rue+Montorgueil%2C+75002+Paris" target="_blank" rel="noopener"><strong>Stohrer</strong></a><span class="sg-tag">럼 바바</span><span class="sg-d">1730년에 문을 연 파리에서 가장 오래된 제과점. 럼 바바가 대표 메뉴입니다. 몽토르괴유 시장 거리에 있고 연중 문을 엽니다.</span><span class="sg-a">51 Rue Montorgueil, 75002 Paris</span></span></li>
+          <li><span class="sg-n">10</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mille+%26+Un%2C+32+Rue+Saint-Placide%2C+75006+Paris" target="_blank" rel="noopener"><strong>Mille &amp; Un</strong></a><span class="sg-tag">플랑</span><span class="sg-d">한국인이 운영하는 프랑스·한국식 빵집. 2023년 파리 제빵 조합이 뽑은 &#x27;파리 최고의 플랑&#x27;으로 유명합니다.</span><span class="sg-a">32 Rue Saint-Placide, 75006 Paris</span></span></li>
+          <li><span class="sg-n">11</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Boulangerie+P%C3%A2tisserie+Cr%C3%AAperie+Oberkampf%2C+121+Rue+Oberkampf%2C+75011+Paris" target="_blank" rel="noopener"><strong>Boulangerie Pâtisserie Crêperie Oberkampf</strong></a><span class="sg-d">오베르캄프 거리의 동네 빵집 겸 크레프 가게. 인터넷에 정보가 적은 곳입니다. 61번지의 다른 빵집(The French Bastards)과 헷갈리지 않게 주의.</span><span class="sg-a">121 Rue Oberkampf, 75011 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">아이스크림 (글라세)</p>
+          <ol class="sg">
+          <li><span class="sg-n">12</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Bac+%C3%A0+Glaces%2C+109+Rue+du+Bac%2C+75007+Paris" target="_blank" rel="noopener"><strong>Le Bac à Glaces</strong></a><span class="sg-d">색소·보존료 없이 만드는 오래된 수제 아이스크림·셔벗 가게. 봉 마르셰 백화점 근처(세브르바빌론역)에 있습니다.</span><span class="sg-a">109 Rue du Bac, 75007 Paris</span></span></li>
+          <li><span class="sg-n">13</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pozzetto%2C+39+Rue+du+Roi+de+Sicile%2C+75004+Paris" target="_blank" rel="noopener"><strong>Pozzetto</strong></a><span class="sg-d">마레 지구의 이탈리아식 젤라토 가게. 피스타치오와 잔두야가 인기이고, 생폴역에서 가깝습니다. 비에유 뒤 탕플 거리에 한 곳이 더 있습니다.</span><span class="sg-a">39 Rue du Roi de Sicile, 75004 Paris</span></span></li>
+          <li><span class="sg-n">14</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bachir%2C+58+Rue+Rambuteau%2C+75003+Paris" target="_blank" rel="noopener"><strong>Bachir</strong></a><span class="sg-d">레바논식 아이스크림 가게. 쫀득한 우유 아이스크림 &#x27;아슈타&#x27;에 피스타치오를 듬뿍 묻혀 줍니다. 퐁피두 센터 근처이고, 몽마르트르(7 Rue Tardieu, 사크레쾨르 아래)에도 지점이 있습니다.</span><span class="sg-a">58 Rue Rambuteau, 75003 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">라멘</p>
+          <ol class="sg">
+          <li><span class="sg-n">15</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Kodawari+Ramen+%28Tsukiji%29%2C+12+Rue+de+Richelieu%2C+75001+Paris" target="_blank" rel="noopener"><strong>Kodawari Ramen (Tsukiji)</strong></a><span class="sg-d">도쿄 쓰키지 수산시장처럼 꾸민 생선 육수 라멘집. 예약을 받지 않아 줄을 섭니다. 루브르와 팔레 루아얄에서 걸어서 몇 분.</span><span class="sg-a">12 Rue de Richelieu, 75001 Paris</span></span></li>
+          <li><span class="sg-n">16</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Kodawari+Ramen+%28Ueno%29%2C+31+Rue+des+Petits-Champs%2C+75001+Paris" target="_blank" rel="noopener"><strong>Kodawari Ramen (Ueno)</strong></a><span class="sg-d">2026년 7월 문을 연 오리 라멘집. 도쿄 우에노역 철길 아래 포장마차처럼 꾸며 기차가 지나가면 카운터가 흔들립니다. 입구 키오스크로 주문합니다. 쓰키지점에서 걸어서 5분.</span><span class="sg-a">31 Rue des Petits-Champs, 75001 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">카페</p>
+          <ol class="sg">
+          <li><span class="sg-n">17</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+Dalbodr%C3%A9e%2C+48+Boulevard+Saint-Germain%2C+75005+Paris" target="_blank" rel="noopener"><strong>Café Dalbodrée</strong></a><span class="sg-d">한국식 디저트 카페. 빙수, 말차, 생크림 케이크(쇼트케이크)와 라테를 냅니다. 노트르담에서 걸어서 10분 남짓. 월요일 휴무로 나오는 곳이 많습니다.</span><span class="sg-a">48 Boulevard Saint-Germain, 75005 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">팔라펠</p>
+          <ol class="sg">
+          <li><span class="sg-n">18</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=L%27As+du+Fallafel%2C+34+Rue+des+Rosiers%2C+75004+Paris" target="_blank" rel="noopener"><strong>L&#x27;As du Fallafel</strong></a><span class="sg-tag">원조</span><span class="sg-d">마레 지구 로지에 거리의 &#x27;원조&#x27; 팔라펠집. 피타 빵에 팔라펠과 구운 가지를 가득 넣어 줍니다. 줄이 길어도 금방 빠집니다. 토요일은 쉬고 금요일은 일찍 닫습니다.</span><span class="sg-a">34 Rue des Rosiers, 75004 Paris</span></span></li>
+          </ol>
+          <p class="sg-cat">몽블랑</p>
+          <ol class="sg">
+          <li><span class="sg-n">19</span><span class="sg-b"><a href="https://www.google.com/maps/search/?api=1&amp;query=Angelina+Paris+%28Rivoli%29%2C+226+Rue+de+Rivoli%2C+75001+Paris" target="_blank" rel="noopener"><strong>Angelina Paris (Rivoli)</strong></a><span class="sg-tag">몽블랑</span><span class="sg-d">1903년 문을 연 튈르리 정원 맞은편 찻집. 밤 크림 디저트 몽블랑과 진한 핫초콜릿 &#x27;아프리캥&#x27;이 대표 메뉴입니다. 루브르에서 걸어서 10분, 줄이 길 수 있어요.</span><span class="sg-a">226 Rue de Rivoli, 75001 Paris</span></span></li>
+          </ol>
         </div>
       </details>
     </div>

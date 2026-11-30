@@ -1,7 +1,7 @@
 // 오프라인 저장용 서비스 워커
 // - 페이지(HTML): 인터넷이 되면 항상 새로 받고, 끊겼을 때만 저장본을 보여 준다.
 // - 그림·글꼴·아이콘: 저장본을 먼저 쓴다. 이 파일들을 바꾸면 VERSION 숫자를 올린다.
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "honeymoon-" + VERSION;
 const ASSETS = [
   "./",
@@ -21,6 +21,8 @@ const ASSETS = [
   "img/sights-venezia.jpg",
   "img/sights-firenze.jpg",
   "img/sights-roma.jpg",
+  "img/food-paris.jpg",
+  "img/food-paris-zoom.jpg",
   "img/sights/sacre-coeur.jpg",
   "img/sights/garnier.jpg",
   "img/sights/louvre.jpg",
