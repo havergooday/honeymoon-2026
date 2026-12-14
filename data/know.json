@@ -1,0 +1,3261 @@
+{
+ "checked": "2026-12-14",
+ "cities": {
+  "paris": {
+   "intro": "파리는 센강 한가운데 시테섬에서 시작된 도시입니다. 12세기 말 필리프 2세가 성벽과 루브르 요새를 쌓으면서 중세 유럽 최대 도시로 자랐습니다. 19세기 중반 나폴레옹 3세와 오스만 남작이 좁은 골목을 걷어내고 넓은 대로와 크림색 석조 건물을 깔면서 지금의 파리 풍경이 만들어졌습니다. 1889년과 1900년 만국박람회 때 에펠탑, 그랑 팔레, 알렉상드르 3세 다리, 오르세 역이 차례로 세워졌습니다. 그래서 이번 여행 동선은 중세(노트르담·생트샤펠)에서 왕궁(루브르), 제국(개선문), 벨에포크(에펠탑·오페라)로 시간을 거슬러 내려오는 산책이 됩니다.",
+   "words": [
+    {
+     "term": "리브 드루아트 / 리브 고슈 (Rive droite / Rive gauche)",
+     "meaning": "센강 오른쪽 기슭(북쪽)과 왼쪽 기슭(남쪽)입니다. 루브르·샹젤리제·오페라는 오른쪽, 오르세·에펠탑은 왼쪽에 있습니다."
+    },
+    {
+     "term": "아롱디스망 (Arrondissement)",
+     "meaning": "파리의 20개 구입니다. 1구 루브르에서 시작해 달팽이처럼 시계 방향으로 번호가 늘어납니다. 주소 끝 우편번호 750XX의 마지막 두 자리가 구 번호입니다."
+    },
+    {
+     "term": "오스만 양식 (Haussmannien)",
+     "meaning": "19세기 오스만 남작의 파리 대개조 때 지어진 크림색 석조 아파트 양식입니다. 층마다 높이가 맞춰져 있고 2층과 5층에 긴 철제 발코니가 있습니다."
+    },
+    {
+     "term": "벨 에포크 (Belle Époque)",
+     "meaning": "'아름다운 시절'이라는 뜻으로, 19세기 말부터 1914년까지 파리가 가장 화려했던 시기를 말합니다. 에펠탑과 알렉상드르 3세 다리가 이때의 산물입니다."
+    },
+    {
+     "term": "파르비 (Parvis)",
+     "meaning": "성당 앞 광장을 뜻합니다. 노트르담 앞 광장 바닥에는 프랑스 도로 거리의 기준점인 '포앵 제로'가 박혀 있습니다."
+    },
+    {
+     "term": "크레노 (Créneau)",
+     "meaning": "예약 시간대를 뜻합니다. 루브르·생트샤펠·오르세 예약 화면에서 자주 보게 되는 단어입니다."
+    }
+   ],
+   "sights": [
+    {
+     "id": "louvre",
+     "name": "루브르 박물관",
+     "local": "Musée du Louvre",
+     "when": "12/30 가이드 투어 마지막 코스 (내부 약 3시간)",
+     "history": [
+      "루브르는 원래 12세기 말 필리프 2세가 파리 서쪽을 지키려고 세운 요새였습니다. 지금도 지하(쉴리관)에 중세 요새의 성벽 기초가 남아 있어 직접 걸어볼 수 있습니다.",
+      "1546년 프랑수아 1세가 요새를 허물고 르네상스 양식 궁전으로 다시 짓기 시작했습니다. 프랑수아 1세는 레오나르도 다 빈치를 프랑스로 초청했고, 다 빈치가 세상을 떠난 뒤 모나리자를 사들였습니다. 1682년 루이 14세가 베르사유로 거처를 옮기면서 루브르는 왕실 소장품을 보관·전시하는 곳이 되었습니다.",
+      "프랑스 혁명 중인 1793년 8월 10일, 회화 537점과 미술품 184점으로 공공 박물관이 문을 열었습니다. 1803년에는 '나폴레옹 박물관'으로 이름이 바뀌었고, 초대 관장 비방 드농의 이름이 지금 '드농관'에 남아 있습니다.",
+      "1981년 미테랑 대통령이 '그랑 루브르' 계획을 발표했고, 건축가 I. M. 페이가 유리 피라미드를 설계했습니다. 높이 21.6m의 피라미드는 1989년 3월 30일 지하 로비와 함께 문을 열었습니다. 당시에는 '르네상스 궁전에 이집트 무덤을 세운다'는 비판이 거셌지만 지금은 루브르의 상징이 되었습니다.",
+      "2025년 10월 19일 오전, 4인조 절도단이 트럭 사다리차로 아폴론 갤러리 창문을 뚫고 들어와 몇 분 만에 프랑스 왕실 보석 8점(약 8,800만 유로)을 훔쳐 달아났습니다. 외제니 황후의 왕관은 도주 중 떨어뜨려 회수됐지만 파손되었고, 나머지 보석은 아직 찾지 못했다고 보도되었습니다. 이 사건으로 관장이 사임했고, 아폴론 갤러리는 2026년 7월 22일 보석 없이 '17세기 궁전 갤러리' 모습으로 다시 열렸습니다.",
+      "현재 루브르는 '루브르 누벨 르네상스(새 르네상스)' 계획을 진행 중입니다. 2026년 5월 STUDIOS Architecture Paris와 Selldorf Architects 팀이 국제 설계 공모에서 뽑혔습니다. 센강 쪽과 리볼리 거리 쪽에 새 입구를 만들고, 모나리자 전용 전시실을 따로 짓는 내용입니다. 완공 목표는 2031년 무렵으로 보도되었고, 공사는 아직 설계 단계입니다."
+     ],
+     "highlights": [
+      {
+       "title": "모나리자",
+       "sub": "Portrait de Lisa Gherardini, dite La Joconde · 레오나르도 다 빈치, 1503~1506 무렵(1517년경까지 손봄) · 드농관 1층 711호(국가의 방)",
+       "text": "가로 53cm, 세로 77cm의 생각보다 작은 그림입니다. 1911년 8월 21일 루브르 직원이던 빈첸초 페루자가 훔쳐 갔다가, 2년여 뒤 피렌체에서 팔려다 붙잡혔습니다. 이 도난 사건으로 세계에서 가장 유명한 그림이 되었습니다. 지금은 방탄유리 안에 있으니, 어느 쪽에서 보든 따라오는 눈길과 배경의 흐릿한 풍경(스푸마토)을 보세요.",
+       "img": "img/know/louvre-1.jpg",
+       "credit": "Leonardo da Vinci, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+      },
+      {
+       "title": "가나의 혼인 잔치",
+       "sub": "Les Noces de Cana · 파올로 베로네세, 1562~1563 · 드농관 1층 711호",
+       "text": "모나리자 바로 맞은편 벽을 가득 채운 루브르에서 가장 큰 그림입니다(높이 6m 넘게, 폭 약 10m). 등장인물이 132명이나 됩니다. 모두 모나리자를 보고 있을 때 뒤돌아 이 잔치 장면을 보면, 신혼부부에게 어울리는 '결혼식 그림'을 거의 독차지할 수 있습니다.",
+       "img": "img/know/louvre-2.jpg",
+       "credit": "Paolo Veronese, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_;_MR_384.jpg"
+      },
+      {
+       "title": "사모트라케의 니케",
+       "sub": "Victoire de Samothrace · 작가 미상(헬레니즘 시대), 기원전 190년 무렵 · 드농관 1층 703호(다뤼 계단)",
+       "text": "승리의 여신 니케가 뱃머리에 막 내려앉는 순간을 새긴 조각입니다. 1863년 사모트라케섬에서 발견되었고, 20년 뒤인 1883년 지금의 다뤼 계단 꼭대기에 놓였습니다. 계단 아래에서 올려다보면 바닷바람에 젖은 옷자락이 가장 극적으로 보입니다.",
+       "img": "img/know/louvre-3.jpg",
+       "credit": "Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrake_Louvre_Ma2369_n4.jpg"
+      },
+      {
+       "title": "밀로의 비너스",
+       "sub": "Vénus de Milo · 작가 미상(헬레니즘 시대), 기원전 2세기 말 · 쉴리관 0층 345호",
+       "text": "1820년 그리스 밀로스섬에서 발견된 사랑과 미의 여신 아프로디테상입니다. 잃어버린 두 팔이 무엇을 들고 있었는지는 지금도 수수께끼입니다. 정면보다 비스듬히 돌아가며 보면 몸이 살짝 S자로 비틀린 자세가 잘 보입니다.",
+       "img": "img/know/louvre-4.jpg",
+       "credit": "Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Venus_de_Milo_Louvre_Ma399_n4.jpg"
+      },
+      {
+       "title": "민중을 이끄는 자유의 여신",
+       "sub": "La Liberté guidant le peuple · 외젠 들라크루아, 1830 · 드농관 1층 700호",
+       "text": "1789년 대혁명이 아니라 1830년 7월 혁명(샤를 10세에 맞선 봉기)을 그린 그림입니다. 들라크루아는 이 작품을 '현대의 주제, 바리케이드'라고 불렀습니다. 2024년 복원을 마쳐 색이 한층 밝아졌으니, 삼색기의 파랑·하양·빨강이 화면 곳곳에 반복되는 것을 찾아보세요.",
+       "img": "img/know/louvre-5.jpg",
+       "credit": "Eugène Delacroix, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg"
+      },
+      {
+       "title": "메두사호의 뗏목",
+       "sub": "Le Radeau de la Méduse · 테오도르 제리코, 1818~1819 · 드농관 1층 700호",
+       "text": "1816년 프랑스 군함 메두사호 침몰 사건을 그렸습니다. 뗏목에 오른 150명 가운데 13일 표류 끝에 15명만 살아남았습니다. 오른쪽 위 수평선의 작은 배를 향해 손을 흔드는 사람을 찾아보세요. 2026년 12월 1~15일 복원 사전 촬영으로 잠시 전시가 중단되었다가 다시 공개되었고, 2027년 이후 본격 복원이 예정되어 있습니다.",
+       "img": "img/know/louvre-6.jpg",
+       "credit": "Théodore Géricault, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+      },
+      {
+       "title": "나폴레옹 대관식",
+       "sub": "Le Sacre de Napoléon · 자크 루이 다비드, 1805~1807 · 드농관 1층 702호",
+       "text": "1804년 12월 2일 노트르담 대성당에서 열린 대관식 장면입니다. 실제로는 나폴레옹이 스스로 관을 썼지만, 다비드는 나폴레옹이 조제핀에게 관을 씌워 주는 장면을 골랐습니다. 이틀 뒤 걸어갈 노트르담 내부가 배경이라 투어 동선과 함께 보면 더 재미있습니다.",
+       "img": "img/know/louvre-7.jpg",
+       "credit": "Jacques-Louis David, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg"
+      },
+      {
+       "title": "큐피드의 키스로 깨어난 프시케",
+       "sub": "Psyché ranimée par le baiser de l'Amour · 안토니오 카노바, 1787~1793 · 드농관 0층 403호(미켈란젤로 갤러리)",
+       "text": "잠에 빠진 프시케를 사랑의 신 큐피드가 입맞춤으로 깨우는 순간입니다. 두 사람의 팔이 만드는 원 안에 얼굴이 마주 보는 구도라, 신혼부부가 꼭 함께 봐야 할 작품으로 꼽힙니다. 나폴레옹이 1808년에 사들여 루브르에 들어왔습니다. 한 바퀴 돌며 날개 끝의 얇은 대리석을 보세요.",
+       "img": "img/know/louvre-8.jpg",
+       "credit": "CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour,_Louvre.jpg"
+      },
+      {
+       "title": "죽어가는 노예",
+       "sub": "L'Esclave mourant · 미켈란젤로, 1513~1516 무렵 · 드농관 0층 403호",
+       "text": "교황 율리오 2세의 무덤 장식으로 만들다가 끝내 쓰이지 않은 조각입니다. 죽음이라기보다 깊은 잠에 빠진 듯한 얼굴이라는 평을 듣습니다. 프시케와 같은 방에 있으니 함께 보시면 됩니다.",
+       "img": "img/know/louvre-9.jpg",
+       "credit": "CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Dying_slave_Louvre_MR_1590,_Louvre.jpg"
+      },
+      {
+       "title": "함무라비 법전",
+       "sub": "Code de Hammurabi · 바빌론 왕 함무라비, 기원전 1792~1750 무렵 · 리슐리외관 0층 227호",
+       "text": "높이 2.25m가 넘는 검은 현무암 비석에 약 280개의 판결이 새겨져 있습니다. '눈에는 눈'으로 유명한 바로 그 법전입니다. 꼭대기 부조에서 정의의 신 샤마시에게 왕권을 받는 함무라비의 모습을 찾아보세요.",
+       "img": "img/know/louvre-10.jpg",
+       "credit": "Photo: Mbzt, CC BY 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+      },
+      {
+       "title": "타니스의 대스핑크스",
+       "sub": "Grand Sphinx de Tanis · 고대 이집트 · 쉴리관 -1층 338호(스핑크스 크립트)",
+       "text": "분홍빛 화강암 한 덩어리로 만든 거대한 스핑크스로, 이집트 밖에서 볼 수 있는 가장 큰 스핑크스 가운데 하나입니다. 1930년대 중반부터 지하 크립트에서 6,000점이 넘는 이집트 유물로 들어가는 문지기 역할을 하고 있습니다.",
+       "img": "img/know/louvre-11.jpg",
+       "credit": "Photo: Shonagon, CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_;_A_23_;_Salt_3837.jpg"
+      },
+      {
+       "title": "레이스 뜨는 여인",
+       "sub": "La Dentellière · 요하네스 페르메이르, 1669~1670 무렵 · 리슐리외관 2층 837호",
+       "text": "A4 용지보다 작은 그림이라 지나치기 쉽습니다. 바늘 끝에 모든 시선이 모이도록 앞쪽 실타래는 일부러 흐릿하게 그렸습니다. 사람이 적은 리슐리외관 위층에 있어 조용히 감상하기 좋습니다.",
+       "img": "img/know/louvre-12.jpg",
+       "credit": "Johannes Vermeer, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_(c.1669-1671).jpg"
+      },
+      {
+       "title": "나폴레옹 3세 아파트",
+       "sub": "Appartements Napoléon III · 1850~1860년대 · 리슐리외관 1층",
+       "text": "제2제정 시대 국무부 응접실로 꾸민 방들로, 붉은 벨벳과 금박, 거대한 샹들리에가 그대로 남아 있습니다. 궁전이었던 루브르의 화려함을 가장 실감 나게 보여 주는 곳이라 커플 사진 배경으로도 인기가 많습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "모나리자는 나폴레옹 시절 한동안 튈르리 궁 나폴레옹의 침실에 걸려 있었습니다.",
+      "1911년 모나리자가 사라졌을 때 사람들은 빈 벽을 보러 루브르에 줄을 섰습니다. 범인 페루자는 그림 유리 케이스를 만드는 일을 도왔던 직원이었습니다.",
+      "피라미드 유리가 '악마의 숫자 666장'이라는 소문은 1980년대 공사 안내 책자에서 시작해 소설 『다빈치 코드』로 퍼졌습니다. 루브르가 밝힌 실제 숫자는 673장입니다.",
+      "2025년 보석 도난 때 범인들이 놓고 달아난 외제니 황후의 왕관은 회수되었지만, 140캐럿이 넘는 '레장 다이아몬드'는 아예 손대지 않았다고 보도되었습니다."
+     ],
+     "tips": [
+      "12/30은 수요일이라 21시까지 엽니다(입장 마감은 폐관 1시간 전). 화요일인 12/29는 휴관이고, 12/31은 17시 조기 폐관, 1/1은 휴관입니다.",
+      "2026년 12월 19일~2027년 1월 4일에는 모든 방문객이 시간대 예약을 해야 합니다. 투어 회사가 표를 준비하는지 미리 확인하고, 공식 판매처 외의 표는 입장이 거부될 수 있으니 사지 마세요.",
+      "2026년 1월 14일부터 유럽경제지역(EEA) 밖 방문객 입장료가 22유로에서 32유로로 올랐습니다. 가이드 단체는 최대 20명으로 제한됩니다.",
+      "한 번 나가면 재입장이 안 됩니다. 화장실·물·간식은 안에서 해결하고, 모나리자 방은 소매치기가 많으니 휴대폰과 지갑을 앞으로 메세요.",
+      "사진 명소: 해 질 녘 피라미드 앞(분수 반영), 리슐리외 통로(Passage Richelieu) 유리창 너머로 보이는 피라미드, 지하 역피라미드가 좋습니다. 쿠르 카레(Cour Carrée)는 2026년 12월 현재 공식 안내상 닫혀 있으니 기대하지 마세요.",
+      "투어 중 그룹을 놓치지 않도록 만날 장소(예: 피라미드 아래 안내 데스크)를 미리 정해 두고, 이어폰 수신기를 쓰면 배터리를 충전해 가세요."
+     ],
+     "sources": [
+      {
+       "t": "Louvre – Hours & admission (공식)",
+       "u": "https://www.louvre.fr/en/visit/hours-admission"
+      },
+      {
+       "t": "Louvre – Grande Colonnade/Nouvelle Renaissance 설계 공모 (공식)",
+       "u": "https://www.louvre.fr/en/explore/life-at-the-museum/louvre-nouvelle-renaissance-international-architecture-competition"
+      },
+      {
+       "t": "Louvre – Romanticism, topicality, sensuality (메두사호의 뗏목 전시 안내)",
+       "u": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality"
+      },
+      {
+       "t": "Louvre – 메두사호의 뗏목 과학 촬영 안내",
+       "u": "https://www.louvre.fr/decouvrir/vie-du-musee/enregistrement-d-images-scientifiques-du-radeau-de-la-meduse"
+      },
+      {
+       "t": "Louvre – From the Mona Lisa to the Wedding Feast at Cana",
+       "u": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+      },
+      {
+       "t": "Louvre – A stairway to Victory (다뤼 계단)",
+       "u": "https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory"
+      },
+      {
+       "t": "Louvre – Bringing marble to life (프시케, 403호)",
+       "u": "https://musee.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/bringing-marble-to-life"
+      },
+      {
+       "t": "Louvre – The Guardian of Egyptian Art (스핑크스 크립트)",
+       "u": "https://www.louvre.fr/en/explore/the-palace/the-guardian-of-egyptian-art"
+      },
+      {
+       "t": "Louvre – The Code of Hammurabi",
+       "u": "https://www.louvre.fr/en/the-code-of-hammurabi"
+      },
+      {
+       "t": "Wikipedia – Louvre",
+       "u": "https://en.wikipedia.org/wiki/Louvre"
+      },
+      {
+       "t": "Wikipedia – Louvre Pyramid",
+       "u": "https://en.wikipedia.org/wiki/Louvre_Pyramid"
+      },
+      {
+       "t": "Wikipedia – Mona Lisa",
+       "u": "https://en.wikipedia.org/wiki/Mona_Lisa"
+      },
+      {
+       "t": "PBS – Crown jewels stolen from Louvre",
+       "u": "https://www.pbs.org/newshour/world/crown-jewels-stolen-from-louvre-in-4-minute-operation-by-thieves-in-broad-daylight"
+      },
+      {
+       "t": "Euronews – Apollo Gallery reopens (2026-07-22)",
+       "u": "https://www.euronews.com/2026/07/22/louvres-apollo-gallery-reopens-after-crown-jewels-theft-scandal"
+      },
+      {
+       "t": "Euronews – Louvre to hike ticket prices for non-EU visitors",
+       "u": "https://www.euronews.com/2025/11/28/louvre-to-hike-ticket-prices-for-non-eu-visitors-by-45-next-year"
+      },
+      {
+       "t": "Smithsonian – Mona Lisa is moving to a new home",
+       "u": "https://www.smithsonianmag.com/smart-news/mona-lisa-is-moving-to-a-new-home-the-louvre-just-announced-the-architects-who-will-design-her-private-suite-180988763/"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/louvre.jpg"
+    },
+    {
+     "id": "notre-dame",
+     "name": "노트르담 대성당",
+     "local": "Cathédrale Notre-Dame de Paris",
+     "when": "12/30 투어 코스",
+     "history": [
+      "1163년 모리스 드 쉴리 주교가 공사를 시작해 1260년 무렵 대부분 완성된 고딕 대성당입니다. 1804년 12월 2일 나폴레옹이 이곳에서 스스로 황제의 관을 썼습니다.",
+      "19세기 초 성당은 많이 낡아 있었는데, 1831년 빅토르 위고의 소설 『노트르담 드 파리』가 큰 관심을 불러일으켰습니다. 그 뒤 1844~1864년 건축가 비올레르뒤크가 복원하며 높은 첨탑을 새로 올렸습니다.",
+      "2019년 4월 15일 화재로 첨탑과 나무 지붕틀이 무너졌지만, 돌로 된 본체는 대부분 살아남았습니다. 5년여의 복원 끝에 2024년 12월 7~8일 다시 문을 열었고, 2025년 9월에는 종탑 관람도 재개되었습니다."
+     ],
+     "highlights": [
+      {
+       "title": "복원된 내부",
+       "sub": "화재 뒤 새로 씻어낸 석재",
+       "text": "수백 년 그을음을 걷어내 밝은 크림색 돌이 드러났습니다. 화재 전보다 성당 안이 훨씬 환하다는 평이 많습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "가시면류관",
+       "sub": "성 루이 왕이 들여온 성유물",
+       "text": "화재 때 구조되어 루브르에 보관되었다가 2024년 12월 13일 성당으로 돌아왔습니다. 이 성유물을 모시려고 지은 곳이 바로 근처 생트샤펠입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "종탑",
+       "sub": "높이 69m, 유료·온라인 예약 전용",
+       "text": "가고일 사이로 파리 시내를 내려다볼 수 있습니다. 표는 16유로이고 현장 판매 없이 온라인으로만 팝니다.",
+       "img": "img/know/notre-dame-3.jpg",
+       "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Paris,_Notre_Dame_--_2014_--_1434.jpg) · 2014년 화재 전 정면 사진",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Paris%2C_Notre_Dame_--_2014_--_1434.jpg"
+      },
+      {
+       "title": "크리스마스 구유",
+       "sub": "2027년 2월 2일까지",
+       "text": "프로방스 아를 지방의 산통 인형으로 꾸민 구유가 무료로 전시됩니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "18세기 말 철거된 중세 첨탑 대신 비올레르뒤크가 세운 첨탑이 2019년 화재로 무너졌고, 복원 때는 이 19세기 모습 그대로 다시 세웠습니다.",
+      "다비드의 그림 「나폴레옹 대관식」의 배경이 바로 이 성당입니다. 루브르에서 그림을 보고 실제 공간을 떠올려 보세요."
+     ],
+     "tips": [
+      "입장은 무료입니다. 홈페이지에서 무료 시간대 예약을 하면 줄을 덜 서고, 예약 없이도 들어갈 수 있지만 방학 시즌엔 1~2시간 기다릴 수 있습니다.",
+      "운영 시간은 대체로 평일 8시~19시, 목요일 22시까지, 주말 8시 15분~19시 30분입니다(미사 중에는 일부 구역 제한). 방문 전 공식 사이트를 확인하세요.",
+      "투어 중 내부 관람 여부는 대기 줄에 따라 달라질 수 있습니다. 놓치면 12/31 오전 같은 자유시간에 다시 들르는 것도 방법입니다.",
+      "성당 앞 광장은 소매치기와 서명 요청 사기가 잦은 곳입니다. 서명을 부탁하며 다가오는 사람은 피하세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia – Notre-Dame de Paris",
+       "u": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+      },
+      {
+       "t": "Sortiraparis – Notre-Dame opening hours, reservations",
+       "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/1183-notre-dame-de-paris-opening-hours-tours-reservations-events-everything-you-need-to-know"
+      },
+      {
+       "t": "The Local – Notre-Dame towers ready to thrill visitors",
+       "u": "https://www.thelocal.fr/20250919/paris-notre-dame-towers-ready-to-thrill-visitors-after-fire"
+      },
+      {
+       "t": "Paris.fr – We tested climbing the towers of Notre-Dame",
+       "u": "https://www.paris.fr/en/pages/we-tested-climbing-the-towers-of-notre-dame-de-paris-33022"
+      },
+      {
+       "t": "Notre-Dame de Paris (공식)",
+       "u": "https://www.notredamedeparis.fr/en/"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/notre-dame.jpg"
+    },
+    {
+     "id": "sainte-chapelle",
+     "name": "생트샤펠",
+     "local": "Sainte-Chapelle",
+     "when": "자유시간 후보 (노트르담에서 도보 5분)",
+     "history": [
+      "성 루이로 불리는 루이 9세가 예수의 가시면류관 등 수난 성유물을 모시려고 지은 왕실 예배당으로, 1248년 4월 26일 봉헌되었습니다. 당시 왕궁이던 시테 궁 안에 있었고, 옆의 콩시에르주리와 함께 몇 안 남은 중세 왕궁 건물입니다.",
+      "루이 9세는 가시면류관을 13만 5천 리브르에 샀는데, 예배당 전체를 짓는 데는 약 4만 리브르밖에 들지 않았습니다. 성물이 건물보다 세 배 넘게 비쌌던 셈입니다.",
+      "프랑스 혁명 때는 곡물 창고로 쓰이며 첨탑과 조각이 부서졌지만, 스테인드글라스의 약 3분의 2가 살아남았습니다. 1840년부터 약 28년에 걸쳐 복원되었습니다."
+     ],
+     "highlights": [
+      {
+       "title": "위층 예배당 스테인드글라스",
+       "sub": "13세기 창 15개, 약 670㎡",
+       "text": "벽이 거의 없이 유리로만 이루어진 듯한 공간입니다. 창마다 성경 이야기를 왼쪽 아래에서 위로 읽어 가는 '빛의 그림책'입니다.",
+       "img": "img/know/sainte-chapelle-1.jpg",
+       "credit": "Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Santa_Capilla,_Par%C3%ADs,_Francia,_2022-11-01,_DD_80-82_HDR.jpg"
+      },
+      {
+       "title": "서쪽 장미창",
+       "sub": "15세기 말, 지름 약 9m",
+       "text": "요한계시록 장면 89개가 담겨 있습니다. 오후 햇빛이 들 때 가장 아름답습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "아래층 예배당",
+       "sub": "궁정 사람들의 예배 공간",
+       "text": "위층은 왕실 전용, 아래층은 신하와 병사들의 공간이었습니다. 파란 바탕에 금색 백합 문양 천장이 인상적입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "가시면류관은 지금 생트샤펠이 아니라 노트르담 대성당 보물실에 있습니다. 이번 여행에서 두 곳을 함께 보면 이야기가 이어집니다."
+     ],
+     "tips": [
+      "10월~3월에는 9시~17시 운영, 입장 마감은 30분 전입니다. 1월 1일과 12월 25일은 휴관입니다.",
+      "EEA 밖 방문객은 22유로, 콩시에르주리 통합권은 30유로입니다. 표가 있어도 시간대 예약이 필요하고, 예약 시간보다 일찍 들어갈 수 없습니다.",
+      "법원 건물 안에 있어 보안 검색이 두 번 있습니다. 혼잡한 날엔 30분쯤 기다릴 수 있습니다.",
+      "스테인드글라스는 햇빛이 있어야 빛납니다. 겨울엔 해가 짧으니 맑은 날 오전~이른 오후를 고르세요."
+     ],
+     "sources": [
+      {
+       "t": "Sainte-Chapelle – Informations pratiques (공식)",
+       "u": "https://www.sainte-chapelle.fr/visiter/informations-pratiques/"
+      },
+      {
+       "t": "Wikipedia – Sainte-Chapelle",
+       "u": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/sainte-chapelle.jpg"
+    },
+    {
+     "id": "eiffel",
+     "name": "에펠탑",
+     "local": "Tour Eiffel",
+     "when": "12/29 11:00 스냅 촬영(트로카데로) · 12/30 투어 코스",
+     "history": [
+      "1889년 프랑스 혁명 100주년 만국박람회의 상징물로 1887~1889년에 지어졌습니다. 설계는 귀스타브 에펠 회사의 기술자 모리스 쾨클랭과 에밀 누기에가 맡았고, 철 부품 18,038개를 리벳 250만 개로 이었습니다.",
+      "1887년 2월 예술가들이 '쓸모없고 괴물 같은 탑'이라며 반대 성명을 신문에 실었습니다. 원래 20년 뒤 철거될 예정이었지만 무선 전신 안테나로 쓸모가 생기면서 살아남았습니다.",
+      "1930년 뉴욕 크라이슬러 빌딩이 완공될 때까지 세계에서 가장 높은 건축물이었습니다. 지금 높이는 안테나를 포함해 330m입니다."
+     ],
+     "highlights": [
+      {
+       "title": "트로카데로 광장 전망",
+       "sub": "스냅 촬영 장소",
+       "text": "센강 건너편 언덕에서 탑 전체가 정면으로 보이는 대표 포토 스폿입니다.",
+       "img": "img/know/eiffel-1.jpg",
+       "credit": "Photo: Chabe01, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_vue_depuis_Jardins_Trocad%C3%A9ro_Paris_2.jpg"
+      },
+      {
+       "title": "반짝이 조명",
+       "sub": "해가 진 뒤 매시 정각 5분",
+       "text": "약 2만 개의 전구가 매시 정각에 5분 동안 반짝입니다. 2000년 새천년 축하 때 설치된 조명입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "꼭대기층 에펠의 방",
+       "sub": "정상 276m",
+       "text": "에펠이 손님을 맞던 작은 개인 공간이 꼭대기에 남아 있습니다. 토머스 에디슨도 이곳을 찾았습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "작가 모파상은 에펠탑을 싫어했지만 탑 안 레스토랑에서 자주 밥을 먹었습니다. 파리에서 에펠탑이 안 보이는 유일한 곳이라는 이유였다고 합니다.",
+      "탑은 7년마다 약 60톤의 페인트로 새로 칠합니다.",
+      "햇볕을 받은 쪽 철이 늘어나서 꼭대기가 해 반대쪽으로 최대 18cm 기울기도 합니다."
+     ],
+     "tips": [
+      "겨울 파리는 17시 무렵 어두워집니다. 17시·18시 정각 반짝이 조명은 저녁 일정과 묶기 좋습니다. 마지막 반짝임 시각은 공식 사이트에서 확인하세요.",
+      "12/31에는 보통 이른 저녁에 일찍 문을 닫습니다(2025년엔 18시 45분 입장 마감). 새해 불꽃놀이는 에펠탑이 아니라 샹젤리제·개선문에서 열립니다.",
+      "올라가려면 toureiffel.paris 공식 사이트에서 미리 예매하세요. 연말엔 정상행 표가 빨리 매진됩니다.",
+      "트로카데로와 탑 아래는 야바위, 가짜 서명, 팔찌 강매가 많습니다. 촬영 중엔 가방을 앞으로 메고 휴대폰을 바닥에 두지 마세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia – Eiffel Tower",
+       "u": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      },
+      {
+       "t": "Tour Eiffel – The Eiffel Tower's Illuminations (공식)",
+       "u": "https://www.toureiffel.paris/en/the-monument/lights"
+      },
+      {
+       "t": "Sortiraparis – Eiffel Tower lights: when to see it sparkle",
+       "u": "https://www.sortiraparis.com/en/news/in-paris/articles/281869-eiffel-tower-lights-when-to-see-it-sparkle-here-is-the-perfect-timing"
+      },
+      {
+       "t": "Sortiraparis – Eiffel Tower extends hours for the Christmas holidays (2025)",
+       "u": "https://www.sortiraparis.com/en/news/in-paris/articles/338668-the-eiffel-tower-extends-its-opening-hours-for-the-christmas-holidays"
+      },
+      {
+       "t": "Sortiraparis – New Year's Eve: no fireworks from the Eiffel Tower",
+       "u": "https://www.sortiraparis.com/en/news/in-paris/articles/321913-new-year-2027-in-paris-no-fireworks-will-be-launched-from-the-eiffel-tower-on-december-31"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/eiffel.jpg"
+    },
+    {
+     "id": "arc",
+     "name": "개선문과 샹젤리제",
+     "local": "Arc de Triomphe & Avenue des Champs-Élysées",
+     "when": "12/30 투어 시작 코스 · 12/31 새해맞이 후보",
+     "history": [
+      "1805년 아우스터리츠 전투에서 이긴 나폴레옹이 1806년 건설을 명령했습니다. 그러나 나폴레옹은 완공을 보지 못했고, 개선문은 1836년 7월 28일 루이 필리프 왕 때 완성되었습니다. 높이는 약 50m입니다.",
+      "개선문이 선 광장은 12개 대로가 별 모양으로 뻗어 '에투알(별) 광장'으로 불렸고, 지금 이름은 샤를 드골 광장입니다. 이 가운데 가장 유명한 길이 루브르 쪽으로 곧게 뻗은 샹젤리제입니다.",
+      "아치 아래에는 제1차 세계대전 무명용사의 묘가 1921년에 안치되었고, 그 위에서 '꺼지지 않는 불'이 타오르고 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "옥상 전망대",
+       "sub": "계단 284개",
+       "text": "에펠탑과 샹젤리제, 멀리 라데팡스의 신개선문까지 한 줄로 보입니다. 12개 대로가 별처럼 퍼지는 모습은 위에서만 보입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "라 마르세예즈 부조",
+       "sub": "프랑수아 뤼드 작 「1792년 의용군의 출정」",
+       "text": "샹젤리제 쪽을 바라보는 남쪽 기둥의 조각입니다. 외치는 날개 달린 여신이 인상적입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "샹젤리제 크리스마스 조명",
+       "sub": "가로수 조명",
+       "text": "연말에는 가로수마다 조명이 걸려 개선문까지 빛의 길이 이어집니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "1810년 나폴레옹이 새 황후 마리 루이즈와 파리에 들어올 때 개선문이 미완성이라, 실물 크기 나무 모형을 세워 그 아래를 지나갔습니다.",
+      "1919년 8월 7일 조종사 샤를 고드프루아가 복엽기를 몰고 개선문 아치 아래를 날아서 통과했습니다."
+     ],
+     "tips": [
+      "12/31 새해맞이: 23시 50분부터 개선문에 영상 쇼(비디오 매핑)가 펼쳐지고 자정에 불꽃놀이가 열립니다(무료). 수십만 명이 모이니 일찍 가고, 귀중품은 최소한으로 챙기세요.",
+      "옥상 운영은 12/31 16시 조기 폐관(입장 마감 15시 15분), 12/25·1/1은 17시 30분까지입니다. 연말에는 개장도 1시간 늦어질 수 있습니다.",
+      "개선문은 지하도로 건너가야 합니다. 로터리 차도를 걸어서 건너지 마세요.",
+      "샹젤리제는 소매치기가 많은 거리입니다. 특히 새해 전야 인파 속에서 휴대폰을 조심하세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia – Arc de Triomphe",
+       "u": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+      },
+      {
+       "t": "tarifs.org – Arc de Triomphe Christmas 2026 dates & hours",
+       "u": "https://tarifs.org/en/news/tales-of-shadow-and-light-arc-de-triomphe-christmas-2026-dates-prices"
+      },
+      {
+       "t": "Sortiraparis – New Year's Eve on the Champs-Élysées",
+       "u": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/68304-new-year-s-eve-2027-on-the-champs-elysees-fireworks-and-projection-mapping-at-the-arc-de-triomphe"
+      },
+      {
+       "t": "Paris je t'aime – Lightshow & firework New Year's Eve",
+       "u": "https://parisjetaime.com/eng/event/lightshow-firework-new-year-s-eve-paris-e325"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/arc.jpg"
+    },
+    {
+     "id": "alexandre",
+     "name": "알렉상드르 3세 다리와 그랑 팔레·프티 팔레",
+     "local": "Pont Alexandre III, Grand Palais & Petit Palais",
+     "when": "12/30 투어 코스",
+     "history": [
+      "1892년 프랑스와 러시아가 맺은 동맹을 기념해 러시아 황제 알렉산드르 3세의 이름을 붙인 다리입니다. 1896년 10월 그의 아들 니콜라이 2세가 주춧돌을 놓았고, 1900년 만국박람회에 맞춰 개통했습니다.",
+      "앵발리드와 샹젤리제 쪽 전망을 가리지 않도록 일부러 낮게, 기둥 없이 강철 아치 하나로 강을 건너게 설계했습니다. 길이 160m, 폭 40m입니다.",
+      "그랑 팔레와 프티 팔레도 같은 1900년 박람회를 위해 다리 바로 북쪽에 지어졌습니다. 다리와 두 궁전이 한 세트로 '벨 에포크 파리'를 보여 줍니다."
+     ],
+     "highlights": [
+      {
+       "title": "황금 페가수스 기둥",
+       "sub": "네 모서리의 금빛 '명성의 여신'상",
+       "text": "다리 양 끝 기둥 위에서 날개 달린 말과 여신이 금빛으로 빛납니다. 흐린 날에도 사진이 화사하게 나옵니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "센강과 네바강의 님프",
+       "sub": "다리 중앙 부조",
+       "text": "파리의 센강과 상트페테르부르크의 네바강을 나란히 새겨 두 나라의 동맹을 표현했습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "아르누보 가로등",
+       "sub": "다리 위 장식 조명",
+       "text": "아기 천사와 꽃 장식이 붙은 가로등이 줄지어 있어 커플 사진 배경으로 사랑받습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "파리에서 가장 화려한 다리로 꼽히며, 1975년 역사기념물로 지정되었습니다."
+     ],
+     "tips": [
+      "다리 위에서 에펠탑과 앵발리드 황금 돔이 함께 보입니다. 투어 중 사진 찍을 시간을 꼭 챙기세요.",
+      "프티 팔레는 상설 전시가 무료라 자유시간에 따뜻하게 쉬어 가기 좋습니다. 단 월요일 휴관 등 운영일은 미리 확인하세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia – Pont Alexandre III",
+       "u": "https://en.wikipedia.org/wiki/Pont_Alexandre_III"
+      }
+     ],
+     "lang": "fr"
+    },
+    {
+     "id": "orsay",
+     "name": "오르세 미술관",
+     "local": "Musée d'Orsay",
+     "when": "12/29 자유시간 후보 (화요일 개관)",
+     "history": [
+      "1900년 만국박람회에 맞춰 1898~1900년에 지은 기차역 '오르세 역'이었습니다. 빅토르 랄루 등이 설계한 보자르 양식 건물입니다.",
+      "기차가 길어지면서 역으로 쓰기 어려워졌고, 1986년 12월 미테랑 대통령 때 미술관으로 다시 태어났습니다. 내부는 이탈리아 건축가 가에 아울렌티가 꾸몄습니다.",
+      "1848~1914년 프랑스 미술을 다루며, 모네·마네·르누아르·반 고흐·세잔·드가 등 인상주의 작품이 가장 풍부한 미술관입니다."
+     ],
+     "highlights": [
+      {
+       "title": "론강의 별이 빛나는 밤",
+       "sub": "빈센트 반 고흐, 1888",
+       "text": "아를의 강변에서 그린 밤 풍경으로, 강물에 비친 가스등 불빛과 산책하는 연인이 함께 그려져 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "물랭 드 라 갈레트의 무도회",
+       "sub": "피에르 오귀스트 르누아르, 1876",
+       "text": "몽마르트르 야외 무도장의 햇살과 사람들의 즐거움을 담았습니다. 몽마르트르에 간다면 그 장소를 떠올려 보세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "올랭피아",
+       "sub": "에두아르 마네, 1863",
+       "text": "발표 당시 큰 스캔들을 일으킨 그림으로, 현대 미술의 출발점으로 꼽힙니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "역 시절의 대형 시계",
+       "sub": "본관 홀",
+       "text": "기차역 시절 시계가 그대로 남아 있어 건물의 역사를 보여 줍니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "센강 건너 루브르와 마주 보고 있어, '루브르에서 끝나는 미술사가 오르세에서 이어진다'고 할 수 있습니다."
+     ],
+     "tips": [
+      "월요일 휴관이고 12/29(화)은 문을 엽니다. 운영 시간은 9시 30분~18시이며, 목요일은 21시 45분까지 야간 개장합니다. 12/25는 휴관입니다.",
+      "2026년 3월 10일부터 2028년 여름까지 입구 공사 중입니다. 전시실은 모두 열려 있지만, 표가 있어도 시간대 예약이 필수이고 입구가 바뀌었으니 공식 사이트에서 확인하세요.",
+      "입장료는 판매처마다 16~18유로로 다르게 나옵니다. 공식 사이트에서 예매하세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia – Musée d'Orsay",
+       "u": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay"
+      },
+      {
+       "t": "Musée d'Orsay – Renovation works (공식)",
+       "u": "https://www.musee-orsay.fr/en/articles/renovation-works-musee-dorsay-330932"
+      },
+      {
+       "t": "Sortiraparis – Musée d'Orsay under renovation until summer 2028",
+       "u": "https://www.sortiraparis.com/en/news/in-paris/articles/342136-paris-the-musee-d-orsay-under-renovation-until-summer-2028-what-does-this-mean-for-visitors"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/orsay.jpg"
+    },
+    {
+     "id": "garnier",
+     "name": "오페라 가르니에",
+     "local": "Palais Garnier",
+     "when": "자유시간 후보 (갤러리 라파예트 트리와 함께)",
+     "history": [
+      "나폴레옹 3세 때 젊은 건축가 샤를 가르니에가 설계해 1861~1875년에 지었고, 1875년 1월 5일 문을 열었습니다. 객석은 1,979석입니다.",
+      "외제니 황후가 '이건 무슨 양식이냐'고 묻자 가르니에가 '나폴레옹 3세 양식입니다'라고 답했다는 일화가 있습니다. 바로크·고전·르네상스를 섞은 화려함이 특징입니다.",
+      "1989년 바스티유 오페라 극장이 생긴 뒤로는 주로 발레 공연장으로 쓰입니다."
+     ],
+     "highlights": [
+      {
+       "title": "대계단",
+       "sub": "Grand Escalier",
+       "text": "흰 대리석 계단이 두 갈래로 갈라지며 대연회실로 이어집니다. 신혼 커플 사진의 단골 배경입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "대연회실",
+       "sub": "Grand Foyer",
+       "text": "금빛 거울과 천장화로 가득한 긴 홀로, 베르사유 거울의 방에 비유됩니다. 이번 시즌에는 크리스마스트리가 놓여 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "샤갈 천장화와 대형 샹들리에",
+       "sub": "1964년 · 7톤",
+       "text": "1964년 샤갈이 오페라 작곡가 14명의 작품 장면으로 천장을 그렸습니다. 다만 리허설이 있으면 객석은 예고 없이 닫힙니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "1896년 샹들리에의 평형추가 객석으로 떨어져 한 사람이 숨졌습니다. 이 사고가 1910년 가스통 르루의 소설 『오페라의 유령』 속 샹들리에 추락 장면의 바탕이 되었습니다."
+     ],
+     "tips": [
+      "자유 관람은 온라인 예약만 가능하고 현장 판매는 없습니다. EEA 밖 성인은 25유로입니다. 예약 시간 30분 안에 입장해야 합니다.",
+      "여행 가방과 큰 배낭은 들고 갈 수 없고 물품 보관소도 없습니다.",
+      "바로 뒤편 갤러리 라파예트 오스만 본점 돔 아래 크리스마스트리(2026년 테마 '노엘의 한가운데', 카스텔바작 디자인)는 2027년 1월 초까지 무료로 볼 수 있습니다. 두 곳을 묶어 일정을 짜세요.",
+      "리하르트 바그너 전시(2026년 10월 27일~2027년 2월 20일)가 입장권에 포함됩니다."
+     ],
+     "sources": [
+      {
+       "t": "Opéra de Paris – Visit the Palais Garnier (공식)",
+       "u": "https://www.operadeparis.fr/en/visits/palais-garnier"
+      },
+      {
+       "t": "Wikipedia – Palais Garnier",
+       "u": "https://en.wikipedia.org/wiki/Palais_Garnier"
+      },
+      {
+       "t": "Sortiraparis – Christmas 2026 at Galeries Lafayette",
+       "u": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/46482-christmas-2026-at-galeries-lafayette-a-colourful-fairy-tale-by-castelbajac-the-window-display-unveiling-date"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/garnier.jpg"
+    },
+    {
+     "id": "sacre-coeur",
+     "name": "사크레쾨르 대성당과 몽마르트르",
+     "local": "Basilique du Sacré-Cœur de Montmartre",
+     "when": "자유시간 후보",
+     "history": [
+      "1870년 보불전쟁 패배와 파리 코뮌 이후, 국가의 속죄를 내세워 몽마르트르 언덕 꼭대기에 세운 성당입니다. 건축가 폴 아바디의 설계로 1875년 6월 16일 주춧돌을 놓았습니다.",
+      "1914년 완공했지만 제1차 세계대전 때문에 1919년 10월 16일에야 봉헌되었습니다. 코뮌 진압의 상징이라는 이유로 지금도 논쟁이 있는 건물입니다.",
+      "2022년 12월 8일 프랑스 역사기념물로 지정되었습니다. 1885년부터 지금까지 하루도 쉬지 않고 성체 조배 기도가 이어지고 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "돔 전망대",
+       "sub": "약 300계단, 엘리베이터 없음",
+       "text": "높이 83m 돔에서 파리 시내를 360도로 내려다봅니다. 맑은 날에는 약 30km 떨어진 곳까지 보입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "제단 뒤 모자이크",
+       "sub": "475㎡, 1923년",
+       "text": "세계에서 손꼽히게 큰 모자이크 가운데 하나로, 팔을 벌린 그리스도가 성당 안을 내려다봅니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "사부아야르드 종",
+       "sub": "약 19톤",
+       "text": "프랑스에서 가장 무거운 종으로 알려진 거대한 종이 종탑에 걸려 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "건물에 쓴 석회암은 빗물이 닿으면 하얀 성분이 배어 나와 스스로 더 하얘집니다. 그래서 매연 속에서도 늘 새하얗게 보입니다."
+     ],
+     "tips": [
+      "성당 입장은 무료이고 돔은 유료(성인 약 8유로)입니다. 돔 계단은 비가 오면 미끄럽고 날씨에 따라 닫힐 수 있습니다.",
+      "언덕 아래 계단과 광장에서 팔찌를 묶어 주며 돈을 요구하는 사람들이 많습니다. 손을 내밀지 말고 지나가세요.",
+      "푸니쿨라(언덕 케이블카)를 타면 계단을 피할 수 있습니다. 해 질 녘 계단에 앉아 보는 파리 야경이 특히 아름답습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia – Sacré-Cœur, Paris",
+       "u": "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur,_Paris"
+      },
+      {
+       "t": "Sortiraparis – The Dome of the Sacré-Coeur Basilica",
+       "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/331745-dome-basilique-sacre-coeur-point-vue-incontournable-butte-montmartre-practical-information"
+      }
+     ],
+     "lang": "fr",
+     "photo": "img/sights/sacre-coeur.jpg"
+    }
+   ]
+  },
+  "venezia": {
+   "intro": "베네치아는 석호 위 100개가 넘는 섬을 다리 수백 개로 이어 만든 물의 도시입니다. 전설에 따르면 421년 3월 25일 정오에 첫 성당이 봉헌되며 도시가 시작되었습니다. 약 천 년 동안 '세레니시마(가장 고귀한 공화국)'로 불린 해상 공화국의 수도였고, 1797년 나폴레옹에게 항복하며 독립을 잃었습니다. 지금도 자동차 없이 배와 두 발로만 움직이는 도시라서, 골목에서 길을 잃는 것 자체가 여행의 일부입니다. 겨울의 베네치아는 안개와 낮은 햇살 덕분에 여름보다 훨씬 고요하고 운치가 있습니다.",
+   "words": [
+    {
+     "term": "세스티에레 (sestiere)",
+     "meaning": "베네치아 본섬의 6개 구역입니다. 칸나레조, 카스텔로, 도르소두로, 산마르코, 산폴로, 산타크로체로 나뉩니다."
+    },
+    {
+     "term": "캄포 (campo)",
+     "meaning": "광장입니다. 원래 '밭'이라는 뜻입니다. 베네치아에서 '피아차(piazza)'라는 이름은 산마르코 광장 하나뿐입니다."
+    },
+    {
+     "term": "칼레 (calle)",
+     "meaning": "골목길입니다. 어깨가 닿을 만큼 좁은 칼레도 많습니다."
+    },
+    {
+     "term": "폰다멘타 (fondamenta)",
+     "meaning": "운하를 따라 난 산책로입니다. 자테레(Zattere)처럼 해 질 녘 걷기 좋은 곳이 많습니다."
+    },
+    {
+     "term": "리오 (rio)",
+     "meaning": "작은 운하입니다. 대운하(Canal Grande)를 제외한 대부분의 물길이 리오입니다."
+    },
+    {
+     "term": "바포레토 (vaporetto)",
+     "meaning": "수상버스입니다. 베네치아의 대중교통이며 1번 노선이 대운하 전체를 따라 운행합니다."
+    },
+    {
+     "term": "트라게토 (traghetto)",
+     "meaning": "대운하를 가로지르는 짧은 곤돌라 나룻배입니다. 서서 타는 것이 전통입니다."
+    },
+    {
+     "term": "바카로 (bacaro)",
+     "meaning": "베네치아식 선술집입니다. 서서 작은 잔 와인과 안주를 즐기는 곳입니다."
+    },
+    {
+     "term": "옴브라 (ombra)",
+     "meaning": "작은 잔 와인입니다. 말 그대로 '그늘'이라는 뜻이며, 종탑 그늘에서 와인을 팔던 데서 왔다는 설이 유명합니다."
+    },
+    {
+     "term": "치케티 (cicchetti)",
+     "meaning": "바카로 카운터에 진열된 한입 안주입니다. 작은 빵 위에 생선이나 고기를 올린 것이 많습니다."
+    }
+   ],
+   "sights": [
+    {
+     "id": "history",
+     "name": "알고 가면 좋은 베네치아 이야기",
+     "local": "La Serenissima · Acqua alta · Regole",
+     "when": "여행 전 읽기",
+     "history": [
+      "전설에 따르면 베네치아는 421년 3월 25일 정오, 리알토의 산 자코모 성당 봉헌과 함께 시작되었습니다. 훈족 등 이민족을 피해 본토 사람들이 석호 섬으로 옮겨 온 것이 도시의 기원입니다. 전통적으로 첫 도제는 697년의 파올로 루초 아나페스토로 전해지지만 실존 여부는 불확실합니다.",
+      "공식 이름은 '가장 고귀한 베네치아 공화국', 줄여서 '세레니시마'입니다. 1204년 제4차 십자군 때 콘스탄티노플을 함락하며 동지중해 무역을 장악했고, 13~16세기에는 크레타, 키프로스, 펠로폰네소스까지 다스렸습니다. 13세기 베네치아 상인 마르코 폴로(1254~1324)는 동방 여행 이야기를 제노바 감옥에서 구술해 『동방견문록(Il Milione)』을 남겼습니다.",
+      "1797년 5월 12일 마지막 도제 루도비코 마닌이 나폴레옹에게 항복하며 공화국은 끝났습니다. 그해 캄포포르미오 조약으로 오스트리아에 넘어갔고, 1866년 이탈리아 왕국에 편입되었습니다.",
+      "베네치아는 물에 떠 있는 것이 아닙니다. 낙엽송·참나무·오리나무 말뚝을 진흙 속 단단한 층까지 박고, 그 위에 나무판과 이스트리아 석회암을 깔아 건물을 올렸습니다. 말뚝은 산소가 없는 진흙과 물속에 잠겨 있어 썩는 속도가 매우 느립니다.",
+      "가을부터 겨울에는 조수가 높아져 광장이 잠기는 '아쿠아 알타'가 생깁니다. 2019년 11월 13일에는 187cm까지 올라 1966년(194cm) 이후 최고를 기록했습니다. 지금은 석호 입구 세 곳(리도, 말라모코, 키오자) 바다 밑에 설치한 이동식 수문 'MOSE'가 높은 조수 예보 때 일어나 바닷물을 막습니다."
+     ],
+     "highlights": [
+      {
+       "title": "방문세(입장료) 걱정 없음",
+       "sub": "Contributo di accesso",
+       "text": "2027년 당일 방문객 입장료(€5~10)는 3월 26일~8월 15일 중 72일에만 부과합니다. 1월 2~3일은 부과일이 아닙니다. 게다가 메스트레를 포함한 베네치아시 숙박객은 원래 면제 대상입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "바카로와 치케티",
+       "sub": "베네치아식 선술집 문화",
+       "text": "바카로에서는 '옴브라'라 부르는 작은 잔 와인과 카운터에 진열된 치케티를 서서 즐깁니다. 리알토 주변 바카로는 시장 일꾼을 위한 소박하고 전통적인 안주가 많습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "스프리츠",
+       "sub": "베네치아의 식전주",
+       "text": "19세기 베네토를 다스리던 오스트리아 군인들이 독한 현지 와인에 물을 '뿌려(spritzen)' 달라고 한 데서 이름이 왔다는 설이 유명합니다. 베네치아 원조는 1920년 베네치아에서 만든 셀렉트(Select)를 넣고, 1919년 파도바에서 나온 아페롤 버전이 세계적으로 퍼졌습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "사르데 인 사오르와 트라메치니",
+       "sub": "꼭 먹어 볼 맛",
+       "text": "사르데 인 사오르는 튀긴 정어리를 식초에 절인 양파와 켜켜이 재운 새콤달콤한 요리입니다. 냉장고 없던 시절 어부들의 저장 음식이었고, 건포도와 잣은 나중에 더해졌습니다. 삼각 샌드위치 트라메치노는 1925~26년 토리노에서 태어났지만 베네치아 바에서 속을 듬뿍 넣은 스타일로 사랑받습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "'옴브라(그늘)'라는 이름은 산마르코 종탑 그늘을 따라 와인 노점을 옮기며 와인을 시원하게 지켰던 데서 왔다는 설이 가장 유명합니다. 확실한 기록은 없는 전설입니다.",
+      "1월 6일 주현절에는 '베파나 레가타'가 대운하에서 열립니다. 50세 이상 노 젓는 사람들이 마녀 베파나 분장을 하고 리알토까지 경주합니다. 아쉽게도 두 분이 떠난 뒤인 1/6 행사입니다.",
+      "1월 1일에는 라 페니체 극장에서 신년 음악회가 열립니다. 2027년 공연은 잔안드레아 노세다가 지휘합니다. 도착 시간이 오후라 관람은 어렵지만 이탈리아 TV에서 생중계해 온 전통 행사입니다."
+     ],
+     "tips": [
+      "산마르코 광장 주변과 다리·계단·기념물 위에 앉거나 눕는 것은 금지이며 €100~200 벌금 대상입니다. 비둘기와 갈매기에게 먹이를 주면 €25~500 벌금입니다.",
+      "좁은 골목과 다리에서는 오른쪽으로 걷고, 사진을 찍을 때는 길 가장자리로 비켜서세요. 다리 한가운데 멈춰 서는 것은 현지인이 가장 싫어하는 행동입니다.",
+      "아쿠아 알타 때는 도시 곳곳에 사이렌이 울리고 임시 보행 발판이 깔립니다. 겨울엔 방수 신발이나 간이 장화를 챙기면 안심입니다. MOSE가 가동되면 대부분 피해가 없습니다.",
+      "1월 아침은 짙은 안개가 끼는 날이 많습니다. 안개 속 베네치아는 오히려 스냅 사진이 몽환적으로 나오니 실망하지 마세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Venice",
+       "u": "https://en.wikipedia.org/wiki/Venice"
+      },
+      {
+       "t": "Wikipedia - Republic of Venice",
+       "u": "https://en.wikipedia.org/wiki/Republic_of_Venice"
+      },
+      {
+       "t": "Wikipedia - MOSE",
+       "u": "https://en.wikipedia.org/wiki/MOSE"
+      },
+      {
+       "t": "Travelers Today - 2027 입장료 72일 확정 (2026.11.23)",
+       "u": "https://www.travelerstoday.com/articles/61374/20261123/venice-approves-day-tripper-fee-rules-2027-adding-charged-days-rewarding-visitors-who-book-early.htm"
+      },
+      {
+       "t": "Venezia 공식 - 입장료 면제 대상",
+       "u": "https://cda.veneziaunica.it/en/faq/persons-exempt"
+      },
+      {
+       "t": "Europe for Visitors - Venice day-tourist entry fees",
+       "u": "https://www.europeforvisitors.com/venice/articles/venice-day-tourist-entry-fees.htm"
+      },
+      {
+       "t": "Comune di Venezia - Forbidden behaviour",
+       "u": "https://comune.venezia.it/en/node/7156"
+      },
+      {
+       "t": "Wikipedia - Bacaro",
+       "u": "https://en.wikipedia.org/wiki/Bacaro"
+      },
+      {
+       "t": "Wikipedia - Spritz (cocktail)",
+       "u": "https://en.wikipedia.org/wiki/Spritz_(cocktail)"
+      },
+      {
+       "t": "Wikipedia - Sarde in saor",
+       "u": "https://en.wikipedia.org/wiki/Sarde_in_saor"
+      },
+      {
+       "t": "Gambero Rosso - Tramezzino, Turin",
+       "u": "https://www.gamberorossointernational.com/news/turin-where-it-all-began-the-legend-of-the-tramezzino/"
+      },
+      {
+       "t": "Roads & Kingdoms - Defining ombra",
+       "u": "https://roadsandkingdoms.com/2018/defining-ombra-in-a-venetian-bar"
+      },
+      {
+       "t": "Italia.it - Regata delle Befane",
+       "u": "https://italia.it/en/veneto/venice/things-to-do/event-regata-befane-venezia"
+      },
+      {
+       "t": "Teatro La Fenice - New Year's Concert 2027",
+       "u": "https://www.teatrolafenice.it/en/?p=59263"
+      },
+      {
+       "t": "Wikipedia - Marco Polo",
+       "u": "https://en.wikipedia.org/wiki/Marco_Polo"
+      },
+      {
+       "t": "Immobiliare - Why was Venice built on water",
+       "u": "https://www.immobiliare.it/news/en/living-in/venice/why-was-venice-built-on-water-354544/"
+      }
+     ],
+     "lang": "it"
+    },
+    {
+     "id": "canal-grande",
+     "name": "대운하와 바포레토 1번",
+     "local": "Canal Grande · Linea 1",
+     "when": "1/1 저녁 야간 운하 투어",
+     "history": [
+      "대운하는 산타루치아역 근처 석호에서 산마르코 앞바다까지 거꾸로 된 S자로 도시를 가르는 물길입니다. 길이는 약 3.8km, 폭은 30~90m, 평균 수심은 약 5m입니다.",
+      "양쪽에는 13~18세기에 지어진 170채가 넘는 건물이 늘어서 있습니다. 무역으로 부를 쌓은 귀족 가문들이 가장 눈에 띄는 '정면'을 운하 쪽에 두고 경쟁하듯 궁전을 지었기 때문입니다.",
+      "지금 대운하에는 다리가 4개 있습니다. 하지만 19세기 전까지는 리알토 다리 하나뿐이어서, 다른 곳에서는 트라게토 곤돌라로 건넜습니다."
+     ],
+     "highlights": [
+      {
+       "title": "바포레토 1번 완행",
+       "sub": "Linea 1",
+       "text": "역(Ferrovia)에서 산마르코까지 정류장마다 서며 대운하 전체를 훑습니다. 약 40분 남짓 걸려 '움직이는 미술관'이라 불립니다.",
+       "img": "img/know/canal-grande-1.jpg",
+       "credit": "카날레토, 「대운하 입구」 (퍼블릭 도메인, Wikimedia Commons)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Canaletto_Entrance_to_the_Grand_Canal_Venice.jpg"
+      },
+      {
+       "title": "카 포스카리",
+       "sub": "Ca' Foscari",
+       "text": "운하가 크게 굽는 지점의 15세기 고딕 궁전입니다. 지금은 베네치아 대학교 건물로 쓰입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "폰다코 데이 테데스키",
+       "sub": "Fondaco dei Tedeschi",
+       "text": "리알토 다리 옆 옛 독일 상인 숙소 겸 창고입니다. 공화국은 외국 상인을 이곳에 모아 숙박과 거래를 관리했습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "밤의 운하",
+       "sub": "야간 풍경",
+       "text": "밤에는 궁전 창문 불빛이 물에 비쳐 낮과 전혀 다른 분위기입니다. 사람도 적어 배 앞쪽 바깥 좌석을 잡기 쉽습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "카날레토(1697~1768)는 대운하 풍경을 사진처럼 정밀하게 그려 영국 귀족 여행객에게 큰 인기를 끌었습니다. 지금 배에서 보는 궁전 상당수가 300년 전 그림과 거의 같은 모습입니다.",
+      "매년 9월 첫째 일요일에는 대운하에서 역사 레가타(Regata Storica)가 열립니다. 전통 의상을 입은 수상 행렬 뒤에 노 젓기 경주가 이어집니다."
+     ],
+     "tips": [
+      "1회권(75분)은 €9.50, 24시간권은 €25입니다. 1/1 저녁부터 1/2 오후까지 탈 계획이면 24시간권이 이득입니다. 타기 전 매번 단말기에 카드를 대서 개시해야 합니다.",
+      "1번 노선 진행 방향 오른쪽·왼쪽을 번갈아 보면 좋습니다. 배 앞쪽 바깥 좌석이 명당이지만 겨울 밤 바람이 차니 목도리와 장갑을 챙기세요.",
+      "밤늦게는 1번 대신 야간(N) 노선이 대운하를 다니며 배차가 1시간 안팎으로 길어집니다. 메스트레로 돌아갈 기차 시간을 먼저 확인하세요.",
+      "1/1 베네치아 일몰은 오후 4시 40분 무렵입니다. 16:05 도착 후 체크인하고 나오면 이미 완전한 야경입니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Grand Canal (Venice)",
+       "u": "https://en.wikipedia.org/wiki/Grand_Canal_(Venice)"
+      },
+      {
+       "t": "Venezia Unica - ACTV 75분 승차권",
+       "u": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia/actv-biglietto-ordinario-75"
+      },
+      {
+       "t": "Trenitalia - Venezia Unica (24시간권 €25)",
+       "u": "https://www.trenitalia.com/en/services/venezia-unica.html"
+      },
+      {
+       "t": "Europe for Visitors - Vaporetto Line 1",
+       "u": "https://europeforvisitors.com/venice/articles/vaporetto-line-1.htm"
+      },
+      {
+       "t": "Europe for Visitors - Night boat",
+       "u": "https://europeforvisitors.com/venice/articles/venice-actv-night-boat.htm"
+      }
+     ],
+     "lang": "it"
+    },
+    {
+     "id": "santa-lucia",
+     "name": "산타루치아역",
+     "local": "Stazione di Venezia Santa Lucia",
+     "when": "1/1 도착 · 1/2 투어 출발 · 1/3 출발",
+     "history": [
+      "산타루치아역은 본섬 북서쪽 칸나레조 구역에 있는 종착역입니다. 오스트리아 제국 시절인 1860년에 공사를 시작했습니다.",
+      "역 이름은 역을 짓기 위해 헐어 낸 산타루치아 성당에서 왔습니다. 지금의 모더니즘 양식 역 건물은 1952년에 완공되었습니다.",
+      "하루 약 8만 2천 명, 열차 약 450편이 오가는 베네치아의 관문입니다. 역 계단을 내려서면 바로 대운하가 펼쳐집니다."
+     ],
+     "highlights": [
+      {
+       "title": "역 앞 계단의 첫 장면",
+       "sub": "대운하와의 첫 만남",
+       "text": "역 문을 나서는 순간 눈앞에 대운하와 초록 돔의 산 시메오네 피콜로 성당이 펼쳐집니다. 베네치아 여행 사진 1순위 장소입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "바포레토 정류장 Ferrovia",
+       "sub": "교통 허브",
+       "text": "역 바로 앞 선착장에 바포레토 8개 노선이 섭니다. 대운하 1번·2번 노선을 여기서 탑니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "이 역은 오리엔트 특급(Venice Simplon-Orient-Express)의 종착역이기도 합니다. 오랜 세월 유럽 여행자들이 이 계단에서 베네치아를 처음 만났습니다."
+     ],
+     "tips": [
+      "메스트레역에서 산타루치아역까지는 기차로 약 10분 남짓입니다. 지역열차(Regionale) 표는 미리 사 두고 탑승 전 개찰(시간 지정 없는 표의 경우)을 잊지 마세요.",
+      "역 앞 계단과 다리는 사람이 많아 캐리어를 끌기 어렵습니다. 1/3 출발 날은 짐을 메스트레 호텔에서 바로 기차로 옮기니 본섬에 짐을 가져갈 일은 없습니다.",
+      "1/2 투어는 08:30 역 앞에서 시작합니다. 메스트레에서 늦어도 8시 전후 기차를 타면 여유롭습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Venezia Santa Lucia railway station",
+       "u": "https://en.wikipedia.org/wiki/Venezia_Santa_Lucia_railway_station"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/santa-lucia.jpg"
+    },
+    {
+     "id": "rialto",
+     "name": "리알토 다리와 리알토 시장",
+     "local": "Ponte di Rialto · Mercato di Rialto",
+     "when": "1/2 투어 첫 경유지",
+     "history": [
+      "리알토는 베네치아의 상업 중심지였습니다. 이곳의 첫 다리는 12세기 후반 배를 이어 만든 부교였고, 1255년 무렵 가운데가 열리는 나무 다리로 바뀌었습니다.",
+      "나무 다리는 1310년 반란 때 일부 불탔고, 1444년과 1524년에는 구경 인파의 무게에 무너졌습니다. 결국 돌다리를 짓기로 하고 산소비노·팔라디오 같은 거장들의 설계안까지 검토했습니다.",
+      "최종 설계는 이름부터 운명적인 안토니오 다 폰테(Ponte는 '다리'라는 뜻)가 맡아 1588~1591년에 완성했습니다. 1854년 아카데미아 다리가 생기기 전까지 대운하를 걸어서 건널 수 있는 유일한 다리였습니다."
+     ],
+     "highlights": [
+      {
+       "title": "단일 아치 돌다리",
+       "sub": "1591년 완공",
+       "text": "폭 약 22.9m, 경간 약 31.8m의 아치 하나로 운하를 건넙니다. 다리 위 양쪽에 상점이 줄지어 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "리알토 시장",
+       "sub": "Pescheria · Erbaria",
+       "text": "다리 북서쪽에 생선 시장(페스케리아)과 채소·과일 시장(에르바리아)이 있습니다. 베네치아 사람들의 부엌 역할을 해 온 곳입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "다리 위 전망",
+       "sub": "대운하 포토 스팟",
+       "text": "다리 양 옆 난간에서 대운하가 굽어 흐르는 모습이 가장 잘 보입니다. 스냅 촬영 명소입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "건축가 빈첸초 스카모치는 이 대담한 단일 아치 다리가 결국 무너질 것이라고 예언했습니다. 다리는 400년 넘게 멀쩡히 서 있습니다.",
+      "15세기부터 다리 위 상점 임대료로 다리 유지비를 충당했습니다. 지금 기념품 가게들도 그 전통의 연장인 셈입니다."
+     ],
+     "tips": [
+      "생선 시장은 보통 화~토 아침부터 이른 오후까지 열고 일·월요일은 쉽니다. 1/2은 토요일이라 투어 중 지나갈 때 시장이 열려 있을 가능성이 높습니다. 다만 연초 휴무 여부는 현장에서 확인하세요.",
+      "리알토 주변은 오래된 바카로가 모인 곳입니다. 1/2 오후 자유 시간에 치케티 바 순례를 하기 좋습니다.",
+      "다리 위 계단에서 오래 멈춰 서 있으면 통행에 방해가 됩니다. 사진은 난간 쪽으로 비켜서 찍으세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Rialto Bridge",
+       "u": "https://en.wikipedia.org/wiki/Rialto_Bridge"
+      },
+      {
+       "t": "Columbia MCID - Rialto Bridge",
+       "u": "https://mcid.mcah.columbia.edu/art-atlas/venice-and-its-lagoon/rialto-bridge"
+      },
+      {
+       "t": "Europe for Visitors - Rialto food markets",
+       "u": "https://europeforvisitors.com/venice/articles/rialto_food_markets.htm"
+      },
+      {
+       "t": "Wikipedia - Bacaro",
+       "u": "https://en.wikipedia.org/wiki/Bacaro"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/rialto.jpg"
+    },
+    {
+     "id": "san-marco",
+     "name": "산마르코 대성당과 광장·종탑",
+     "local": "Basilica di San Marco · Piazza San Marco · Campanile",
+     "when": "1/2 투어 종점",
+     "history": [
+      "828년 무렵 베네치아 상인 두 명이 이집트 알렉산드리아에서 성 마르코의 유해를 몰래 가져왔습니다. 베네치아는 마르코를 수호성인으로 삼고 그를 모실 성당을 지었습니다. 지금 건물은 1094년 봉헌을 공식 기점으로 봅니다.",
+      "성당은 비잔틴 양식의 다섯 돔과 황금 모자이크로 유명해 '황금의 교회'라 불립니다. 원래 도제의 개인 예배당이었고, 1807년에야 베네치아 총대주교좌 대성당이 되었습니다.",
+      "성당 앞 종탑은 높이 98.6m로 베네치아에서 가장 높은 건물입니다. 1902년 7월 14일 갑자기 무너졌고, '있던 자리에, 있던 모습 그대로' 다시 지어 1912년 4월 25일 다시 문을 열었습니다."
+     ],
+     "highlights": [
+      {
+       "title": "산마르코의 말 네 마리",
+       "sub": "Cavalli di San Marco",
+       "text": "콘스탄티노플 경기장에 있던 고대 청동(실제로는 구리 96% 이상) 말 조각입니다. 1204년 제4차 십자군 때 베네치아가 가져왔습니다. 1797년 나폴레옹이 파리로 가져갔다가 1815년 돌아왔습니다. 지금 정면 테라스의 말은 복제품이고, 진품은 성당 박물관 안에 있습니다.",
+       "img": "img/know/san-marco-1.jpg",
+       "credit": "Photo: Chiara Varashin, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Cavalli_di_Bronzo_originali_S.Marco_a_Venezia.JPG"
+      },
+      {
+       "title": "팔라 도로",
+       "sub": "Pala d'Oro · 황금 제단화",
+       "text": "주 제단 뒤의 황금 제단화입니다. 976년 처음 주문되고 1105년 확장되었으며, 1345년 고딕 틀로 완성되었습니다. 보석 1,927개와 에나멜 판 187개가 박혀 있습니다.",
+       "img": "img/know/san-marco-2.jpg",
+       "credit": "Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_di_San_Marco_Innen_Pala_d%27Oro_3.jpg"
+      },
+      {
+       "title": "로자 데이 카발리",
+       "sub": "정면 테라스",
+       "text": "박물관 입장권으로 성당 정면 테라스에 나갈 수 있습니다. 복제 말 옆에서 산마르코 광장을 내려다보는 전망이 훌륭합니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "종탑 전망대",
+       "sub": "Campanile",
+       "text": "1962년 설치된 엘리베이터로 약 30초 만에 종루에 오릅니다. 석호와 섬들, 맑은 날에는 알프스까지 보입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "전해지는 이야기에 따르면 상인들은 성 마르코의 유해를 돼지고기 밑에 숨겼습니다. 이슬람 세관원들이 돼지고기를 보고 질색하며 더 뒤지지 않아 무사히 빠져나왔다고 합니다. 성당 정면 모자이크에도 유해를 옮기는 장면이 남아 있습니다.",
+      "1902년 종탑이 무너졌을 때 사람은 한 명도 죽지 않았습니다. 유일한 희생자는 관리인의 고양이였다고 합니다.",
+      "1609년 8월 21일 갈릴레오가 이 종탑 위에서 베네치아 귀족들에게 망원경을 시연했습니다. 멀리 오는 배를 몇 시간 먼저 볼 수 있다는 점이 해상 공화국 귀족들을 사로잡았습니다."
+     ],
+     "tips": [
+      "성당은 월~토 9:30~17:15(마지막 입장 16:45), 일요일·공휴일은 14:00부터입니다. 1/1은 공휴일이라 오후에만 열고, 1/2(토)은 투어 후 오후 관람이 가능합니다.",
+      "공식 사이트(tickets.basilicasanmarco.it)에서 시간 지정 입장권을 미리 사면 줄을 서지 않습니다. 성당+팔라 도로+박물관·테라스 통합권은 €30, 종탑은 별도 €15입니다. 공식 외 판매처 표는 무효 처리될 수 있습니다.",
+      "어깨와 무릎을 가려야 입장할 수 있습니다. 40×30×20cm보다 큰 배낭과 캐리어는 반입이 안 됩니다.",
+      "종탑은 겨울에 운영 시간이 짧아지고 안개·강풍 때는 닫을 수 있습니다. 안개가 짙은 날은 올라가도 아무것도 안 보이니 아침 날씨를 보고 결정하세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - St Mark's Basilica",
+       "u": "https://en.wikipedia.org/wiki/St_Mark%27s_Basilica"
+      },
+      {
+       "t": "Wikipedia - Horses of Saint Mark",
+       "u": "https://en.wikipedia.org/wiki/Horses_of_Saint_Mark"
+      },
+      {
+       "t": "Wikipedia - Pala d'Oro",
+       "u": "https://en.wikipedia.org/wiki/Pala_d%27Oro"
+      },
+      {
+       "t": "Wikipedia - St Mark's Campanile",
+       "u": "https://en.wikipedia.org/wiki/St_Mark%27s_Campanile"
+      },
+      {
+       "t": "Wikipedia - Saint Mark's relics",
+       "u": "https://en.wikipedia.org/wiki/Saint_Mark%27s_relics"
+      },
+      {
+       "t": "Basilica San Marco 공식 티켓(통합권 안내)",
+       "u": "https://tickets.basilicasanmarco.it/en/product/tickets/basilica-s-marco-pala-d-oro-museum-loggia-cavalli/2524/9690"
+      },
+      {
+       "t": "Basilica San Marco 공식 FAQ",
+       "u": "https://tickets.basilicasanmarco.it/en/support/faq"
+      },
+      {
+       "t": "Art Visit Guide - St Mark's Basilica tickets 2026",
+       "u": "https://www.artvisitguide.com/st-marks-basilica-venice-tickets-2026-prices-pala-doro-campanile/"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/san-marco.jpg"
+    },
+    {
+     "id": "ducale",
+     "name": "두칼레 궁전",
+     "local": "Palazzo Ducale",
+     "when": "1/2 투어 중 외관 · 오후 내부 관람 선택",
+     "history": [
+      "두칼레 궁전은 공화국의 원수인 도제가 살던 곳이자 정부·법원·감옥이 모두 모인 권력의 중심이었습니다. 지금의 고딕 건물은 1340년 무렵 석호 쪽부터 짓기 시작했습니다.",
+      "베네치아의 도제는 종신직이었지만 권한이 엄격히 제한되었습니다. 대평의회(Maggior Consiglio)를 비롯한 여러 위원회가 실제 권력을 나눠 가졌습니다.",
+      "1797년 5월 12일 마지막 도제 루도비코 마닌이 나폴레옹의 최후통첩에 항복하면서 천 년 공화국은 끝났습니다. 궁전은 1923년부터 박물관으로 쓰이고 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "대평의회의 방",
+       "sub": "Sala del Maggior Consiglio",
+       "text": "약 53×25m로 유럽에서 가장 큰 방 중 하나입니다. 벽면을 틴토레토의 「천국」(1588~1592)이 채우는데, 세계에서 가장 폭이 넓은 캔버스 그림으로 꼽힙니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "거인의 계단",
+       "sub": "Scala dei Giganti",
+       "text": "도제 대관식이 열린 계단입니다. 1567년부터 산소비노의 마르스와 넵투누스 조각이 지키며, 바다와 육지에 걸친 베네치아의 힘을 상징합니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "포르타 델라 카르타",
+       "sub": "Porta della Carta",
+       "text": "1438~1442년 조반니·바르톨로메오 본 부자가 만든 화려한 고딕 정문입니다. 투어 중 외관에서 꼭 보세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "사자의 입",
+       "sub": "Bocca di Leone",
+       "text": "벽에 뚫린 사자 얼굴 모양 투서함입니다. 시민들이 익명 고발장을 넣던 곳으로, 공화국의 감시 체계를 보여 줍니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "대평의회의 방 벽에는 역대 도제 초상화가 걸려 있습니다. 그런데 한 자리만 검은 천으로 가려져 있습니다. 1355년 쿠데타를 꾀하다 처형된 도제 마리노 팔리에로의 자리입니다.",
+      "1577년 큰불로 대평의회의 방과 수많은 그림이 타 버렸습니다. 베네치아는 원래 고딕 구조 그대로 다시 지었고, 그때 새로 그린 그림이 지금의 틴토레토·베로네세 작품들입니다."
+     ],
+     "tips": [
+      "겨울(11~3월) 운영 시간은 9:00~18:00(마지막 입장 17:00)입니다. 1/1(금)은 10:00 개장, 1/2(토)은 21:00까지 연장 운영(마지막 입장 20:00)합니다.",
+      "입장권은 산마르코 광장 박물관 통합권(두칼레 궁전·코레르 박물관 등)으로 €35입니다. 30일 전 온라인 구매 할인(€30)은 이미 기한이 지났습니다.",
+      "감옥과 비밀 통로를 도는 「비밀 일정(Itinerari Segreti)」 가이드 투어는 €40이며 인원이 적어 예약이 필요합니다.",
+      "1/2 오후에 연장 운영을 활용하면 해 진 뒤 한산할 때 둘러볼 수 있습니다."
+     ],
+     "sources": [
+      {
+       "t": "Palazzo Ducale 공식 - 운영 시간·요금",
+       "u": "https://palazzoducale.visitmuve.it/en/pianifica-la-tua-visita/opening-times"
+      },
+      {
+       "t": "Wikipedia - Doge's Palace",
+       "u": "https://en.wikipedia.org/wiki/Doge%27s_Palace"
+      },
+      {
+       "t": "Wikipedia - Republic of Venice",
+       "u": "https://en.wikipedia.org/wiki/Republic_of_Venice"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/ducale.jpg"
+    },
+    {
+     "id": "sospiri",
+     "name": "탄식의 다리",
+     "local": "Ponte dei Sospiri",
+     "when": "1/2 투어 경유지",
+     "history": [
+      "탄식의 다리는 두칼레 궁전과 운하 건너편 '새 감옥(Prigioni Nuove)'을 잇는 지붕 덮인 돌다리입니다. 1600년에 공사를 시작해 1603년 무렵 완성했습니다.",
+      "설계자는 리알토 다리를 지은 안토니오 다 폰테의 조카이자 제자 안토니오 콘틴입니다. 흰 이스트리아 석회암으로 만들었고 작은 격자창이 나 있습니다.",
+      "'탄식의 다리'라는 이름은 19세기 낭만주의 시대에 붙었습니다. 바이런 경이 시 「차일드 해럴드의 순례」 4편에서 '나는 베네치아, 탄식의 다리 위에 섰다'라고 읊으며 이름이 널리 퍼졌습니다."
+     ],
+     "highlights": [
+      {
+       "title": "격자창 너머의 마지막 풍경",
+       "sub": "이름의 유래",
+       "text": "재판을 받고 감옥으로 끌려가던 죄수가 작은 창으로 베네치아를 마지막으로 보며 한숨지었다는 이야기에서 이름이 왔다고 전해집니다.",
+       "img": "img/know/sospiri-1.jpg",
+       "credit": "Photo: OKJaguar, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs_%28Ponte_dei_Sospiri%29%2C_Venice%2C_Italy.jpg"
+      },
+      {
+       "title": "카노니카 다리에서 보기",
+       "sub": "Ponte della Canonica · Ponte della Paglia",
+       "text": "바깥에서는 해안 쪽 파질리아 다리에서 보는 것이 정석입니다. 두칼레 궁전 내부 관람 동선에서는 다리 안을 직접 건너게 됩니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "카사노바는 1755년 재판 없이 5년 형을 받고 두칼레 궁전 지붕 밑 감옥 '피옴비(납 지붕 감옥)'에 갇혔습니다. 그는 쇠막대를 갈아 송곳을 만들고, 옆 감방의 발비 신부와 함께 납 지붕을 뚫었습니다. 안개 낀 밤 지붕을 건너 궁전 안으로 내려온 뒤, 새벽 6시 무렵 곤돌라를 타고 유유히 도망쳤습니다. 1787년 그는 이 탈옥기를 책으로 펴냈습니다.",
+      "곤돌라를 탄 연인이 해 질 녘 종소리가 울릴 때 이 다리 밑에서 키스하면 영원히 사랑한다는 전설이 있습니다. 1979년 영화 「리틀 로맨스」로 유명해진 이야기입니다. 1/2 곤돌라 탑승 때 지나간다면 놓치지 마세요."
+     ],
+     "tips": [
+      "파질리아 다리 위는 늘 사진 찍는 사람으로 붐빕니다. 짧게 찍고 비켜 주는 것이 예의입니다.",
+      "다리 안쪽을 걷고 싶다면 두칼레 궁전 입장권이 필요합니다. 투어는 외관만 보니 오후 관람과 묶어 계획하세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Bridge of Sighs",
+       "u": "https://en.wikipedia.org/wiki/Bridge_of_Sighs"
+      },
+      {
+       "t": "Wikipedia - Giacomo Casanova",
+       "u": "https://en.wikipedia.org/wiki/Giacomo_Casanova"
+      },
+      {
+       "t": "Transparent Language - Bridge of Sighs (Byron)",
+       "u": "https://blogs.transparent.com/italian/?p=1513"
+      }
+     ],
+     "lang": "it"
+    },
+    {
+     "id": "gondola",
+     "name": "곤돌라",
+     "local": "Gondola",
+     "when": "1/2 투어 중 약 30분 탑승",
+     "history": [
+      "곤돌라는 베네치아 석호에 맞게 발달한 바닥이 평평한 노 젓는 배입니다. 17~18세기에는 8,000~10,000척이 있었지만 지금은 약 400척만 남았고, 면허를 가진 곤돌리에레도 약 400명입니다.",
+      "곤돌라가 검은 이유는 사치 금지법 때문입니다. 귀족들이 곤돌라 장식으로 부를 과시하자, 1562년 무렵 공화국이 곤돌라를 검게 칠하도록 정했다고 전해집니다. 어떤 부자들은 벌금을 내면서까지 화려하게 꾸몄다고 합니다.",
+      "한 척은 8가지 나무(라임, 참나무, 마호가니, 호두, 벚나무, 전나무, 낙엽송, 느릅나무)로 깎은 약 280개 부품으로 만듭니다. 길이는 최대 11m, 폭은 1.6m입니다."
+     ],
+     "highlights": [
+      {
+       "title": "비대칭 선체",
+       "sub": "한쪽 노로 곧게 가는 비밀",
+       "text": "곤돌라는 좌우가 비대칭입니다. 뒤쪽 한편에 선 사공이 한쪽으로만 노를 저어도 배가 곧게 나아가도록 설계되었습니다.",
+       "img": "img/know/gondola-1.jpg",
+       "credit": "카날레토, 「대운하의 레가타」, 런던 내셔널 갤러리 (퍼블릭 도메인, Wikimedia Commons)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Canal%2C_Giovanni_Antonio_Canal_-_Venice%2C_A_Regatta_on_the_Grand_Canal_-_National_Gallery_NG938.jpg"
+      },
+      {
+       "title": "페로",
+       "sub": "Ferro · 뱃머리 쇠장식",
+       "text": "뱃머리의 빗 모양 쇠장식입니다. 앞쪽 이빨 6개는 6개 세스티에레, 뒤로 튀어나온 하나는 주데카 섬을 뜻한다는 이야기가 유명합니다. 다만 근거 없는 민간 해석이며, 사공의 무게와 균형을 맞추는 실용적 역할도 합니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "포르콜라",
+       "sub": "Forcola · 노걸이",
+       "text": "복잡하게 굽은 나무 노걸이입니다. 노를 거는 위치에 따라 전진, 회전, 감속, 후진, 정지를 할 수 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "곤돌리에레는 대대로 남성만의 직업이었습니다. 2010년 8월 조르자 보스콜로가 첫 여성 정식 면허 곤돌리에레가 되었습니다.",
+      "대운하에는 다리가 4개뿐이라, 지금도 일부 지점에서 트라게토라는 곤돌라 나룻배가 운하를 건네줍니다. 현지인처럼 서서 타는 것이 전통입니다."
+     ],
+     "tips": [
+      "투어에 포함된 탑승이 아니라 따로 탈 경우, 공식 요금은 배 한 척(최대 5~6명) 기준 낮 30분 €90, 저녁 19시 이후 €110 안팎으로 알려져 있습니다. 출처마다 차이가 있으니 선착장 게시 요금을 확인하세요.",
+      "1월 아침 운하 위는 기온이 낮고 바람이 찹니다. 장갑, 모자, 무릎 담요 역할을 할 머플러를 챙기세요.",
+      "배에 탈 때는 사공이 손을 잡아 줄 때까지 기다리고, 배 가운데를 밟아 오르세요. 탑승 중 일어서지 않는 것이 안전합니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Gondola",
+       "u": "https://en.wikipedia.org/wiki/Gondola"
+      },
+      {
+       "t": "Atlas Obscura - The sordid voyage of the Venetian gondola",
+       "u": "https://atlasobscura.com/articles/the-sordid-voyage-of-the-venetian-gondola"
+      },
+      {
+       "t": "Civitatis - Gondola ride Venice (요금)",
+       "u": "https://www.civitatis.com/blog/en/gondola-ride-venice/"
+      },
+      {
+       "t": "Wikipedia - Grand Canal (Venice)",
+       "u": "https://en.wikipedia.org/wiki/Grand_Canal_(Venice)"
+      }
+     ],
+     "lang": "it"
+    },
+    {
+     "id": "salute",
+     "name": "산타 마리아 델라 살루테 성당",
+     "local": "Basilica di Santa Maria della Salute",
+     "when": "1/2 오후 자유 시간 (도르소두로)",
+     "history": [
+      "1630년 베네치아를 덮친 흑사병으로 도시 인구의 상당수가 목숨을 잃었습니다. 그해 10월 원로원은 역병이 끝나면 성모 마리아께 새 성당을 바치겠다고 서원했습니다. '살루테'는 '건강·구원'이라는 뜻입니다.",
+      "설계 공모에서 젊은 건축가 발다사레 롱게나가 이겨 1631년 공사를 시작했습니다. 팔각형 평면에 큰 돔 두 개를 올린 바로크 성당으로, 1680년대에 완공되었습니다.",
+      "무거운 석조 성당을 받치기 위해 약 100만 개의 나무 말뚝을 박았다고 전해집니다. 대운하 입구를 지키는 이 돔은 카날레토, 터너, 모네, 사전트의 그림에 끊임없이 등장했습니다."
+     ],
+     "highlights": [
+      {
+       "title": "대운하 입구의 돔",
+       "sub": "베네치아의 상징 풍경",
+       "text": "아카데미아 다리 위나 산마르코 쪽 해안에서 보는 살루테 돔은 베네치아를 대표하는 장면입니다.",
+       "img": "img/know/salute-1.jpg",
+       "credit": "카날레토, 「베네치아: 산타 마리아 델라 살루테」, 메트로폴리탄 미술관 (CC0, Wikimedia Commons)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Venice-_Santa_Maria_della_Salute_MET_DT1582.jpg"
+      },
+      {
+       "title": "주 제단의 성모 이콘",
+       "sub": "Panagia Mesopantitissa",
+       "text": "1669년 크레타섬 칸디아에서 옮겨 온 비잔틴 성모자 이콘이 주 제단에 모셔져 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "성구실의 명화",
+       "sub": "티치아노 · 틴토레토",
+       "text": "성구실(유료)에 티치아노와 틴토레토의 작품이 있습니다. 틴토레토의 「가나의 혼인 잔치」가 대표작입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "매년 11월 21일 '살루테 축일'에는 대운하에 임시 부교를 놓습니다. 시민들이 이 다리를 건너 성당에 감사 기도를 드리러 가는 전통이 400년 가까이 이어지고 있습니다.",
+      "성당 바로 끝 푼타 델라 도가나(옛 세관)는 대운하와 주데카 운하가 만나는 뾰족한 곶입니다. 해 질 녘 산마르코와 산 조르조 마조레 섬이 한눈에 들어옵니다."
+     ],
+     "tips": [
+      "성당 입장은 무료이며 보통 9:30~12:00, 15:00~17:30에 엽니다(정오 휴식). 전례 일정에 따라 바뀔 수 있습니다. 성구실은 소액 유료입니다.",
+      "1/2 일몰은 오후 4시 40분 무렵입니다. 살루테 → 푼타 델라 도가나 → 자테레 산책로 순서로 걸으면 해 지는 주데카 운하를 볼 수 있습니다.",
+      "산마르코에서 갈 때는 바포레토 1번 Salute 정류장에서 내리거나, 아카데미아 다리를 건너 걸어가면 됩니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Santa Maria della Salute",
+       "u": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+      },
+      {
+       "t": "Time Out - Santa Maria della Salute",
+       "u": "https://www.timeout.com/venice/attractions/santa-maria-della-salute"
+      },
+      {
+       "t": "Frommers - Santa Maria della Salute",
+       "u": "https://www.frommers.com/destinations/venice/attractions/santa-maria-della-salute-church-of-the-virgin-mary-of-good-health"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/salute.jpg"
+    },
+    {
+     "id": "accademia-ve",
+     "name": "아카데미아 미술관",
+     "local": "Gallerie dell'Accademia",
+     "when": "1/2 오후 자유 시간 선택지",
+     "history": [
+      "아카데미아 미술관은 1750년 설립된 베네치아 미술 아카데미의 소장품에서 출발했습니다. 1807년 나폴레옹의 칙령으로 아카데미가 재편되었고, 1817년 일반에 처음 공개되었습니다.",
+      "건물은 대운하 남쪽 도르소두로에 있는 옛 스쿠올라 델라 카리타와 성당, 수도원입니다. 나폴레옹 시대에 문을 닫은 교회와 수도원의 그림들이 이곳으로 모였습니다.",
+      "벨리니, 조르조네, 티치아노, 틴토레토, 베로네세, 카날레토까지 19세기 이전 베네치아 회화를 가장 폭넓게 볼 수 있는 곳입니다."
+     ],
+     "highlights": [
+      {
+       "title": "레위 가의 향연",
+       "sub": "베로네세, 1573",
+       "text": "16세기에서 가장 큰 캔버스 중 하나입니다. 원래 「최후의 만찬」으로 그렸지만 종교재판에 불려 간 뒤 제목만 바꿔 위기를 넘겼습니다.",
+       "img": "img/know/accademia-ve-1.jpg",
+       "credit": "파올로 베로네세, 「레위 가의 향연」 (퍼블릭 도메인, Wikimedia Commons)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_%28edited%29.jpg"
+      },
+      {
+       "title": "폭풍",
+       "sub": "조르조네",
+       "text": "번개 치는 하늘 아래 군인과 아기에게 젖을 먹이는 여인을 그린 수수께끼 같은 작품입니다. 무엇을 그렸는지 지금도 해석이 분분합니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "피에타",
+       "sub": "티치아노",
+       "text": "티치아노가 생애 마지막에 그린 작품입니다. 거칠고 어두운 붓질에서 노화가의 깊은 감정이 느껴집니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "종교재판관들은 베로네세에게 성스러운 만찬에 '어릿광대, 술 취한 독일인, 난쟁이' 같은 불경한 인물을 왜 넣었는지 따졌습니다. 그림을 고치라는 명령을 받은 베로네세는 그림은 그대로 두고 제목만 「레위 가의 향연」으로 바꿨습니다. 더 이상의 처벌은 없었습니다.",
+      "레오나르도 다 빈치의 「비트루비우스적 인간」 드로잉도 이 미술관 소장품입니다. 빛에 약해 평소에는 거의 공개하지 않습니다."
+     ],
+     "tips": [
+      "화~일 9:00~19:00에 열고 매표소는 18:00에 닫습니다. 월요일은 휴관이며, 1/2(토)은 정상 운영일입니다.",
+      "일반 입장권은 약 €15입니다. 공식 온라인 판매는 TicketOne을 통해서만 합니다.",
+      "투어 종점 산마르코에서 걸어서 약 15~20분, 또는 바포레토 1·2번 Accademia 정류장에서 내리면 됩니다. 관람 후 살루테·자테레 일몰 코스와 묶기 좋습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Gallerie dell'Accademia",
+       "u": "https://en.wikipedia.org/wiki/Gallerie_dell%27Accademia"
+      },
+      {
+       "t": "Wikipedia - The Feast in the House of Levi",
+       "u": "https://en.wikipedia.org/wiki/The_Feast_in_the_House_of_Levi"
+      },
+      {
+       "t": "Gallerie dell'Accademia 공식 - Plan your visit",
+       "u": "https://www.gallerieaccademia.it/en/plan-your-visit"
+      },
+      {
+       "t": "Gallerie dell'Accademia - 2026 예산 보고서(입장료 €15)",
+       "u": "https://www.gallerieaccademia.it/sites/default/files/repository/file/2025-12/RELAZIONE%20BILANCIO%20DI%20PREVISIONE%202026.pdf"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/accademia-ve.jpg"
+    },
+    {
+     "id": "ca-doro",
+     "name": "카도로 (황금의 집)",
+     "local": "Ca' d'Oro · Galleria Giorgio Franchetti",
+     "when": "1/1 야간 운하에서 외관 감상",
+     "history": [
+      "카도로는 1421~1437년 콘타리니 가문을 위해 대운하 변에 지은 궁전입니다. 조반니·바르톨로메오 본 부자와 마테오 라베르티가 설계했습니다.",
+      "비잔틴, 고딕, 이슬람 요소가 섞인 레이스 같은 정면으로, 가장 잘 보존된 베네치아 고딕 궁전으로 꼽힙니다. '황금의 집'이라는 이름은 원래 정면을 금박으로 장식한 데서 왔습니다.",
+      "1894년 조르조 프란케티 남작이 궁전을 사들여 복원했고, 1916년 국가에 기증했습니다. 1927년부터 프란케티 미술관으로 쓰이고 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "레이스 같은 고딕 정면",
+       "sub": "대운하에서 보기",
+       "text": "바포레토 1번을 타고 지나가며 보는 정면이 가장 아름답습니다. 뾰족 아치와 사엽 장식 창이 겹겹이 이어집니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "만테냐의 성 세바스티아노",
+       "sub": "프란케티 미술관 대표작",
+       "text": "화살을 맞은 성인을 그린 만테냐의 후기작입니다. 미술관이 다시 열면 꼭 봐야 할 작품입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "이름은 '황금의 집'이지만 1600년 무렵에는 이미 정면의 금박이 모두 사라졌습니다. 지금은 흰 돌의 섬세한 조각만으로 그 이름값을 하고 있습니다."
+     ],
+     "tips": [
+      "2026년 말 현재 내부는 복원·재배치 공사로 문을 닫았고 2027년 봄 재개관 예정이라는 정보가 있습니다. 1월 방문 때는 내부 관람이 어려울 가능성이 높으니 외관만 즐기세요.",
+      "1/1 밤 바포레토 1번에서 Ca' d'Oro 정류장 근처를 지날 때 조명 받은 정면을 볼 수 있습니다. 진행 방향 왼쪽(역에서 산마르코 방향 기준)을 보세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Ca' d'Oro",
+       "u": "https://en.wikipedia.org/wiki/Ca%27_d%27Oro"
+      },
+      {
+       "t": "TicketLens - Ca' d'Oro (휴관·재개관 정보)",
+       "u": "https://www.ticketlens.com/en/p756801/venice/ca-d-oro"
+      },
+      {
+       "t": "Ministero della Cultura - Galleria Franchetti 특별 개관 안내",
+       "u": "https://cultura.gov.it/evento/epifania-6-gennaio-2026-alla-galleria-giorgio-franchetti-alla-ca-doro"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/ca-doro.jpg"
+    },
+    {
+     "id": "isole",
+     "name": "무라노와 부라노",
+     "local": "Murano · Burano",
+     "when": "1/2 오후 자유 시간 선택지",
+     "history": [
+      "1291년 베네치아 정부는 화재 위험을 줄이고 유리 제조 비법을 지키기 위해 유리 공방 대부분을 무라노섬으로 옮겼습니다. 유리 장인은 정부 허가 없이는 섬을 떠날 수 없었습니다.",
+      "15세기 안젤로 바로비에르가 거의 무색투명한 '크리스탈로' 유리를 개발하며 무라노 유리는 전성기를 맞았습니다. 1797년 공화국 몰락 뒤 쇠퇴했다가 1866년 이탈리아 통일 이후 되살아났습니다.",
+      "부라노는 베네치아에서 약 7km 떨어진 어촌 섬입니다. 16세기부터 여성들이 레이스를 짰고, 1872년 레이스 학교가 문을 열었습니다. 지금은 레이스 박물관이 중앙 광장에 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "부라노의 알록달록한 집",
+       "sub": "색깔도 허가제",
+       "text": "집마다 원색으로 칠한 풍경으로 유명합니다. 집주인이 색을 바꾸려면 정부에 신청해 그 필지에 허용된 색 중에서 골라야 합니다.",
+       "img": "img/know/isole-1.jpg",
+       "credit": "Photo: Jorge Franganillo, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Burano_-_canal_and_colourful_houses_%2835262836603%29.jpg"
+      },
+      {
+       "title": "무라노 유리 공방",
+       "sub": "유리 불기 시연",
+       "text": "섬 곳곳 공방에서 유리 불기 시연을 볼 수 있습니다. 밀레피오리(천 개의 꽃) 무늬와 샹들리에가 대표적입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "부라노의 기울어진 종탑",
+       "sub": "산 마르티노 성당",
+       "text": "눈에 띄게 기울어진 산 마르티노 성당 종탑이 섬의 랜드마크입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "무라노 유리 시장은 아시아·동유럽산 모조품이 40~45%를 차지한다는 추산이 있습니다. 그래서 1994년부터 무라노산임을 인증하는 상표 제도가 생겼습니다. 기념품을 살 때 인증 표시를 확인하세요.",
+      "무라노는 사실 하나의 섬이 아니라 짧은 다리로 연결된 작은 섬들의 묶음입니다. 베네치아 본섬의 축소판 같은 구조입니다."
+     ],
+     "tips": [
+      "본섬 북쪽 폰다멘테 노베(Fondamente Nove)에서 바포레토 12번을 타면 무라노를 거쳐 부라노까지 갑니다. 산마르코에서 부라노까지는 약 45분 걸립니다.",
+      "1월은 해가 짧아 오후 4시 40분이면 어두워집니다. 두 섬을 다 보려면 투어가 끝나는 12:30 직후 바로 출발해야 합니다. 시간이 빠듯하면 한 섬만 고르세요.",
+      "섬 사이 바다 위는 바람이 매섭습니다. 겨울에는 일부 가게와 식당이 일찍 닫을 수 있습니다.",
+      "24시간 바포레토 패스(€25)로 섬 노선도 탈 수 있습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Murano glass",
+       "u": "https://en.wikipedia.org/wiki/Murano_glass"
+      },
+      {
+       "t": "Wikipedia - Burano",
+       "u": "https://en.wikipedia.org/wiki/Burano"
+      },
+      {
+       "t": "Sunrise-sunset - Venice",
+       "u": "https://www.sunrisesunsettime.org/europe/italy/venice.htm"
+      }
+     ],
+     "lang": "it"
+    }
+   ]
+  },
+  "firenze": {
+   "intro": "피렌체는 15세기 르네상스가 시작된 도시입니다. 은행가 가문 메디치가 브루넬레스키, 보티첼리, 레오나르도, 미켈란젤로 같은 예술가를 후원하면서 도시 전체가 거대한 미술관이 되었습니다. 메디치 가문의 마지막 후손 안나 마리아 루이사는 1737년 ‘가족 협약’으로 가문의 소장품을 피렌체 밖으로 옮기지 않는다는 조건을 걸고 토스카나에 남겼습니다. 덕분에 지금도 우피치와 피티 궁전에서 그 보물을 그대로 볼 수 있습니다. 구시가지는 걸어서 다닐 만큼 작아서, 산타 마리아 노벨라 역 근처 숙소에서 두오모까지 걸어서 10분 남짓이면 닿습니다.",
+   "words": [
+    {
+     "term": "Duomo (두오모)",
+     "meaning": "도시의 대성당을 부르는 말입니다. 피렌체에서는 산타 마리아 델 피오레 대성당과 그 거대한 돔을 가리킵니다."
+    },
+    {
+     "term": "Piazza (피아차)",
+     "meaning": "광장입니다. 시뇨리아 광장, 두오모 광장처럼 도시 생활의 중심 무대입니다."
+    },
+    {
+     "term": "Palazzo (팔라초)",
+     "meaning": "큰 저택이나 관청 건물을 뜻합니다. 팔라초 베키오는 ‘옛 궁전’이라는 뜻입니다."
+    },
+    {
+     "term": "Loggia (로자)",
+     "meaning": "한쪽이 기둥과 아치로 트인 회랑 건물입니다. 시뇨리아 광장의 로자 데이 란치는 야외 조각 전시장 역할을 합니다."
+    },
+    {
+     "term": "Uffizi (우피치)",
+     "meaning": "‘사무실들’이라는 뜻입니다. 원래 메디치 정부의 행정 사무실로 지어진 건물이라 이런 이름이 붙었습니다."
+    },
+    {
+     "term": "Rinascimento (리나쉬멘토)",
+     "meaning": "르네상스, 즉 ‘다시 태어남’입니다. 고대 그리스·로마의 예술과 학문을 되살리려던 14~16세기 흐름을 말합니다."
+    },
+    {
+     "term": "alla fiorentina (알라 피오렌티나)",
+     "meaning": "‘피렌체식’이라는 뜻입니다. 비스테카 알라 피오렌티나는 두툼한 티본 스테이크를 피렌체식으로 구운 요리입니다."
+    }
+   ],
+   "sights": [
+    {
+     "id": "duomo",
+     "name": "두오모 (산타 마리아 델 피오레 대성당)",
+     "local": "Cattedrale di Santa Maria del Fiore · Cupola del Brunelleschi · Campanile di Giotto · Battistero di San Giovanni",
+     "when": "1/4 (월) 쿠폴라 등반 후보",
+     "history": [
+      "대성당은 1296년 9월 9일 아르놀포 디 캄비오의 설계로 첫 돌을 놓았습니다. 그런데 설계된 팔각형 돔은 너무 커서 당시 기술로 어떻게 올릴지 아무도 몰랐습니다. 지붕 없이 수십 년을 버틴 셈입니다.",
+      "1418년 8월 19일 양모 길드가 돔 설계 공모를 열었고, 브루넬레스키와 기베르티가 맞붙었습니다. 브루넬레스키가 이겼지만 기베르티도 같은 급여의 공동 책임자로 임명되었습니다. 돔은 1420년부터 1436년까지 나무 받침틀 없이 이중 껍질과 헤링본(청어뼈) 벽돌 쌓기로 지어졌고, 지금도 세계에서 가장 큰 석조 돔으로 꼽힙니다.",
+      "대성당은 1436년 3월 25일 교황 에우제니오 4세가 봉헌했습니다. 옆의 종탑은 1334년 화가 조토가 설계를 맡아 짓기 시작했습니다. 지금의 화려한 흰색·녹색·붉은 대리석 정면은 훨씬 뒤인 1876~1887년에 완성된 신고딕 양식입니다."
+     ],
+     "highlights": [
+      {
+       "title": "브루넬레스키의 쿠폴라",
+       "sub": "463계단, 엘리베이터 없음",
+       "text": "돔 안쪽 두 겹 껍질 사이의 좁은 계단으로 올라갑니다. 중간에 바사리와 추카리가 그린 「최후의 심판」 천장화를 바로 아래에서 볼 수 있습니다. 정상에서는 붉은 지붕의 바다 같은 피렌체 시내가 내려다보입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "조토의 종탑",
+       "sub": "414계단",
+       "text": "돔과 높이가 비슷해서, 종탑에 오르면 돔을 정면으로 보며 사진을 찍을 수 있습니다. 현재 대규모 복원 공사 중이라 전망이 일부 가려질 수 있지만 꼭대기 테라스는 열려 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "세례당의 ‘천국의 문’",
+       "sub": "로렌초 기베르티, 1425~1452",
+       "text": "구약 성경 이야기를 금박 청동 패널 10개에 새긴 동쪽 문입니다. 미켈란젤로가 ‘천국의 문으로 삼을 만하다’고 말해 이 별명이 붙었습니다. 지금 문에 달린 것은 복제품이고, 원본은 두오모 오페라 박물관에 있습니다.",
+       "img": "img/know/duomo-3.jpg",
+       "credit": "Lorenzo Ghiberti, 천국의 문 「아담과 이브」 패널 · Public domain · Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Wga_ghiberti_creation_of_adam_and_eve.jpg"
+      },
+      {
+       "title": "대성당 내부",
+       "sub": "무료 입장",
+       "text": "대성당 본당은 무료입니다. 밖의 화려함에 비해 내부는 소박해서 놀라는 분이 많습니다. 돔 아래에 서서 천장화를 올려다보는 것만으로도 충분히 가치가 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "브루넬레스키와 기베르티의 라이벌전은 1401년 세례당 북쪽 문 공모에서 시작되었습니다. 심사위원이 둘의 공동 작업을 제안하자 브루넬레스키가 거절했고, 문은 기베르티가 맡았습니다. 17년 뒤 돔 공모에서 다시 만난 것입니다.",
+      "바사리의 1550년 기록에 따르면, 브루넬레스키는 모형을 보여 달라는 요구를 거절하고 ‘달걀을 대리석 위에 세우는 사람이 돔을 짓자’고 했습니다. 아무도 못 하자 그는 달걀 끝을 톡 깨뜨려 세웠다고 합니다. 콜럼버스의 달걀과 너무 닮아 사실인지는 의심받는 일화입니다.",
+      "단테도 이 세례당에서 세례를 받았습니다. 그는 망명 중에도 ‘언젠가 시인으로 돌아와 내 세례반에서 월계관을 쓰고 싶다’고 썼지만 끝내 돌아오지 못했습니다."
+     ],
+     "tips": [
+      "쿠폴라는 브루넬레스키 패스(30유로, 3일 유효)로만 오를 수 있고, 날짜와 시간을 정해 예약해야 합니다. 예약은 변경·취소가 안 되며 지각은 5분까지만 허용됩니다. 이름이 적힌 표라 여권 등 신분증을 꼭 챙기세요.",
+      "대성당 본당은 월~토 10:15~15:45에 열고 일요일에는 관광 입장이 없습니다. 도착일인 1/3(일)에는 내부 관람이 어려우니 1/4(월)에 묶어서 보세요.",
+      "1/5(화)은 그달 첫째 화요일이라 두오모 오페라 박물관(천국의 문 원본)이 휴관합니다. 원본을 보려면 1/4에 가셔야 합니다. 세례당은 현재 천장 모자이크 복원 중이라 모자이크가 보이지 않습니다.",
+      "대성당과 세례당은 어깨와 다리를 드러내는 옷은 입장이 안 되고, 세례당은 모자와 샌들도 금지입니다. 큰 가방과 배낭은 들고 오를 수 없어 피아차 두오모 38/r 보관소에 맡겨야 합니다."
+     ],
+     "sources": [
+      {
+       "t": "Opera di Santa Maria del Fiore 공식 예매 - Brunelleschi Pass",
+       "u": "https://tickets.duomo.firenze.it/en/product/tickets/brunelleschi-pass/3006/13344"
+      },
+      {
+       "t": "Visit Tuscany - Pass for the Santa Maria del Fiore complex",
+       "u": "https://www.visittuscany.com/en/ideas/pass-for-the-santa-maria-del-fiore-complex/"
+      },
+      {
+       "t": "Wikipedia - Florence Cathedral",
+       "u": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+      },
+      {
+       "t": "Wikipedia - Florence Baptistery",
+       "u": "https://en.wikipedia.org/wiki/Florence_Baptistery"
+      },
+      {
+       "t": "Wikipedia - Filippo Brunelleschi",
+       "u": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi"
+      },
+      {
+       "t": "Wikipedia - Egg of Columbus",
+       "u": "https://en.wikipedia.org/wiki/Egg_of_Columbus"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/duomo.jpg"
+    },
+    {
+     "id": "uffizi",
+     "name": "우피치 미술관",
+     "local": "Galleria degli Uffizi",
+     "when": "1/5 (화) 오전 예약",
+     "history": [
+      "우피치는 원래 미술관이 아니라 관청이었습니다. 1560년 코시모 1세 데 메디치가 조르조 바사리에게 피렌체의 각종 위원회와 길드가 쓸 ‘사무실(uffizi)’을 지으라고 맡겼고, 건물은 1581년에 완성되었습니다. 꼭대기 층은 처음부터 메디치 가문의 조각 전시 공간이었습니다.",
+      "1584년 프란체스코 1세가 걸작만 모아 두는 팔각형 방 ‘트리부나’를 만들면서 미술관의 모습이 갖춰졌습니다. 메디치 가문이 끊긴 뒤 안나 마리아 루이사 데 메디치의 1737년 ‘가족 협약’ 덕분에 소장품이 피렌체에 남았고, 1769년 공식적으로 대중에게 공개되었습니다.",
+      "1993년 5월 27일 새벽 1시 4분, 마피아가 미술관 뒤편 조르고필리 거리에서 차량 폭탄을 터뜨렸습니다. 9살과 생후 2개월 자매를 포함해 5명이 숨지고 48명이 다쳤습니다. 소장품의 약 4분의 1이 손상되었고 일부 작품은 복구가 불가능했습니다. 2024년 한 해 방문객은 약 525만 명입니다."
+     ],
+     "highlights": [
+      {
+       "title": "비너스의 탄생",
+       "sub": "La nascita di Venere · 산드로 보티첼리 · 1485년경 · 전시실 A12",
+       "text": "바람의 신 제피로스가 바다에서 태어난 비너스를 키프로스 해안으로 불어 보냅니다. 오른쪽 여인은 꽃무늬 망토를 펼쳐 비너스를 맞이합니다. 배경의 오렌지나무는 메디치 가문을 상징하는 나무로 해석됩니다.",
+       "img": "img/know/uffizi-1.jpg",
+       "credit": "Sandro Botticelli · Public domain · Wikimedia Commons (Google Art Project)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+      },
+      {
+       "title": "봄 (프리마베라)",
+       "sub": "Primavera · 산드로 보티첼리 · 1480년경 · 전시실 A11",
+       "text": "오른쪽부터 읽으세요. 제피로스가 님프 클로리스를 붙잡고, 클로리스는 꽃의 여신 플로라로 변합니다. 가운데 비너스, 눈을 가린 큐피드, 춤추는 삼미신, 지팡이로 구름을 건드리는 메르쿠리우스가 이어집니다. 바닥에는 식별 가능한 식물이 최소 42종 그려져 있습니다.",
+       "img": "img/know/uffizi-2.jpg",
+       "credit": "Sandro Botticelli · Public domain · Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg"
+      },
+      {
+       "title": "수태고지",
+       "sub": "Annunciazione · 레오나르도 다 빈치 · 1472년경 · 전시실 A35",
+       "text": "레오나르도가 스승 베로키오의 공방에 있던 20대 초반의 작품입니다. 천사의 날개는 맹금류 날개를 관찰해 그렸습니다. 성모의 오른팔이 유난히 길어 보이는 점을 찾아보세요. 초기 광학 연구의 흔적으로 보기도 합니다.",
+       "img": "img/know/uffizi-3.jpg",
+       "credit": "Leonardo da Vinci · Public domain · Wikimedia Commons (Google Art Project)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg"
+      },
+      {
+       "title": "성가족 (도니 톤도)",
+       "sub": "Tondo Doni · 미켈란젤로 · 1505~1506년 · 라파엘로와 미켈란젤로의 방(A38)",
+       "text": "조각가 미켈란젤로가 그린 둥근 패널화입니다. 조각가답게 인물들이 돌로 깎은 듯 단단하고 근육질입니다. 같은 방에 걸린 라파엘로의 부드러운 성모와 비교해 보세요.",
+       "img": "img/know/uffizi-4.jpg",
+       "credit": "Michelangelo Buonarroti · Public domain · Wikimedia Commons (Google Art Project)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_Tondo_Doni_-_Google_Art_Project.jpg"
+      },
+      {
+       "title": "황금방울새의 성모",
+       "sub": "Madonna del Cardellino · 라파엘로 · 1506년 이전 · 전시실 A38",
+       "text": "1506년 피렌체 상인 로렌초 나시의 결혼 선물로 그려졌습니다. 어린 요한이 아기 예수에게 내미는 황금방울새는 훗날의 수난을 예고합니다. 1547년 산사태로 집이 무너져 그림이 17조각으로 부서졌다가 복원된 사연이 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "우르비노의 비너스",
+       "sub": "Venere di Urbino · 티치아노 · 1538년 · 전시실 D22",
+       "text": "침대에 누운 여인이 관람자를 똑바로 바라봅니다. 발치의 잠든 개는 부부의 정절을, 창가의 도금양 화분은 변치 않는 사랑을 뜻합니다. 뒤편에서 하녀들이 혼수 상자에서 옷을 꺼내는 장면도 찾아보세요. 신혼부부에게 잘 어울리는 그림입니다.",
+       "img": "img/know/uffizi-6.jpg",
+       "credit": "Titian · Public domain · Wikimedia Commons (Google Art Project)",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg"
+      },
+      {
+       "title": "메두사",
+       "sub": "Medusa · 카라바조 · 1596~1598년 · 카라바조 전시실(메두사의 방)",
+       "text": "볼록한 나무 방패 위에 그린 그림입니다. 목이 잘리는 순간 비명을 지르는 메두사의 얼굴이 담겨 있습니다. 델 몬테 추기경이 메디치 대공 페르디난도 1세에게 선물했습니다. 얼굴이 카라바조 자신의 자화상이라는 해석도 있습니다.",
+       "img": "img/know/uffizi-7.jpg",
+       "credit": "Caravaggio · Public domain · Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Medusa_by_Caravaggio_2.jpg"
+      },
+      {
+       "title": "바쿠스",
+       "sub": "Bacco · 카라바조 · 1598년경 · 전시실 D32",
+       "text": "술에 취해 멍한 표정의 술의 신이 와인 잔을 건넵니다. 앞쪽 과일 바구니는 그 자체로 훌륭한 정물화입니다. 1913년 미술관 수장고에서 발견되어 카라바조 작품으로 확인되었습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "우르비노 공작 부부 초상",
+       "sub": "Federico da Montefeltro e Battista Sforza · 피에로 델라 프란체스카 · 1473~1475년경 · 전시실 A25",
+       "text": "부부가 옆얼굴로 마주 보고 있습니다. 옆모습은 생김새를 정확히 담으면서 감정은 드러내지 않는 방식입니다. 부인의 창백한 얼굴은 그녀가 1472년 세상을 떠난 뒤 그려졌다는 근거로 봅니다. 패널 뒷면의 개선 행렬 그림도 놓치지 마세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "옹니산티의 마에스타",
+       "sub": "Maestà di Ognissanti · 조토 · 1300~1305년경 · 전시실 A4",
+       "text": "높이 3m가 넘는 금빛 제단화입니다. 옷 장식을 줄이고 빛과 그림자로 몸의 부피를 살려, 중세 그림에서 르네상스로 넘어가는 첫걸음을 보여 줍니다. 같은 방의 치마부에 작품과 나란히 비교해 보세요.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "1993년 폭탄 테러 때 일부 걸작은 깨지지 않는 보호 액자 덕분에 살아남았습니다. 반면 바르톨로메오 만프레디의 「음악회」와 「카드놀이꾼」 등은 복구하지 못했습니다. 미술관 뒤편 조르고필리 거리에는 지금도 희생자를 기리는 흔적이 남아 있습니다.",
+      "스탕달 증후군은 1817년 프랑스 작가 스탕달이 피렌체에서 겪은 경험에서 이름을 따왔습니다. 그는 산타 크로체 성당에서 예술에 압도되어 심장이 두근거렸다고 썼습니다. 2018년에는 우피치에서 「비너스의 탄생」을 보던 관람객이 심장마비를 일으켰다는 보도도 있었습니다.",
+      "「비너스의 탄생」 그림 속 바람의 신들이 껴안은 자세는 로렌초 일 마니피코가 소장했던 고대 헬레니즘 보석을 본뜬 것입니다. 메디치 가문의 수집품이 그림 속에 들어가 있는 셈입니다."
+     ],
+     "tips": [
+      "우피치는 화~일 8:15~18:30에 열고 마지막 입장은 17:30입니다. 매주 월요일은 휴관이라 1/4(월)에는 갈 수 없습니다. 1/5(화) 오전 예약이 맞습니다.",
+      "입장료는 당일 구매 25유로, 사전 예약 29유로입니다. 2026년부터 16:00 이후 입장하는 할인 오후권(현장 16유로, 온라인 20유로)도 생겼습니다.",
+      "1/3(일)은 그달 첫째 일요일이라 ‘도메니카 알 무제오’ 무료 입장일입니다. 이날은 예약이 안 되고 현장 줄을 서야 해서 오래 기다릴 수 있습니다. 첫날 일정이 빠듯하다면 무료보다 1/5 예약을 지키는 편이 낫습니다.",
+      "전시실 번호는 A(위층 회랑)와 D(아래층)로 나뉩니다. 보티첼리(A11·A12)와 레오나르도(A35)를 먼저 보고, 라파엘로·미켈란젤로(A38)를 거쳐 아래층의 티치아노(D22)와 카라바조로 내려가면 동선이 깔끔합니다."
+     ],
+     "sources": [
+      {
+       "t": "Uffizi 공식 - 요금표",
+       "u": "https://www.uffizi.it/en/pages/tickets-fares"
+      },
+      {
+       "t": "Uffizi 공식 - 첫째 일요일 무료 입장",
+       "u": "https://www.uffizi.it/en/events/free-entry-sunday"
+      },
+      {
+       "t": "Uffizi 공식 - 비너스의 탄생",
+       "u": "https://www.uffizi.it/en/artworks/birth-of-venus"
+      },
+      {
+       "t": "Uffizi 공식 - 프리마베라",
+       "u": "https://www.uffizi.it/en/artworks/botticelli-spring"
+      },
+      {
+       "t": "Uffizi 공식 - 수태고지",
+       "u": "https://www.uffizi.it/en/artworks/annunciation"
+      },
+      {
+       "t": "Uffizi 공식 - 황금방울새의 성모",
+       "u": "https://www.uffizi.it/en/artworks/mary-christ-and-the-young-john-the-baptist-known-as-the-madonna-of-the-goldfinch"
+      },
+      {
+       "t": "Uffizi 공식 - 우르비노의 비너스",
+       "u": "https://www.uffizi.it/en/artworks/venus-urbino-titian"
+      },
+      {
+       "t": "Uffizi 공식 - 카라바조 바쿠스",
+       "u": "https://www.uffizi.it/en/artworks/caravaggio-bacchus"
+      },
+      {
+       "t": "Uffizi 공식 - 우르비노 공작 부부",
+       "u": "https://www.uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza"
+      },
+      {
+       "t": "Uffizi 공식 - 옹니산티의 마에스타",
+       "u": "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-and-saints-ognissanti-maesta"
+      },
+      {
+       "t": "Uffizi 공식 - 카라바조와 17세기 전시실",
+       "u": "https://www.uffizi.it/en/events/caravaggio-and-the-17th-century"
+      },
+      {
+       "t": "Wikipedia - Uffizi",
+       "u": "https://en.wikipedia.org/wiki/Uffizi"
+      },
+      {
+       "t": "Wikipedia - Via dei Georgofili bombing",
+       "u": "https://en.wikipedia.org/wiki/Via_dei_Georgofili_bombing"
+      },
+      {
+       "t": "Wikipedia - Stendhal syndrome",
+       "u": "https://en.wikipedia.org/wiki/Stendhal_syndrome"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/uffizi.jpg"
+    },
+    {
+     "id": "ponte-vecchio",
+     "name": "베키오 다리와 바사리 회랑",
+     "local": "Ponte Vecchio · Corridoio Vasariano",
+     "when": "언제든 (회랑은 우피치와 함께 예약)",
+     "history": [
+      "베키오 다리는 ‘오래된 다리’라는 뜻입니다. 지금의 다리는 홍수로 앞선 다리가 무너진 뒤 1339~1345년경 다시 지은 것입니다. 다리 위에 가게가 줄지어 있는 독특한 모습으로 유명합니다.",
+      "처음에는 정육점들이 다리를 차지하고 있었습니다. 1593년 페르디난도 1세 대공이 냄새와 도시의 품위를 이유로 정육점을 내보내고 금세공사와 보석상만 남겼다고 전해집니다. 지금도 다리 위 가게는 거의 다 보석상입니다. 다만 정육점 퇴출 시기를 1565년으로 적은 자료도 있습니다.",
+      "1565년 코시모 1세는 아들 프란체스코와 오스트리아의 요한나 결혼에 맞춰 바사리에게 비밀 통로를 짓게 했습니다. 약 750m 길이의 바사리 회랑은 다섯 달 만에 완성되어, 정부 청사인 팔라초 베키오에서 우피치와 베키오 다리 위를 지나 메디치 저택인 피티 궁전까지 이어집니다."
+     ],
+     "highlights": [
+      {
+       "title": "다리 위 보석상 거리",
+       "sub": "16세기부터 이어진 금세공 전통",
+       "text": "작은 상점들이 다리 양쪽 난간에 매달리듯 붙어 있습니다. 밤에 셔터를 내리면 나무 상자들이 닫힌 모습이 됩니다. 다리 한가운데 트인 곳에서 아르노 강 풍경을 감상하세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "바사리 회랑",
+       "sub": "2024년 12월 21일 재개방",
+       "text": "2016년 안전 공사로 닫혔다가 약 1,000만 유로를 들인 복원을 마치고 2024년 12월 21일 다시 열렸습니다. 우피치에서 들어가 베키오 다리 위를 건너고 산타 펠리치타 성당을 지나 보볼리 정원으로 나옵니다. 나무 틀 창문으로 강과 도시가 내다보입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "1944년 8월 독일군은 퇴각하면서 피렌체의 다리를 모두 폭파했지만 베키오 다리만은 남겼습니다. 히틀러가 직접 보존을 명령했다는 이야기가 널리 퍼져 있지만, 확실한 사실로 확인된 것은 아닙니다.",
+      "다리 난간에 사랑의 자물쇠를 거는 것은 금지되어 있고 벌금이 부과됩니다. 2005~2006년에 시가 약 5,500개를 떼어 냈습니다. 신혼 기념 자물쇠는 다른 방식으로 남기세요.",
+      "바사리 회랑은 1993년 조르고필리 거리 폭탄 테러 때도 피해를 입었습니다."
+     ],
+     "tips": [
+      "바사리 회랑은 예약제로만 들어갈 수 있습니다. 우피치+회랑 통합권은 당일 43유로, 사전 예약 47유로이며 이름이 적힌 환불 불가 표입니다.",
+      "회랑 입장 시간 2시간 전에 우피치에 들어가 관람하다가, 정해진 시간 5분 전까지 1층 D19 전시실 집합 장소로 가야 합니다. 늦으면 입장할 수 없습니다. 화~일 운영, 첫 그룹 10:15, 마지막 그룹 16:45 종료입니다.",
+      "1/5 우피치 예약에 회랑을 더하면 우피치→베키오 다리 위→보볼리 정원으로 자연스럽게 이어집니다. 겨울 보볼리는 16:30에 닫으니 오후 늦은 슬롯은 피하세요."
+     ],
+     "sources": [
+      {
+       "t": "Uffizi 공식 - Vasari Corridor",
+       "u": "https://uffizi.it/en/corridoio-vasariano"
+      },
+      {
+       "t": "Uffizi 공식 - The Vasari Corridor reopening",
+       "u": "https://www.uffizi.it/en/news/the-vasari-corridor-reopening"
+      },
+      {
+       "t": "Euronews - Vasari Corridor opens after restoration (2024.12.23)",
+       "u": "https://www.euronews.com/2024/12/23/florences-secret-vasari-corridor-opens-to-the-public-after-11-million-restoration"
+      },
+      {
+       "t": "Wikipedia - Ponte Vecchio",
+       "u": "https://en.wikipedia.org/wiki/Ponte_Vecchio"
+      },
+      {
+       "t": "italia.it - Florentine jewelry in Ponte Vecchio",
+       "u": "https://www.italia.it/en/tuscany/florence/things-to-do/florentine-jewerly-in-ponte-vecchio"
+      },
+      {
+       "t": "Visit Tuscany - Ponte Vecchio",
+       "u": "https://www.visittuscany.com/en/ideas/5-things-you-didnt-know-about-ponte-vecchio/"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/ponte-vecchio.jpg"
+    },
+    {
+     "id": "signoria",
+     "name": "시뇨리아 광장 · 팔라초 베키오 · 로자 데이 란치",
+     "local": "Piazza della Signoria · Palazzo Vecchio · Loggia dei Lanzi",
+     "when": "1/4 (월) 산책 추천",
+     "history": [
+      "팔라초 베키오는 1299년 아르놀포 디 캄비오가 짓기 시작한 피렌체 공화국의 청사입니다. 탑 높이는 약 94m입니다. 1540년 코시모 1세가 이곳을 공식 거처로 삼았고, 나중에 피티 궁전으로 옮기면서 ‘옛 궁전(베키오)’이라는 이름이 붙었습니다.",
+      "1865~1871년 피렌체가 통일 이탈리아의 임시 수도였을 때 이곳에 정부가 있었습니다. 1872년부터는 지금까지 피렌체 시청으로 쓰입니다. 1498년 개혁 수도사 사보나롤라가 이 광장에서 처형되었습니다.",
+      "광장 남쪽의 로자 데이 란치는 1376~1382년에 공공 행사를 위해 지어졌습니다. 코시모 1세 시절 독일 용병(란치)이 머물러 이 이름이 붙었습니다. 지금은 고대와 르네상스 조각이 서 있는 무료 야외 미술관입니다."
+     ],
+     "highlights": [
+      {
+       "title": "광장의 다비드 복제상",
+       "sub": "원래 자리를 지키는 복제품",
+       "text": "미켈란젤로의 다비드는 1504년 바로 이 팔라초 베키오 입구 앞에 세워졌습니다. 원본은 1873년 아카데미아 미술관으로 옮겨졌고, 1910년부터 복제상이 그 자리를 지키고 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "첼리니의 페르세우스",
+       "sub": "로자 데이 란치 · 1545~1554",
+       "text": "메두사의 머리를 높이 든 청동상입니다. 우피치에서 카라바조의 메두사를 본 뒤 여기서 같은 신화를 조각으로 다시 만나 보세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "500인의 방",
+       "sub": "Salone dei Cinquecento",
+       "text": "1494년 사보나롤라의 대평의회를 위해 만들어지고 바사리가 넓힌 거대한 홀입니다. 레오나르도의 「앙기아리 전투」와 미켈란젤로의 「카시나 전투」가 이 방을 위해 기획되었지만 끝내 완성되지 못하고 사라졌습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "1527년 메디치에 반대하는 폭동 때 광장에 서 있던 다비드의 왼팔이 부러진 적이 있습니다. 다비드는 메디치에 맞서는 피렌체 시민의 자유를 상징하는 조각이었습니다.",
+      "광장 근처 신시장(메르카토 누오보) 회랑에는 청동 멧돼지 ‘포르첼리노’가 있습니다. 코를 문지르면 피렌체에 다시 돌아온다는 전설이 있어 코만 반짝입니다. 입에 동전을 넣어 아래 쇠창살로 떨어지면 행운이 온다고도 합니다. 지금 것은 1998년 주조한 복제품이고 원본은 바르디니 박물관에 있습니다."
+     ],
+     "tips": [
+      "광장과 로자 데이 란치는 무료로 언제든 볼 수 있습니다. 팔라초 베키오 박물관과 탑은 유료이며 시립 박물관 공식 예매처에서 살 수 있습니다.",
+      "팔라초 베키오는 월요일에도 열어서 1/4 일정에 넣기 좋습니다. 탑은 9:00~17:00(목요일은 14:00까지)이고 시간 예약이 필요합니다. 비가 오면 탑은 열지 않습니다.",
+      "박물관은 현장 결제가 카드만 된다는 안내가 있으니 카드를 챙기세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Palazzo Vecchio",
+       "u": "https://en.wikipedia.org/wiki/Palazzo_Vecchio"
+      },
+      {
+       "t": "Wikipedia - Loggia dei Lanzi",
+       "u": "https://en.wikipedia.org/wiki/Loggia_dei_Lanzi"
+      },
+      {
+       "t": "Wikipedia - Porcellino",
+       "u": "https://en.wikipedia.org/wiki/Porcellino"
+      },
+      {
+       "t": "피렌체 시립 박물관 공식 예매 - Palazzo Vecchio",
+       "u": "https://ticketsmuseums.comune.fi.it/1_museo-di-palazzo-vecchio/"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/signoria.jpg"
+    },
+    {
+     "id": "accademia-fi",
+     "name": "아카데미아 미술관 (다비드)",
+     "local": "Galleria dell'Accademia di Firenze",
+     "when": "1/3 (일) 오후 또는 1/5 (화)",
+     "history": [
+      "아카데미아 미술관은 1784년 대공 피에트로 레오폴도가 세웠습니다. 미켈란젤로의 다비드가 있는 곳으로 유명하고, 이탈리아에서 우피치 다음으로 많은 사람이 찾는 미술관입니다.",
+      "다비드는 미켈란젤로가 26살에 맡아 1501~1504년에 조각했습니다. 원래 대성당 지붕 위에 올릴 계획이었고, 수십 년 전 다른 조각가가 손댔다가 버려 둔 대리석 덩어리를 썼습니다. 높이는 5.17m입니다.",
+      "완성된 다비드는 지붕 대신 1504년 시뇨리아 광장의 팔라초 베키오 앞에 세워졌습니다. 1873년 보존을 위해 이곳으로 옮겨졌고, 에밀리오 데 파브리스가 설계한 전용 공간(트리부나)에 서 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "다비드",
+       "sub": "David · 미켈란젤로 · 1501~1504",
+       "text": "골리앗과 싸우기 직전, 긴장한 채 상대를 노려보는 순간입니다. 머리와 손이 몸에 비해 크게 만들어진 점을 보세요. 아래에서 올려다보는 위치를 생각한 비례로 해석됩니다.",
+       "img": "img/know/accademia-fi-1.jpg",
+       "credit": "Photo: Commonists · CC BY-SA 4.0 · Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg"
+      },
+      {
+       "title": "미완성 노예상들",
+       "sub": "Prigioni · 미켈란젤로",
+       "text": "다비드 주변에는 돌 속에서 몸부림치며 빠져나오려는 듯한 미완성 조각 4점이 서 있습니다. 미켈란젤로가 대리석을 어떻게 깎아 나갔는지 그대로 볼 수 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "악기 컬렉션",
+       "sub": "스트라디바리, 아마티, 크리스토포리",
+       "text": "2001년 문을 연 악기 전시실에는 스트라디바리와 아마티의 현악기, 피아노를 발명한 크리스토포리의 악기가 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "1991년 한 남성이 망치로 다비드의 발가락을 내리쳐 손상시킨 사건이 있었습니다. 그래서 지금은 다비드 주변에 가까이 다가갈 수 없습니다.",
+      "광장의 복제상과 미켈란젤로 광장의 청동 복제상까지 합치면 피렌체에는 다비드가 셋입니다. 진짜는 이 미술관 안의 하나뿐입니다."
+     ],
+     "tips": [
+      "월요일 휴관입니다. 1/4(월)에는 볼 수 없습니다. 운영 시간은 8:15~18:50, 마지막 입장 18:10입니다.",
+      "2026년 12월 15일부터 요금이 올라 현장 구매 23유로, 온라인 구매 27유로입니다. 예약 없이 가면 대기가 길 수 있어 예약을 강하게 권합니다.",
+      "1/3(일)은 첫째 일요일 무료 입장일이라 예약이 아예 안 되고 현장 줄을 서야 합니다. 도착 후 오후에 무료로 도전하거나, 1/5 우피치 뒤 오후에 예약해 보는 두 가지 방법이 있습니다.",
+      "숙소(산타 마리아 노벨라 역)에서 걸어서 15분 안팎이고, 메르카토 첸트랄레와 가까워 점심과 묶기 좋습니다."
+     ],
+     "sources": [
+      {
+       "t": "Galleria dell'Accademia 공식 - Tickets",
+       "u": "https://www.galleriaaccademiafirenze.it/en/tickets/"
+      },
+      {
+       "t": "Galleria dell'Accademia 공식 - Visit",
+       "u": "https://www.galleriaaccademiafirenze.it/en/visit/"
+      },
+      {
+       "t": "Galleria dell'Accademia 공식 - Domenica al museo (2026.12)",
+       "u": "https://www.galleriaaccademiafirenze.it/news/domenica-al-museo-dicembre-26/"
+      },
+      {
+       "t": "Wikipedia - David (Michelangelo)",
+       "u": "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+      },
+      {
+       "t": "Wikipedia - Galleria dell'Accademia",
+       "u": "https://en.wikipedia.org/wiki/Galleria_dell%27Accademia"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/accademia-fi.jpg"
+    },
+    {
+     "id": "michelangelo",
+     "name": "미켈란젤로 광장과 산 미니아토 알 몬테",
+     "local": "Piazzale Michelangelo · San Miniato al Monte",
+     "when": "1/4 (월) 해 질 녘 추천",
+     "history": [
+      "미켈란젤로 광장은 피렌체가 이탈리아 수도이던 시절 도시 정비 사업으로 1869년 건축가 주세페 포조가 만들었습니다. 아르노 강 남쪽 언덕 위에서 도시 전체를 내려다보는 전망대입니다.",
+      "광장 가운데에는 다비드 청동 복제상이 도시를 향해 서 있습니다. 광장의 로지아는 원래 미켈란젤로 작품을 모은 박물관으로 쓸 계획이었습니다.",
+      "조금 더 위의 산 미니아토 알 몬테는 1013년 짓기 시작한 로마네스크 성당입니다. 1373년부터 올리베토 수도회가 지금까지 이 수도원을 지키고 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "피렌체 파노라마",
+       "sub": "두오모, 베키오 다리, 팔라초 베키오가 한눈에",
+       "text": "두오모의 돔과 종탑, 팔라초 베키오의 탑, 아르노 강의 다리들이 한 장면에 들어옵니다. 신혼여행 사진을 찍기 가장 좋은 곳입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "산 미니아토 알 몬테",
+       "sub": "이탈리아에서 가장 경치 좋은 성당 중 하나",
+       "text": "흰색과 녹색 대리석 정면은 직물 상인 길드가 비용을 댔습니다. 내부의 1207년 바닥 모자이크와 1297년 제단 모자이크를 보세요. 성당 앞 계단에서 보는 전망은 광장보다 한적합니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "성 미니아스는 전설 속 아르메니아 왕자이자 순교자입니다. 목이 잘린 뒤 자기 머리를 들고 아르노 강을 건너 이 언덕까지 걸어 올라왔다고 전해집니다.",
+      "성당 옆 묘지에는 『피노키오』의 작가 카를로 콜로디와 영화감독 프랑코 제피렐리가 잠들어 있습니다."
+     ],
+     "tips": [
+      "1월 초 피렌체의 해는 오후 5시 무렵 집니다. 해 지기 30~40분 전에 도착하면 낮 풍경과 야경을 모두 볼 수 있습니다. 1/4 19:00 저녁 예약 전에 다녀오기 좋습니다.",
+      "시내에서 언덕을 걸어 오를 수도 있고, 버스나 택시를 타도 됩니다. 오르막이 꽤 있으니 편한 신발을 신으세요.",
+      "언덕 위는 바람이 세고 추우니 따뜻한 겉옷과 장갑을 챙기세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Piazzale Michelangelo",
+       "u": "https://en.wikipedia.org/wiki/Piazzale_Michelangelo"
+      },
+      {
+       "t": "Wikipedia - San Miniato al Monte",
+       "u": "https://en.wikipedia.org/wiki/San_Miniato_al_Monte"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/michelangelo.jpg"
+    },
+    {
+     "id": "santa-croce",
+     "name": "산타 크로체 성당",
+     "local": "Basilica di Santa Croce",
+     "when": "1/4 (월) 후보",
+     "history": [
+      "산타 크로체는 피렌체에서 가장 큰 프란치스코회 성당입니다. 1294년 짓기 시작했고, 두오모에서 남동쪽으로 약 800m 떨어져 있습니다.",
+      "이 성당은 ‘이탈리아 영광의 신전’이라 불립니다. 미켈란젤로, 갈릴레이, 마키아벨리, 로시니가 이곳에 묻혀 있습니다. 단테의 기념 묘도 있지만 실제 유해는 망명지였던 라벤나에 있습니다.",
+      "지금의 흰 대리석 신고딕 정면은 1857~1863년에 덧붙인 것입니다. 1966년 아르노 강 대홍수 때 큰 피해를 입었습니다."
+     ],
+     "highlights": [
+      {
+       "title": "위인들의 무덤",
+       "sub": "미켈란젤로 · 갈릴레이 · 마키아벨리 · 로시니",
+       "text": "본당 양쪽 벽을 따라 이탈리아 역사를 만든 인물들의 무덤과 기념비가 이어집니다. 피렌체 출신 미켈란젤로와 교회와 갈등했던 갈릴레이가 같은 성당에 잠들어 있다는 점이 흥미롭습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "조토의 프레스코",
+       "sub": "바르디·페루치 예배당",
+       "text": "제단 쪽 예배당에 조토와 제자들이 그린 프레스코가 남아 있습니다. 우피치에서 본 조토의 마에스타와 비교해 보세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "단테 기념 묘",
+       "sub": "비어 있는 무덤",
+       "text": "피렌체에서 추방된 단테는 끝내 고향에 돌아오지 못했습니다. 피렌체는 그를 기리는 기념 묘를 세웠지만 유해는 라벤나에 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "스탕달 증후군이라는 말은 이 성당에서 나왔습니다. 1817년 스탕달은 산타 크로체에서 예술에 압도되어 심장이 두근거렸다고 썼습니다. 1989년 피렌체의 정신과 의사 그라치엘라 마게리니가 관광객 100여 명의 비슷한 사례를 보고 이 이름을 붙였습니다. 정식 의학 진단명은 아닙니다.",
+      "1560년대 바사리가 성당 내부를 개조하면서 바르디 예배당의 프레스코 일부가 손상되었습니다. 르네상스 거장이 다른 거장의 그림을 훼손한 셈입니다."
+     ],
+     "tips": [
+      "월~토 9:30~17:30(마지막 입장 17:00), 일요일과 종교 축일은 14:00~17:30입니다. 1/4(월)이 가장 여유롭습니다.",
+      "입장료는 10유로이며 온라인 예약 시 1유로 수수료가 붙습니다. 오디오 가이드는 온라인 4유로, 현장 6유로입니다.",
+      "어깨와 다리를 가리는 옷을 입어야 합니다. 겨울에는 내부가 매우 추우니 두꺼운 옷을 입으세요. 바닥이 미끄러울 수 있어 편한 신발이 좋습니다."
+     ],
+     "sources": [
+      {
+       "t": "Opera di Santa Croce 공식 - Organise your visit",
+       "u": "https://www.santacroceopera.it/en/organise-your-visit"
+      },
+      {
+       "t": "Opera di Santa Croce 공식 - Rules and FAQs",
+       "u": "https://www.santacroceopera.it/en/rules-and-faqs/"
+      },
+      {
+       "t": "Wikipedia - Santa Croce, Florence",
+       "u": "https://en.wikipedia.org/wiki/Santa_Croce,_Florence"
+      },
+      {
+       "t": "Wikipedia - Stendhal syndrome",
+       "u": "https://en.wikipedia.org/wiki/Stendhal_syndrome"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/santa-croce.jpg"
+    },
+    {
+     "id": "smn",
+     "name": "산타 마리아 노벨라 성당",
+     "local": "Basilica di Santa Maria Novella",
+     "when": "숙소 바로 앞 · 짬 날 때",
+     "history": [
+      "산타 마리아 노벨라는 도미니코회 성당입니다. 13세기 말 짓기 시작해 거의 200년이 걸렸고 1420년에 봉헌되었습니다. 피렌체 중앙역 이름도 이 성당에서 따왔습니다.",
+      "정면 윗부분은 레온 바티스타 알베르티가 설계해 1470년 상인 조반니 루첼라이의 후원으로 완성했습니다. 흰색과 녹색 대리석의 기하학 무늬가 특징입니다.",
+      "1572년에는 천문학자 이냐치오 단티가 정면에 혼천의와 해시계 같은 천문 기구를 달았습니다. 갈릴레이의 지동설을 비난하는 설교가 이 성당 설교단에서 나오기도 했습니다."
+     ],
+     "highlights": [
+      {
+       "title": "마사초의 「성 삼위일체」",
+       "sub": "Trinità · 마사초",
+       "text": "선원근법을 쓴 최초의 대형 르네상스 회화로 꼽힙니다. 평평한 벽에 그린 그림인데 안쪽으로 깊은 예배당이 있는 것처럼 보입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "조토의 십자가",
+       "sub": "본당 중앙에 걸린 십자가",
+       "text": "본당 한가운데 매달린 거대한 십자가입니다. 고통받는 인간 예수의 몸을 사실적으로 표현했습니다. 곤디 예배당의 브루넬레스키 십자가와 비교해 보세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "토르나부오니 예배당",
+       "sub": "도메니코 기를란다요의 프레스코",
+       "text": "주 제단 뒤 예배당 벽 전체가 성모와 세례 요한의 이야기로 채워져 있습니다. 성경 장면 속 인물들이 15세기 피렌체 사람들의 옷을 입고 있어 당시 생활상을 엿볼 수 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "성당 앞 광장은 1563년부터 19세기 말까지 마차 경주 ‘팔리오 데이 코키’가 열리던 경기장이었습니다."
+     ],
+     "tips": [
+      "입장료는 2026년 11월 1일부터 일반 10유로, 18~25세 8유로입니다. 녹색 회랑(키오스트로 베르데)이 포함된 박물관 동선입니다.",
+      "일요일은 13:00~17:00만 열고 마지막 입장은 마감 1시간 전입니다. 종교 행사가 있으면 시간이 바뀔 수 있습니다.",
+      "입구는 역 쪽이 아니라 광장 쪽(Piazza Santa Maria Novella 18)입니다. 숙소에서 가장 가까운 명소라 1/5 기차 타기 전 자투리 시간에 넣기 좋습니다."
+     ],
+     "sources": [
+      {
+       "t": "Santa Maria Novella 공식 - Visit",
+       "u": "https://www.smn.it/en/visit"
+      },
+      {
+       "t": "Santa Maria Novella 공식 - Tickets",
+       "u": "https://www.smn.it/en/tickets/"
+      },
+      {
+       "t": "Wikipedia - Santa Maria Novella",
+       "u": "https://en.wikipedia.org/wiki/Santa_Maria_Novella"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/smn.jpg"
+    },
+    {
+     "id": "mercato",
+     "name": "메르카토 첸트랄레와 산 로렌초",
+     "local": "Mercato Centrale · Basilica di San Lorenzo",
+     "when": "1/4 (월) 점심 · 저녁 예약(Zà Zà) 근처",
+     "history": [
+      "메르카토 첸트랄레는 피렌체가 이탈리아 수도이던 19세기 도시 정비 때 지어진 철과 유리의 시장 건물입니다. 설계자 주세페 멘고니는 밀라노의 비토리오 에마누엘레 2세 갈레리아도 지었습니다. 2014년 2층에 푸드홀이 문을 열었습니다.",
+      "바로 옆 산 로렌초 성당은 메디치 가문의 교구 성당입니다. 1419년 메디치 은행의 창업자 조반니 디 비치 데 메디치가 브루넬레스키에게 새 성당을 맡겼습니다. 미켈란젤로가 설계한 정면은 끝내 지어지지 않아 지금도 거친 벽돌 그대로입니다.",
+      "성당 뒤편의 메디치 예배당에는 대공들이 묻혀 있습니다. 미켈란젤로가 1520년 시작한 신(新)성구실과 그가 설계한 라우렌치아나 도서관도 이 단지에 있습니다."
+     ],
+     "highlights": [
+      {
+       "title": "1층 시장",
+       "sub": "토스카나 식재료 시장",
+       "text": "고기, 생선, 치즈, 햄, 올리브유 가게가 모여 있습니다. 1872년부터 시장 상인들에게 음식을 팔아 온 ‘네르보네’는 람프레도토 샌드위치로 유명합니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "2층 푸드홀",
+       "sub": "매일 늦게까지",
+       "text": "파스타, 피자, 젤라토 등 여러 가게가 모인 푸드코트입니다. 대부분 23시 전후까지 열어 가볍게 먹기 좋습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "산 로렌초 가죽 시장",
+       "sub": "시장 주변 노점",
+       "text": "메르카토 첸트랄레 주변 거리에는 가죽 제품 노점이 늘어서 있습니다. 가격은 흥정이 기본입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "람프레도토는 소의 네 번째 위(주름위)를 채소 육수에 삶아 빵에 끼운 피렌체 길거리 음식입니다. 모양과 색이 칠성장어(lampreda)를 닮아 이런 이름이 붙었습니다. 초록색 살사 베르데나 매운 소스를 얹어 먹습니다.",
+      "비스테카 알라 피오렌티나는 키아니나 품종 소로 만든 두께 5~6cm의 티본 스테이크입니다. 보통 레어로 굽고, 식당에서는 1kg 안팎을 kg당 가격으로 팝니다. ‘비스테카’라는 말은 19세기 초 영어 beefsteak에서 왔습니다. 둘이 한 덩어리를 나눠 먹기 딱 좋습니다.",
+      "메디치 가문은 1397년 메디치 은행을 세워 유럽 최대 은행가가 되었습니다. 코시모 일 베키오가 1434년부터 도시를 이끌었고, 손자 로렌초 일 마니피코는 보티첼리와 젊은 미켈란젤로를 후원했습니다. 1478년 파치 가문의 음모로 로렌초의 동생 줄리아노가 두오모 부활절 미사 중에 살해되기도 했습니다."
+     ],
+     "tips": [
+      "1층 시장은 월~토 오전부터 15시 무렵까지이고 일요일은 닫습니다. 1/3(일)에는 2층 푸드홀만 열려 있습니다. 1/4(월) 오전이나 점심이 가장 활기찹니다.",
+      "1/4 저녁 19:00 예약한 트라토리아 자 자가 이 시장 바로 옆입니다. 저녁 전에 시장과 가죽 노점을 둘러보는 동선이 좋습니다.",
+      "숙소(산타 마리아 노벨라 역)에서 걸어서 10분 안팎입니다. 시장 안은 소매치기가 많으니 가방을 앞으로 메세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Mercato Centrale (Florence)",
+       "u": "https://en.wikipedia.org/wiki/Mercato_Centrale_(Florence)"
+      },
+      {
+       "t": "italia.it - Mercato Centrale Florence",
+       "u": "https://www.italia.it/en/tuscany/florence/mercato-centrale-florence"
+      },
+      {
+       "t": "Wikipedia - Basilica of San Lorenzo, Florence",
+       "u": "https://en.wikipedia.org/wiki/Basilica_of_San_Lorenzo,_Florence"
+      },
+      {
+       "t": "Wikipedia - House of Medici",
+       "u": "https://en.wikipedia.org/wiki/House_of_Medici"
+      },
+      {
+       "t": "Wikipedia - Lampredotto",
+       "u": "https://en.wikipedia.org/wiki/Lampredotto"
+      },
+      {
+       "t": "Wikipedia - Bistecca alla fiorentina",
+       "u": "https://en.wikipedia.org/wiki/Bistecca_alla_fiorentina"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/mercato.jpg"
+    },
+    {
+     "id": "pitti",
+     "name": "피티 궁전과 보볼리 정원",
+     "local": "Palazzo Pitti · Giardino di Boboli",
+     "when": "1/5 (화) 바사리 회랑과 연결 시",
+     "history": [
+      "피티 궁전은 15세기 중반 은행가 루카 피티가 짓기 시작했습니다. 브루넬레스키 설계라는 설도 있습니다. 1550년 코시모 1세와 부인 엘레오노라 디 톨레도가 사들여 메디치 대공의 거처로 삼았습니다.",
+      "메디치 이후 1737년부터는 합스부르크-로렌 가문이, 1865년부터는 이탈리아 사보이아 왕가가 이곳에 살았습니다. 지금은 팔라티나 미술관, 왕실 아파트, 근대 미술관, 대공의 보물관, 의상 박물관이 모인 거대한 박물관 단지입니다.",
+      "궁전 뒤의 보볼리 정원은 메디치 가문이 꾸민 이탈리아식 정원입니다. 조각과 분수, 동굴이 언덕을 따라 펼쳐집니다."
+     ],
+     "highlights": [
+      {
+       "title": "팔라티나 미술관",
+       "sub": "1층(유럽식) · 대공의 회화 컬렉션",
+       "text": "메디치 가문이 모은 회화가 궁전 방마다 빽빽하게 걸려 있습니다. 왕실 아파트에서는 사보이아 왕가가 살던 화려한 방을 볼 수 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "부온탈렌티 동굴",
+       "sub": "Grotta del Buontalenti",
+       "text": "베르나르도 부온탈렌티가 만든 정원의 대표 동굴입니다. 종유석처럼 꾸민 벽 속에 조각이 숨어 있는 환상적인 공간입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "카페하우스",
+       "sub": "18세기 로코코 정자",
+       "text": "토스카나에서 보기 드문 로코코 양식 정자입니다. 정원 언덕 위에서 피렌체 시내를 내려다볼 수 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "바사리 회랑은 바로 이 피티 궁전에서 팔라초 베키오까지 이어지는 메디치 전용 통로였습니다. 대공은 거리의 시민과 섞이지 않고 집에서 집무실까지 출퇴근할 수 있었습니다.",
+      "메디치 가문 마지막 후손 안나 마리아 루이사는 1743년 세상을 떠났습니다. 그녀가 맺은 ‘가족 협약’ 덕분에 이 궁전의 보물도 피렌체에 남았습니다."
+     ],
+     "tips": [
+      "피티 궁전은 화~일 8:15~18:30이고 월요일 휴관입니다. 보볼리 정원은 겨울(1월) 8:15~16:30, 마지막 입장 15:30입니다.",
+      "보볼리는 매달 첫째·마지막 월요일에 쉽니다. 1/4는 첫째 월요일이라 피티와 보볼리 모두 문을 닫습니다. 1/3(일, 무료) 또는 1/5(화)에 가세요.",
+      "요금은 피티 궁전 16유로(사전 예약 19유로), 보볼리 10유로(사전 예약 13유로), 통합권 22유로(사전 예약 25유로)입니다. 2027년 3월 1일까지는 피티 궁전 쪽과 포르타 로마나 쪽 입구만 열립니다.",
+      "1/5 18:43 기차라면 보볼리 폐장(16:30) 뒤 숙소로 돌아가 짐을 찾아도 시간이 충분합니다. 다만 언덕 정원이라 걷는 양이 많습니다."
+     ],
+     "sources": [
+      {
+       "t": "Uffizi 공식 - Pitti Palace",
+       "u": "https://www.uffizi.it/en/pitti-palace"
+      },
+      {
+       "t": "Uffizi 공식 - Boboli Gardens",
+       "u": "https://www.uffizi.it/en/boboli-garden"
+      },
+      {
+       "t": "Uffizi 공식 - 요금표",
+       "u": "https://www.uffizi.it/en/pages/tickets-fares"
+      },
+      {
+       "t": "Wikipedia - House of Medici",
+       "u": "https://en.wikipedia.org/wiki/House_of_Medici"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/pitti.jpg"
+    }
+   ]
+  },
+  "roma": {
+   "intro": "로마는 2,700년이 넘는 시간이 한 도시에 겹쳐 있는 곳입니다. 고대 로마의 원형경기장과 포로 로마노, 르네상스 교황들이 남긴 바티칸, 바로크 시대의 분수와 광장이 걸어서 닿는 거리에 모여 있습니다. 1월 초는 크리스마스 시즌의 끝자락이라 1월 6일 주현절(베파나) 공휴일까지 나보나 광장에 축제 시장이 열립니다. 박물관은 겨울에도 붐비므로 예약과 소매치기 주의만 챙기면 비교적 선선한 날씨 속에 걷기 좋은 시기입니다.",
+   "words": [
+    {
+     "term": "SPQR",
+     "meaning": "Senatus Populusque Romanus, ‘로마 원로원과 인민’의 약자입니다. 고대 로마의 국가 표어였고 지금도 맨홀 뚜껑, 가로등, 시청 건물 곳곳에 새겨져 있습니다."
+    },
+    {
+     "term": "Rione (리오네)",
+     "meaning": "로마 구시가지의 전통 구역 단위입니다. 트라스테베레는 13번째 리오네(R. XIII)이고, 거리 표지판에 구역 문장이 함께 붙어 있습니다."
+    },
+    {
+     "term": "Piazza (피아차)",
+     "meaning": "광장입니다. 나보나, 스페인, 베네치아 광장처럼 로마 사람들의 만남과 일상이 모이는 중심 공간입니다."
+    },
+    {
+     "term": "Nasone (나조네)",
+     "meaning": "‘큰 코’라는 뜻의 거리 식수대입니다. 1874년경부터 설치되었고 물을 마셔도 됩니다. 아래 구멍을 손가락으로 막으면 위쪽 작은 구멍으로 물이 솟아 입을 대지 않고 마실 수 있습니다."
+    },
+    {
+     "term": "Befana (베파나)",
+     "meaning": "1월 6일 주현절 전날 밤 빗자루를 타고 와 착한 아이에게는 선물을, 나쁜 아이에게는 석탄을 준다는 할머니 마녀입니다. 이 날은 이탈리아 공휴일입니다."
+    },
+    {
+     "term": "Al banco (알 반코)",
+     "meaning": "바(카페)의 카운터에 서서 마시는 것을 말합니다. 테이블에 앉으면 같은 커피도 값이 훨씬 비쌉니다. 로마에서는 계산대에서 먼저 결제하고 영수증을 바리스타에게 건네는 곳이 많습니다."
+    }
+   ],
+   "sights": [
+    {
+     "id": "vaticani",
+     "name": "바티칸 박물관",
+     "local": "Musei Vaticani",
+     "when": "1/7 투어",
+     "history": [
+      "바티칸 박물관은 16세기 초 교황 율리우스 2세가 모은 고대 조각에서 시작됩니다. 1506년 로마 에스퀼리노 언덕 근처 포도밭에서 ‘라오콘 군상’이 발굴되자 교황이 곧바로 사들여 벨베데레 정원에 전시했고, 이것이 박물관의 기원으로 꼽힙니다.",
+      "이후 역대 교황들이 컬렉션을 넓혀 1771년 클레멘스 14세가 그리스·로마 조각관인 피오-클레멘티노 박물관을 세웠고, 1932년에는 회화관(피나코테카) 전용 건물이 문을 열었습니다.",
+      "현재 약 7만 점 가운데 약 2만 점이 전시됩니다. 2024년 방문객은 약 680만 명으로 루브르에 이어 세계에서 두 번째로 많은 미술관입니다. 관람 동선의 마지막 방이 시스티나 성당입니다."
+     ],
+     "highlights": [
+      {
+       "title": "라오콘 군상",
+       "sub": "Laocoonte e i suoi figli · 로도스의 조각가 하게산드로스·아테노도로스·폴리도로스(플리니우스 기록) · 피오-클레멘티노",
+       "text": "트로이 목마를 경고하다 신이 보낸 뱀에게 두 아들과 함께 감겨 죽는 사제 라오콘입니다. 발굴 현장에 미켈란젤로가 직접 불려 왔다고 전합니다. 근육의 비틀림과 고통스러운 표정을 보세요. 잃어버렸던 오른팔은 1905년 고고학자 루트비히 폴락이 찾아냈고 1957년 제자리에 붙였습니다.",
+       "img": "img/know/vaticani-1.jpg",
+       "credit": "Wikimedia Commons, Public domain",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
+      },
+      {
+       "title": "벨베데레의 아폴론",
+       "sub": "Apollo del Belvedere · 기원전 330~320년경 레오카레스의 청동상을 2세기 중반 로마에서 대리석으로 복제 · 피오-클레멘티노 팔각 정원",
+       "text": "활을 막 쏜 순간의 아폴론입니다. 18세기 미술사가 빙켈만이 ‘고귀한 단순함과 고요한 위대함’이라 칭송해 고전미의 기준이 되었습니다. 1798년 나폴레옹이 루브르로 가져갔다가 1815년 이후 돌아왔습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "벨베데레 토르소",
+       "sub": "Torso del Belvedere · 아테네의 아폴로니오스(네스토르의 아들) 서명 · 기원전 1세기~기원후 1세기 · 피오-클레멘티노",
+       "text": "머리와 팔다리가 없는 몸통 조각입니다. 율리우스 2세가 팔다리를 복원해 달라고 하자 미켈란젤로가 ‘손대기엔 너무 아름답다’며 거절했다는 전설이 있습니다. 시스티나 천장의 예언자들과 최후의 심판 속 바르톨로메오의 몸에 이 토르소의 영향이 보입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "지도의 회랑",
+       "sub": "Galleria delle Carte Geografiche · 이냐치오 단티 설계 · 1580~1583년 · 교황 그레고리오 13세",
+       "text": "길이 120m 복도 양쪽 벽에 이탈리아 각 지역 지도 40점이 그려져 있습니다. 아펜니노 산맥을 기준으로 한쪽 벽은 티레니아해 쪽, 반대쪽은 아드리아해 쪽 지역입니다. 금빛 천장 장식도 꼭 올려다보세요.",
+       "img": "img/know/vaticani-4.jpg",
+       "credit": "Almbauer, Wikimedia Commons, CC0",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Galleria_delle_carte_geografiche.jpg"
+      },
+      {
+       "title": "아테네 학당",
+       "sub": "Scuola di Atene · 라파엘로 · 1509~1511년 · 라파엘로의 방(서명의 방)",
+       "text": "고대 철학자들이 한자리에 모인 프레스코입니다. 가운데 하늘을 가리키는 플라톤은 레오나르도 다 빈치, 앞쪽 계단에 턱을 괴고 홀로 앉은 헤라클레이토스는 미켈란젤로, 몸을 숙여 컴퍼스를 쓰는 유클리드는 건축가 브라만테를 모델로 했다고 알려져 있습니다. 라파엘로 자신은 오른쪽 끝 프톨레마이오스 옆에서 관객을 바라보고 있습니다.",
+       "img": "img/know/vaticani-5.jpg",
+       "credit": "Raffaello Sanzio, Wikimedia Commons, Public domain",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+      },
+      {
+       "title": "회화관 대표작",
+       "sub": "Pinacoteca Vaticana · 1932년 개관",
+       "text": "라파엘로의 마지막 대작 「그리스도의 변용」, 카라바조의 「그리스도의 매장」, 레오나르도의 미완성작 「광야의 성 히에로니무스」, 조토의 「스테파네스키 세폭화」가 있습니다. 가이드 투어 동선에 빠질 수 있으니 원하면 미리 요청하세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "나선형 계단",
+       "sub": "Scala del Bramante · 주세페 모모 설계 · 1932년",
+       "text": "흔히 ‘브라만테 계단’이라 부르는 출구의 이중 나선 계단은 1932년 주세페 모모가 설계한 현대 계단입니다. 오르는 사람과 내려가는 사람이 마주치지 않는 구조입니다. 1505년 브라만테가 만든 원조 계단은 따로 있으며 일반 동선에서는 보기 어렵습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "라오콘이 발굴되던 날 교황은 건축가 줄리아노 다 상갈로와 미켈란젤로를 현장에 보냈습니다. 상갈로가 보자마자 고대 문헌에 나오는 바로 그 조각이라고 알아봤다고 전합니다.",
+      "아테네 학당의 헤라클레이토스(미켈란젤로)는 원래 밑그림에는 없던 인물입니다. 라파엘로가 옆방에서 시스티나 천장을 그리던 미켈란젤로를 보고 그림 작업 중에 추가했다는 해석이 많습니다."
+     ],
+     "tips": [
+      "1월 6일(주현절)은 공식 휴관일입니다. 투어일인 1월 7일(목)은 08:00~20:00 개관(마지막 입장 18:00)입니다.",
+      "2027년 1월 1일부터 일반 입장권이 20유로에서 22유로로 오르고, 공식 사이트 온라인 예약 시 수수료 5유로가 붙습니다. 공식 판매처는 tickets.museivaticani.va 뿐이며 비슷한 주소의 사이트를 조심하세요.",
+      "시스티나 성당을 제외한 박물관 내부는 개인 사진 촬영이 가능하지만 플래시는 금지입니다. 삼각대와 셀카봉은 반입할 수 없습니다.",
+      "박물관·시스티나·성 베드로 대성당 모두 단정한 복장이 원칙입니다. 어깨와 무릎이 드러나는 옷은 피하고, 겨울이라도 겉옷 안에 민소매만 입지 않도록 하세요."
+     ],
+     "sources": [
+      {
+       "t": "Vatican Museums - Days & Hours of closure",
+       "u": "https://www.museivaticani.va/content/museivaticani/en/info/orari-musei-vaticani.html"
+      },
+      {
+       "t": "Vatican Museums - Prices and Tickets",
+       "u": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html"
+      },
+      {
+       "t": "Vatican Museums - Useful advice",
+       "u": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html"
+      },
+      {
+       "t": "Wikipedia - Vatican Museums",
+       "u": "https://en.wikipedia.org/wiki/Vatican_Museums"
+      },
+      {
+       "t": "Wikipedia - Laocoön and His Sons",
+       "u": "https://en.wikipedia.org/wiki/Laoco%C3%B6n_and_His_Sons"
+      },
+      {
+       "t": "Wikipedia - Apollo Belvedere",
+       "u": "https://en.wikipedia.org/wiki/Apollo_Belvedere"
+      },
+      {
+       "t": "Wikipedia - Belvedere Torso",
+       "u": "https://en.wikipedia.org/wiki/Belvedere_Torso"
+      },
+      {
+       "t": "Wikipedia - Gallery of Maps",
+       "u": "https://en.wikipedia.org/wiki/Gallery_of_Maps"
+      },
+      {
+       "t": "Wikipedia - The School of Athens",
+       "u": "https://en.wikipedia.org/wiki/The_School_of_Athens"
+      }
+     ],
+     "lang": "it"
+    },
+    {
+     "id": "sistina",
+     "name": "시스티나 성당",
+     "local": "Cappella Sistina",
+     "when": "1/7 투어",
+     "history": [
+      "교황 식스투스 4세의 이름을 딴 교황의 예배당입니다. 1508년 교황 율리우스 2세가 조각가였던 미켈란젤로에게 천장화를 맡겼고, 미켈란젤로는 1512년까지 약 4년에 걸쳐 창세기 이야기를 프레스코로 완성했습니다.",
+      "20여 년 뒤 클레멘스 7세가 제단 벽화를 의뢰했고, 미켈란젤로는 바오로 3세 때인 1536~1541년에 「최후의 심판」을 그렸습니다. 1980~1994년 대대적인 복원으로 그을음이 걷히며 선명한 원래 색이 드러났습니다.",
+      "지금도 새 교황을 뽑는 콘클라베가 열리는 장소입니다. 2025년 5월 8일 이곳 굴뚝의 흰 연기로 미국 출신 첫 교황 레오 14세의 선출이 알려졌습니다."
+     ],
+     "highlights": [
+      {
+       "title": "아담의 창조",
+       "sub": "La Creazione di Adamo · 미켈란젤로 · 1512년경 · 천장 중앙",
+       "text": "하느님과 아담의 손가락이 약 1.9cm 떨어져 닿을 듯 말 듯합니다. 1990년 의사 프랭크 메시버거는 미국의학협회지(JAMA)에 하느님을 감싼 붉은 천과 천사들의 윤곽이 사람 뇌의 단면과 일치한다는 해석을 발표했습니다. 하느님이 아담에게 생명과 함께 ‘지성’을 준다는 뜻으로 읽는 것입니다.",
+       "img": "img/know/sistina-1.jpg",
+       "credit": "Michelangelo, Wikimedia Commons, Public domain",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+      },
+      {
+       "title": "최후의 심판",
+       "sub": "Il Giudizio Universale · 미켈란젤로 · 1536~1541년 · 제단 벽",
+       "text": "가운데 심판하는 그리스도를 중심으로 왼쪽은 구원받아 올라가는 사람들, 오른쪽은 지옥으로 떨어지는 사람들입니다. 오른쪽 아래 구석, 당나귀 귀를 달고 뱀에 감긴 지옥의 재판관 미노스의 얼굴을 찾아보세요. 그리스도 발치에서 벗겨진 자기 살가죽을 든 성 바르톨로메오도 놓치지 마세요.",
+       "img": "img/know/sistina-2.jpg",
+       "credit": "Michelangelo, Wikimedia Commons, Public domain",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Last_Judgement_%28Michelangelo%29.jpg"
+      },
+      {
+       "title": "천장 전체 구성",
+       "sub": "Volta della Cappella Sistina · 1508~1512년",
+       "text": "천장 중앙에는 천지창조부터 노아 이야기까지 9장면이 이어지고, 가장자리에는 예언자와 무녀들이 앉아 있습니다. 입구 쪽에서 제단 쪽으로 걸으며 보면 이야기 순서와 반대로 보게 되니 가이드 설명을 듣고 방향을 잡으세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "콘클라베 굴뚝",
+       "sub": "Comignolo della Cappella Sistina",
+       "text": "교황 선출 투표 용지를 태우는 굴뚝은 평소에는 없고 콘클라베 때만 지붕에 설치됩니다. 검은 연기는 미선출, 흰 연기는 새 교황 선출을 뜻합니다. 성 베드로 광장에서 시스티나 성당 지붕 위치를 확인해 보세요.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "교황의 의전 담당 비아조 다 체세나가 나체가 많다고 비판하자 미켈란젤로는 그의 얼굴을 지옥의 재판관 미노스로 그려 넣었습니다. 비아조가 항의하자 교황은 ‘내 권한은 지옥까지는 미치지 않는다’고 농담하며 그대로 두었다고 합니다.",
+      "성 바르톨로메오가 든 벗겨진 살가죽의 일그러진 얼굴은 미켈란젤로의 자화상이라는 것이 정설입니다.",
+      "1563년 트리엔트 공의회가 외설적인 종교화를 금지하자 미켈란젤로의 제자 다니엘레 다 볼테라가 나체 위에 천을 덧그렸고, ‘브라게토네(바지 그리는 사람)’라는 별명을 얻었습니다. 복원 때 덧그림의 약 절반이 제거되었습니다.",
+      "미켈란젤로가 누워서 천장화를 그렸다는 이야기는 영화 등으로 퍼진 오해입니다. 실제로는 벽에서 뻗어 나온 비계 위에 서서 고개를 젖히고 그렸습니다."
+     ],
+     "tips": [
+      "시스티나 성당 안은 사진·동영상 촬영이 전면 금지입니다. 경비원이 수시로 ‘노 포토, 실렌치오’를 외치니 휴대폰은 넣어 두세요.",
+      "예배당이므로 조용히 해야 하고 가이드 설명도 안에서는 하지 않습니다. 들어가기 전에 설명을 미리 듣고 안에서는 감상에만 집중하세요.",
+      "벽 쪽 벤치에 앉아 천장을 올려다보면 목이 덜 아픕니다. 작은 쌍안경이 있으면 천장 세부를 보기 좋습니다.",
+      "모자는 벗고, 어깨와 무릎을 가리는 복장으로 들어가야 합니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - The Last Judgment (Michelangelo)",
+       "u": "https://en.wikipedia.org/wiki/The_Last_Judgment_(Michelangelo)"
+      },
+      {
+       "t": "Wikipedia - The Creation of Adam",
+       "u": "https://en.wikipedia.org/wiki/The_Creation_of_Adam"
+      },
+      {
+       "t": "Vatican Museums - Useful advice",
+       "u": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html"
+      },
+      {
+       "t": "PBS - New pope chosen, white smoke from Sistine Chapel",
+       "u": "https://www.pbs.org/newshour/world/new-pope-chosen-white-smoke-from-sistine-chapel-signals"
+      },
+      {
+       "t": "History.com - 7 things you may not know about the Sistine Chapel",
+       "u": "https://www.history.com/articles/7-things-you-may-not-know-about-the-sistine-chapel"
+      }
+     ],
+     "lang": "it"
+    },
+    {
+     "id": "san-pietro",
+     "name": "성 베드로 대성당과 광장",
+     "local": "Basilica di San Pietro · Piazza San Pietro",
+     "when": "1/7 투어",
+     "history": [
+      "사도 베드로가 순교하고 묻힌 자리에 세워진 가톨릭의 중심 성당입니다. 4세기의 옛 성당을 허물고 16~17세기에 브라만테, 미켈란젤로, 마데르노 등이 차례로 참여해 지금의 대성당을 완성했습니다. 거대한 돔은 미켈란젤로의 설계입니다.",
+      "광장은 베르니니가 설계했습니다. 4열 기둥이 늘어선 양쪽 회랑은 신자들을 감싸 안는 ‘어머니 교회의 두 팔’을 뜻합니다. 회랑 위에는 성인 조각상 140개가 서 있습니다.",
+      "광장 가운데 오벨리스크는 원래 이집트 헬리오폴리스에 있던 것을 칼리굴라 황제가 로마의 네로 경기장으로 옮겨 왔고, 1586년 교황 식스투스 5세 때 지금 자리로 옮겨졌습니다."
+     ],
+     "highlights": [
+      {
+       "title": "피에타",
+       "sub": "Pietà · 미켈란젤로 · 1498~1499년 · 입구 오른쪽 첫 번째 경당",
+       "text": "십자가에서 내려진 예수를 안은 성모입니다. 미켈란젤로가 20대 초반에 조각했고, 그가 서명을 남긴 유일한 작품입니다. 성모 가슴을 가로지르는 띠에 이름이 새겨져 있습니다. 1972년 망치 테러를 당한 뒤로 방탄 유리 너머에서 봅니다.",
+       "img": "img/know/san-pietro-1.jpg",
+       "credit": "Stanislav Traykov, Wikimedia Commons, CC BY 2.5",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Pieta_5450_cropncleaned_edit.jpg"
+      },
+      {
+       "title": "베르니니의 발다키노",
+       "sub": "Baldacchino di San Pietro · 베르니니 · 1623~1634년 · 중앙 제대",
+       "text": "베드로 무덤 바로 위, 돔 아래에 선 높이 28.74m의 청동 천개입니다. 꽈배기처럼 꼬인 네 기둥을 따라 교황 우르바노 8세 가문(바르베리니)의 상징인 벌이 곳곳에 붙어 있으니 찾아보세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "광장의 비밀 원판",
+       "sub": "Colonnato del Bernini",
+       "text": "오벨리스크와 분수 사이 바닥에 둥근 돌판이 있습니다. 그 위에 서서 회랑을 보면 4줄 기둥이 한 줄로 겹쳐 보입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "돔 오르기",
+       "sub": "Cupola",
+       "text": "총 551계단을 오르면 로마 전경과 광장의 열쇠 모양이 한눈에 보입니다. 테라스까지 엘리베이터를 이용하면 계단이 줄어듭니다. 마지막 구간은 좁고 기울어진 통로라 체력이 필요합니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "미켈란젤로는 사람들이 피에타를 다른 조각가의 작품이라고 말하는 것을 듣고 몰래 서명을 새겼다고 바사리가 전합니다. 훗날 그는 이 자만을 후회해 다시는 서명하지 않았다고 합니다.",
+      "발다키노의 청동이 판테온 현관에서 뜯어 왔다는 소문이 돌자 ‘야만인도 하지 않은 짓을 바르베리니가 했다’는 풍자문이 파스퀴노 조각상에 붙었습니다.",
+      "스위스 근위대는 1506년 1월 22일 율리우스 2세 때 로마에 도착했습니다. 1527년 5월 6일 로마 약탈 때 189명 중 147명이 교황을 지키다 전사했고, 지금도 매년 5월 6일 신병 선서식을 합니다. 화려한 줄무늬 제복은 미켈란젤로 디자인이라는 소문이 있지만 실제로는 1914년에 도입된 것입니다."
+     ],
+     "tips": [
+      "대성당 입장은 무료입니다. 보안 검색 줄이 길 수 있어 투어에서는 박물관과 연결된 동선을 이용하는 경우가 많습니다.",
+      "2025년 희년의 성문(聖門)은 2026년 1월 6일 교황 레오 14세가 닫았고 1월 16일 안쪽에서 벽으로 봉인되었습니다. 2027년 방문 때는 닫힌 성문만 볼 수 있습니다.",
+      "돔은 안내 사이트 기준 계단 약 17유로, 엘리베이터 약 22유로(온라인 예약가)이며 겨울에는 오후 5시 전후에 닫는다고 합니다. 공식 가격은 basilicasanpietro.va에서 확인하세요.",
+      "1월 6일 주현절 오전에는 교황 미사 등 전례로 관광 입장이 제한될 수 있습니다. 어깨·무릎을 가리는 복장과 모자 벗기는 필수입니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Pietà (Michelangelo)",
+       "u": "https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)"
+      },
+      {
+       "t": "Wikipedia - St. Peter's Baldachin",
+       "u": "https://en.wikipedia.org/wiki/St._Peter%27s_Baldachin"
+      },
+      {
+       "t": "Wikipedia - St. Peter's Square",
+       "u": "https://en.wikipedia.org/wiki/St._Peter%27s_Square"
+      },
+      {
+       "t": "Wikipedia - Pontifical Swiss Guard",
+       "u": "https://en.wikipedia.org/wiki/Pontifical_Swiss_Guard"
+      },
+      {
+       "t": "Vatican News - The rite for the closing of the Holy Door at St Peter's",
+       "u": "https://www.vaticannews.va/en/vatican-city/news/2026-01/jubilee-the-rite-for-the-closing-of-the-holy-door-at-st-peter-s.html"
+      },
+      {
+       "t": "Catholic News Agency - Pope Leo XIV closes St Peter's Holy Door",
+       "u": "https://www.catholicnewsagency.com/news/268903/pope-leo-xiv-closes-st-peter-s-holy-door-concluding-jubilee-of-hope"
+      },
+      {
+       "t": "Visit Rome - St Peter's Basilica visitor guide",
+       "u": "https://visitrome.com/rome/travel-guides/st-peters-basilica-complete-visitor-guide-free-entry-dome-climb-and-dress-code"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/san-pietro.jpg"
+    },
+    {
+     "id": "colosseo",
+     "name": "콜로세움",
+     "local": "Colosseo (Anfiteatro Flavio)",
+     "when": "1/7 투어 (외관)",
+     "history": [
+      "정식 이름은 플라비우스 원형경기장입니다. 베스파시아누스 황제가 기원후 72년경 짓기 시작했고, 아들 티투스 황제 때인 80년에 완공되었습니다. 개막 경기에서 9,000마리가 넘는 동물이 죽었다는 기록이 있습니다.",
+      "관중은 대략 5만~8만 명으로 추정합니다. ‘콜로세움’이라는 이름은 근처에 서 있던 네로 황제의 거대 청동상(콜로수스)에서 왔다는 설이 유력합니다.",
+      "검투사 경기는 435년경, 맹수 사냥은 523년경까지 기록이 남아 있습니다. 중세에는 돌을 떼어 다른 건물에 썼고 대리석은 석회로 구워져 지금처럼 한쪽이 무너진 모습이 되었습니다."
+     ],
+     "highlights": [
+      {
+       "title": "벨라리움 (차양)",
+       "sub": "Velarium",
+       "text": "꼭대기 외벽에 튀어나온 돌 받침들은 거대한 천 차양을 걸던 240개의 기둥을 받치던 자리입니다. 햇빛과 비를 막는 개폐식 지붕이었습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "히포게움 (지하 구조)",
+       "sub": "Ipogeo",
+       "text": "도미티아누스 황제 때 만든 2층 지하 통로입니다. 맹수 우리와 승강기가 있어 경기장 바닥으로 동물과 무대 장치를 깜짝 등장시켰습니다. 외관만 보는 일정이라면 사진으로 구조를 미리 알아 두세요.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "벽의 구멍들",
+       "sub": "Fori nelle pietre",
+       "text": "외벽 곳곳의 움푹 팬 구멍은 중세에 돌을 고정하던 쇠 꺾쇠를 빼내 가면서 생긴 흔적입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "매년 성금요일 밤 교황이 콜로세움 주변에서 횃불을 든 십자가의 길 행렬을 이끕니다.",
+      "콜로세움 앞의 로마 병사·검투사 복장 사진사들은 시가 여러 차례 금지했지만 여전히 활동합니다. 사진을 찍으면 돈을 요구하니 피하세요."
+     ],
+     "tips": [
+      "입장하려면 공식 사이트 ticketing.colosseo.it에서 예약합니다. 24시간권(콜로세움+포로 로마노+팔라티노)은 정가 18유로입니다.",
+      "겨울철 개장은 오전 8시 30분이고 오후 4시 30분 전후에 닫습니다. 12월 25일과 1월 1일은 휴무입니다. 1월 6일이나 8일에 내부를 보고 싶다면 미리 예약하세요.",
+      "외관 사진은 맞은편 콜레 오피오 언덕 쪽 계단이나 콘스탄티누스 개선문 쪽에서 찍으면 전체가 잘 담깁니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Colosseum",
+       "u": "https://en.wikipedia.org/wiki/Colosseum"
+      },
+      {
+       "t": "Parco archeologico del Colosseo - 24h Colosseo, Foro Romano e Palatino",
+       "u": "https://colosseo.it/biglietti/24h-colosseo-foro-romano-palatino/"
+      },
+      {
+       "t": "Parco archeologico del Colosseo - Opening times and tickets",
+       "u": "https://colosseo.it/en/info/opening-times-and-tickets/"
+      },
+      {
+       "t": "The Local - Rome banishes tourist-scamming gladiators",
+       "u": "https://www.thelocal.com/20151126/rome-banishes-tourist-scamming-gladiators"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/colosseo.jpg"
+    },
+    {
+     "id": "foro",
+     "name": "포로 로마노와 팔라티노 언덕",
+     "local": "Foro Romano · Palatino",
+     "when": "1/7 투어 (외관)",
+     "history": [
+      "포로 로마노는 원래 언덕 사이의 습지였는데, 거대한 하수도 클로아카 막시마로 물을 빼면서 고대 로마의 중심 광장이 되었습니다. 선거, 재판, 연설, 개선 행진이 모두 이곳에서 열렸고 성스러운 길(비아 사크라)이 가로지릅니다.",
+      "서로마 제국이 무너진 뒤 이곳은 흙에 묻혀 ‘소 들판(캄포 바치노)’이라 불릴 만큼 방치되었습니다. 본격적인 발굴은 19세기에 시작되었습니다.",
+      "포로를 내려다보는 팔라티노 언덕은 로물루스가 로마를 세웠다는 전설의 장소이자 황제들의 궁전이 모였던 곳입니다. 영어 ‘palace(궁전)’라는 말이 이 언덕 이름에서 나왔습니다."
+     ],
+     "highlights": [
+      {
+       "title": "카이사르 신전 터",
+       "sub": "Tempio del Divo Giulio",
+       "text": "기원전 44년 암살된 율리우스 카이사르의 시신을 화장한 자리에 아우구스투스가 세운 신전 터입니다. 지금도 꽃을 놓고 가는 사람들이 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "개선문 두 개",
+       "sub": "Arco di Settimio Severo · Arco di Tito",
+       "text": "203년에 세운 셉티미우스 세베루스 개선문과, 예루살렘 정복을 기념한 티투스 개선문이 포로 양 끝에 서 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "베스타 신전과 원로원",
+       "sub": "Tempio di Vesta · Curia Iulia",
+       "text": "꺼지지 않는 성화를 지키던 베스타 무녀들의 신전과, 카이사르가 지은 원로원 건물(쿠리아)이 남아 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "포로 서쪽 끝 캄피돌리오 언덕 쪽 테라스에서는 입장권 없이도 포로 전체를 내려다볼 수 있어 해 질 녘 산책 코스로 좋습니다.",
+      "근처 산타 마리아 인 코스메딘 성당 현관에는 거짓말쟁이가 손을 넣으면 물린다는 ‘진실의 입(Bocca della Verità)’이 있습니다. 무게 약 1,300kg의 고대 대리석 가면이며 영화 「로마의 휴일」로 유명해졌습니다."
+     ],
+     "tips": [
+      "포로 로마노와 팔라티노는 콜로세움 24시간권 하나로 함께 들어갑니다. 첫 입장 시점부터 24시간 유효합니다.",
+      "바닥이 고르지 않은 돌길이라 편한 운동화가 필수입니다. 겨울에도 그늘이 적고 바람이 불어 따뜻한 겉옷을 챙기세요.",
+      "진실의 입은 자유일정에 들르기 좋습니다. 사진 줄이 생기니 오전 일찍 가면 덜 기다립니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Roman Forum",
+       "u": "https://en.wikipedia.org/wiki/Roman_Forum"
+      },
+      {
+       "t": "Wikipedia - Palatine Hill",
+       "u": "https://en.wikipedia.org/wiki/Palatine_Hill"
+      },
+      {
+       "t": "Wikipedia - Bocca della Verità",
+       "u": "https://en.wikipedia.org/wiki/Bocca_della_Verit%C3%A0"
+      },
+      {
+       "t": "Parco archeologico del Colosseo - 24h ticket",
+       "u": "https://colosseo.it/en/tickets/24h-colosseum-roman-forum-and-palatine/"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/foro.jpg"
+    },
+    {
+     "id": "pantheon",
+     "name": "판테온",
+     "local": "Pantheon (Basilica di Santa Maria ad Martyres)",
+     "when": "1/6 · 1/8 자유일정",
+     "history": [
+      "‘모든 신의 신전’이라는 뜻입니다. 지금 건물은 하드리아누스 황제가 완성해 126년경 봉헌한 것으로 보이며, 정면에는 처음 신전을 세운 아그리파의 이름을 그대로 새겨 두었습니다.",
+      "609년 교황 보니파시오 4세가 성당으로 축성해 파괴를 피했고, 덕분에 고대 로마 건물 가운데 가장 온전하게 남았습니다. 지금도 미사가 열리는 성당입니다.",
+      "돔 안쪽 지름과 바닥에서 천장 구멍까지 높이가 모두 43.3m로, 건물 안에 거대한 공 하나가 꼭 들어가는 비례입니다. 지금도 철근 없는 콘크리트 돔으로는 세계 최대입니다."
+     ],
+     "highlights": [
+      {
+       "title": "오쿨루스 (천장의 눈)",
+       "sub": "Oculus · 지름 약 9m",
+       "text": "돔 꼭대기의 둥근 구멍이 유일한 창입니다. 해의 움직임에 따라 빛의 원이 벽을 타고 이동합니다. 유리가 없어 비가 그대로 들어오지만 바닥이 살짝 볼록하고 배수 구멍이 있어 물이 빠집니다. 비 오는 날 가면 빗줄기가 기둥처럼 떨어지는 모습을 볼 수 있습니다.",
+       "img": "img/know/pantheon-1.jpg",
+       "credit": "Giovanni Paolo Panini, Interior of the Pantheon (18세기), Wikimedia Commons, Public domain",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon%2C_Rome_-_Google_Art_Project.jpg"
+      },
+      {
+       "title": "라파엘로의 무덤",
+       "sub": "Tomba di Raffaello",
+       "text": "아테네 학당을 그린 라파엘로가 이곳에 묻혀 있습니다. 이탈리아 국왕 비토리오 에마누엘레 2세, 움베르토 1세와 마르게리타 왕비의 무덤도 있습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "매년 오순절에는 소방관들이 오쿨루스 위에서 붉은 장미 꽃잎을 뿌려 성령의 강림을 표현합니다.",
+      "판테온은 오랫동안 정면의 아그리파 이름 때문에 아그리파 시대 건물로 여겨졌습니다. 실제 건립 연대는 하드리아누스 시대로, 지금도 정확한 착공 시점을 두고 학자들의 논쟁이 이어지고 있습니다."
+     ],
+     "tips": [
+      "2026년 7월 1일부터 입장료가 5유로에서 7유로로 올랐습니다. 만 18세 미만은 무료입니다.",
+      "매일 09:00~19:00, 마지막 입장 18:30입니다. 1월 6일 같은 공휴일에는 10시 30분 미사가 있고 전례 약 1시간 전부터 매표가 중단되니 오후에 가는 편이 낫습니다.",
+      "현장 줄이 길 수 있으니 공식 사이트에서 미리 예약하세요. 해외 카드 결제가 안 된다는 후기도 있어 현장 구매 대안도 생각해 두세요.",
+      "근처에 유명 커피집과 젤라토 가게가 모여 있어 1/8 공항 가기 전 마지막 산책 코스로 좋습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Pantheon, Rome",
+       "u": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+      },
+      {
+       "t": "Direzione Musei Roma - Pantheon",
+       "u": "https://direzionemuseiroma.cultura.gov.it/en/pantheon"
+      },
+      {
+       "t": "Pantheon Roma - Openings info",
+       "u": "https://www.pantheonroma.com/openings-info/"
+      },
+      {
+       "t": "Wanted in Rome - Rome's Pantheon hikes entry fee from 1 July",
+       "u": "https://www.wantedinrome.com/news/romes-pantheon-hikes-entry-fee-from-1-july.html"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/pantheon.jpg"
+    },
+    {
+     "id": "trevi",
+     "name": "트레비 분수",
+     "local": "Fontana di Trevi",
+     "when": "1/7 투어",
+     "history": [
+      "니콜라 살비가 설계해 1732년에 착공했고 1762년 주세페 판니니가 완성한 바로크 분수입니다. 높이 26.3m, 폭 약 49m로 로마에서 가장 큰 분수입니다.",
+      "물은 기원전 19년에 만든 고대 수도 ‘아쿠아 비르고(처녀의 물)’에서 옵니다. 목마른 로마 병사들에게 한 소녀가 샘을 알려 주었다는 전설이 분수 위 부조에 새겨져 있습니다.",
+      "가운데 조개 마차를 탄 바다의 신 오케아노스는 피에트로 브라치의 작품입니다. 1960년 펠리니의 영화 「달콤한 인생」에서 아니타 에크베르그가 분수에 들어가는 장면으로 세계적으로 유명해졌습니다."
+     ],
+     "highlights": [
+      {
+       "title": "동전 던지기",
+       "sub": "Lancio della monetina",
+       "text": "분수를 등지고 오른손으로 왼쪽 어깨 너머로 동전을 던지면 로마에 다시 온다는 전설이 있습니다. 하루 약 3,000유로가 쌓이고 2016년에는 약 140만 유로가 모였습니다. 이 돈은 가톨릭 자선단체 카리타스에 기부되며, 동전을 가져가는 것은 불법입니다.",
+       "img": "img/know/trevi-1.jpg",
+       "credit": "Diliff, Wikimedia Commons, CC BY 3.0",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg"
+      },
+      {
+       "title": "오케아노스와 두 해마",
+       "sub": "Oceano · 피에트로 브라치",
+       "text": "한 마리는 사납게, 한 마리는 얌전하게 조각된 해마는 바다의 거친 모습과 잔잔한 모습을 상징합니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "분수 안에 들어가거나 몸을 씻는 행위는 2019년 로마시 조례로 금지되어 벌금 대상입니다."
+     ],
+     "tips": [
+      "2026년 2월 2일부터 분수 바로 앞 물가 구역에 들어가려면 1인 2유로 입장권이 필요합니다. 위쪽 광장에서 보는 것은 무료입니다. 이 제도는 2027년 12월 31일까지 시행됩니다.",
+      "입장 구역은 매일 09:00~22:00 운영합니다. 공식 사이트 fontanaditrevi.roma.it에서 사거나 현장에서 카드로만 결제할 수 있습니다. 5세 미만과 로마 거주자는 무료입니다.",
+      "가장 붐비지 않는 시간은 이른 아침입니다. 소매치기가 많은 곳이니 동전을 던질 때 가방을 꼭 챙기세요."
+     ],
+     "sources": [
+      {
+       "t": "Turismo Roma - Trevi Fountain: new entry fee",
+       "u": "https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols"
+      },
+      {
+       "t": "NPR - Trevi Fountain fee takes effect",
+       "u": "https://www.npr.org/2026/02/03/g-s1-108471/trevi-fountain-fee-takes-effect"
+      },
+      {
+       "t": "Wikipedia - Trevi Fountain",
+       "u": "https://en.wikipedia.org/wiki/Trevi_Fountain"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/trevi.jpg"
+    },
+    {
+     "id": "spagna",
+     "name": "스페인 계단",
+     "local": "Scalinata di Trinità dei Monti · Piazza di Spagna",
+     "when": "1/7 투어",
+     "history": [
+      "스페인 광장에서 언덕 위 트리니타 데이 몬티 성당까지 135개 계단, 높이 약 29m를 잇는 계단입니다. 근처에 스페인 대사관이 있어 ‘스페인 계단’이라는 이름이 붙었습니다.",
+      "프랑스 외교관 에티엔 게피에가 남긴 유산으로 1717년 공모를 거쳐 프란체스코 데 상티스의 설계가 뽑혔고, 1723~1725년에 지어졌습니다.",
+      "2015~2016년 보석 브랜드 불가리가 약 150만 유로를 후원해 대대적으로 복원했습니다."
+     ],
+     "highlights": [
+      {
+       "title": "바르카차 분수",
+       "sub": "Fontana della Barcaccia · 피에트로 베르니니(잔 로렌초 베르니니의 아버지) · 1627~1629년",
+       "text": "계단 아래 반쯤 가라앉은 낡은 배 모양 분수입니다. 수압이 낮은 곳이라 물을 뿜는 대신 배에서 물이 넘치는 디자인을 택했습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "영화 속 계단",
+       "sub": "Vacanze romane",
+       "text": "「로마의 휴일」(1953)에서 오드리 헵번이 젤라토를 먹던 곳으로 유명합니다. 하지만 지금은 계단에 앉아 무언가를 먹는 것 자체가 금지입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "2019년부터 계단을 기념물로 보호하기 위해 앉는 것이 금지되었습니다. 앉으면 250유로, 계단을 더럽히거나 훼손하면 최대 400유로의 벌금이 부과됩니다. 경찰이 호루라기를 불며 일으켜 세우는 장면을 자주 볼 수 있습니다.",
+      "계단은 「로마의 휴일」(1953)과 「리플리」(1999) 같은 영화에 등장했고, 2022년과 2025년에는 차량이 계단을 내려오는 사고가 나기도 했습니다."
+     ],
+     "tips": [
+      "계단에 앉거나 음식을 먹지 마세요. 사진은 서서 찍는 것만 됩니다.",
+      "계단 꼭대기 성당 앞에서 내려다보는 콘도티 거리 방향 풍경이 가장 좋습니다.",
+      "광장 주변에서 장미꽃이나 팔찌를 손에 쥐여 주고 돈을 요구하는 경우가 있습니다. 받지 말고 지나가세요."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Spanish Steps",
+       "u": "https://en.wikipedia.org/wiki/Spanish_Steps"
+      },
+      {
+       "t": "ANSA - Sitting on Rome's Spanish Steps banned (2019)",
+       "u": "https://ansa.it/english/news/2019/08/06/sitting-on-romes-spanish-steps-banned_6d9d8906-4ed8-478e-9ea3-fd46f956eeb4.html"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/spagna.jpg"
+    },
+    {
+     "id": "navona",
+     "name": "나보나 광장",
+     "local": "Piazza Navona",
+     "when": "1/6 자유일정 (베파나 축제)",
+     "history": [
+      "1세기 도미티아누스 황제가 세운 경기장 터 위에 만든 광장이라 지금도 길쭉한 타원형 경기장 모양 그대로입니다. 경기장 관람석 자리에 건물이 들어섰습니다.",
+      "17세기 교황 인노첸시오 10세의 팜필리 가문이 광장을 바로크 양식으로 꾸몄습니다. 1652년부터 1866년까지는 8월 주말마다 광장에 물을 채워 호수처럼 만드는 축제가 열렸습니다.",
+      "가운데 4대강 분수는 베르니니, 맞은편 산타녜세 인 아고네 성당은 라이벌 보로미니가 설계했습니다."
+     ],
+     "highlights": [
+      {
+       "title": "4대강 분수",
+       "sub": "Fontana dei Quattro Fiumi · 베르니니 · 1651년 공개",
+       "text": "나일강(아프리카), 도나우강(유럽), 갠지스강(아시아), 라플라타강(아메리카)을 상징하는 네 거인이 오벨리스크를 받치고 있습니다. 교황의 권위가 네 대륙에 퍼졌음을 뜻합니다. 꼭대기 오벨리스크는 막센티우스 경기장에서 조각난 채 옮겨 온 것입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "베파나 축제 시장",
+       "sub": "Festa di Piazza Navona",
+       "text": "2026~2027 시즌은 2026년 12월 5일부터 2027년 1월 6일까지 열립니다. 회전목마, 크리스마스 장식, 사탕 노점이 광장을 채웁니다. 1월 6일이 축제 마지막 날이라 가장 붐빕니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "가이드들이 즐겨 하는 이야기로, 베르니니가 라이벌 보로미니의 성당이 무너질까 봐 나일강 신은 얼굴을 가리고 라플라타강 신은 손을 들어 막게 했다고 합니다. 하지만 분수가 성당 공사보다 몇 년 먼저 완성되었기 때문에 사실이 아닌 전설입니다.",
+      "베르니니는 교황이 지나는 길목에 분수 모형을 몰래 놓아 두어 교황의 마음을 사로잡고 이 일을 따냈다는 기록이 전합니다.",
+      "베파나는 빗자루를 탄 할머니로, 1월 5일 밤 아이들 양말에 사탕이나 석탄(검은 설탕 과자)을 넣어 줍니다. 노점에서 파는 ‘석탄 사탕’이 기념품으로 인기입니다."
+     ],
+     "tips": [
+      "지난 시즌(2026년)에는 1월 6일 오후 2시에 베파나가 광장에 등장하는 행사가 열렸습니다. 2027년 일정은 현지 공지로 확인하세요.",
+      "1월 6일은 사람이 매우 많아 소매치기에 특히 주의해야 합니다.",
+      "광장 바로 옆 카페는 자릿값이 비쌉니다. 한두 블록 떨어진 곳의 바에서 서서 커피를 마시면 훨씬 저렴합니다."
+     ],
+     "sources": [
+      {
+       "t": "Turismo Roma - Festa di Piazza Navona 2026",
+       "u": "https://www.turismoroma.it/it/node/180308"
+      },
+      {
+       "t": "Wikipedia - Piazza Navona",
+       "u": "https://en.wikipedia.org/wiki/Piazza_Navona"
+      },
+      {
+       "t": "Wikipedia - Fountain of the Four Rivers",
+       "u": "https://en.wikipedia.org/wiki/Fountain_of_the_Four_Rivers"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/navona.jpg"
+    },
+    {
+     "id": "santangelo",
+     "name": "산탄젤로 성",
+     "local": "Castel Sant'Angelo",
+     "when": "자유일정",
+     "history": [
+      "원래는 하드리아누스 황제가 자신과 후대 황제들의 무덤으로 123~139년에 지은 거대한 원통형 영묘입니다.",
+      "14세기부터 교황들이 요새로 바꾸었고, 바티칸과는 성벽 위 비밀 통로 ‘파세토’로 연결됩니다. 1527년 로마 약탈 때 교황 클레멘스 7세가 이 통로로 피신했습니다.",
+      "감옥으로도 쓰여 철학자 조르다노 브루노가 6년간 갇혀 있었습니다. 1901년 군사 시설에서 해제된 뒤 지금은 국립 박물관입니다."
+     ],
+     "highlights": [
+      {
+       "title": "꼭대기의 대천사 미카엘",
+       "sub": "Angelo · 590년 전설",
+       "text": "590년 흑사병이 돌 때 대천사 미카엘이 이 건물 위에서 칼을 칼집에 넣는 모습이 보였고 곧 역병이 끝났다는 전설에서 ‘천사의 성’이라는 이름이 생겼습니다. 옥상 테라스에서 바티칸과 테베레강 전망이 뛰어납니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "산탄젤로 다리",
+       "sub": "Ponte Sant'Angelo",
+       "text": "성으로 이어지는 다리 위에 베르니니 공방이 만든 천사상들이 줄지어 서 있습니다. 해 질 녘 산책 코스로 아름답습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "푸치니의 오페라 「토스카」 3막의 무대가 이곳입니다. 마지막에 토스카가 성벽에서 몸을 던집니다."
+     ],
+     "tips": [
+      "2026년 7월 1일부터 일반 입장료가 18유로입니다.",
+      "화~일 09:00~19:30(마지막 입장 18:30) 운영하고 월요일은 휴관입니다. 1/6(수)과 1/8(금)은 정기 휴관일이 아닙니다.",
+      "바티칸 투어 다음 날 성 위 테라스에서 성 베드로 돔을 바라보면 전날 본 곳을 한눈에 정리할 수 있습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Castel Sant'Angelo",
+       "u": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo"
+      },
+      {
+       "t": "Ministero della Cultura - Castel Sant'Angelo",
+       "u": "https://cultura.gov.it/luogo/castel-santangelo"
+      },
+      {
+       "t": "Direzione Musei Roma - Museo Nazionale di Castel Sant'Angelo",
+       "u": "https://direzionemuseiroma.cultura.gov.it/en/museo-nazionale-di-castel-santangelo"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/santangelo.jpg"
+    },
+    {
+     "id": "trastevere",
+     "name": "트라스테베레",
+     "local": "Trastevere",
+     "when": "자유일정 (저녁 식사)",
+     "history": [
+      "라틴어 ‘트란스 티베림(테베레강 건너편)’에서 온 이름입니다. 로마의 13번째 리오네로, 강 서쪽 자니콜로 언덕 아래에 자리합니다.",
+      "고대에는 에트루리아 쪽 강변이라는 뜻으로 불렸고, 중세 말까지 로마 유대인 공동체의 중심지이기도 했습니다. 서민과 장인들이 살던 동네의 분위기가 지금까지 이어집니다.",
+      "좁은 자갈길과 담쟁이 덮인 집들 사이로 트라토리아와 바가 모여 있어 로마에서 저녁을 먹기 가장 좋은 동네로 꼽힙니다."
+     ],
+     "highlights": [
+      {
+       "title": "산타 마리아 인 트라스테베레 성당",
+       "sub": "Santa Maria in Trastevere",
+       "text": "로마에서 가장 오래된 성당 가운데 하나입니다. 정면과 제단 위의 금빛 모자이크가 저녁 조명에 특히 아름답습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "산타 체칠리아 인 트라스테베레",
+       "sub": "Santa Cecilia in Trastevere",
+       "text": "음악의 수호성인 체칠리아에게 바친 오래된 성당으로, 관광객이 적어 조용히 둘러보기 좋습니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "근처 테스타초 지구는 1975년까지 유럽 최대 도축장이 있던 곳이라 내장 요리 같은 서민 음식의 본고장이며, 트라피치노도 이곳에서 탄생했습니다.",
+      "율리우스 카이사르도 이 강 건너편에 정원 딸린 별장을 두었다고 전해집니다."
+     ],
+     "tips": [
+      "로마식 파스타 4대장(카르보나라, 카초 에 페페, 아마트리차나, 그리차)을 하나씩 나눠 먹어 보세요. 이탈리아 카르보나라에는 크림이 들어가지 않습니다.",
+      "인기 식당은 저녁 8시 전후로 줄이 깁니다. 예약하거나 7시 30분 전에 도착하세요.",
+      "밤 골목은 분위기가 좋지만 늦은 시간에는 사람 많은 큰길로 다니세요. 테르미니 호텔까지는 택시나 트램·버스를 이용합니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Trastevere",
+       "u": "https://en.wikipedia.org/wiki/Trastevere"
+      },
+      {
+       "t": "Wikipedia - Carbonara",
+       "u": "https://en.wikipedia.org/wiki/Carbonara"
+      },
+      {
+       "t": "Turismo Roma - Testaccio, the folk spirit of Rome",
+       "u": "https://turismoroma.it/en/page/testaccio-folk-spirit-rome"
+      },
+      {
+       "t": "Katie Parla - Trapizzino, Rome's OG street food",
+       "u": "https://katieparla.com/trapizzino-romes-og-street-food/"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/trastevere.jpg"
+    },
+    {
+     "id": "maggiore",
+     "name": "산타 마리아 마조레 대성당",
+     "local": "Basilica di Santa Maria Maggiore",
+     "when": "자유일정 (호텔 근처)",
+     "history": [
+      "로마의 4대 교황 대성전 가운데 하나입니다. 5세기 초에 지어져 434년 식스투스 3세가 봉헌했고, 이탈리아 영토 안에 있지만 교황청 소유의 치외법권 구역입니다.",
+      "어느 8월 5일 이 언덕에 기적적으로 눈이 내린 자리에 성당을 지으라는 계시가 있었다는 ‘눈의 성모’ 전설이 전해집니다.",
+      "2025년 4월 26일 프란치스코 교황이 이곳에 안장되었습니다. 1903년 이후 바티칸 밖에 묻힌 첫 교황입니다."
+     ],
+     "highlights": [
+      {
+       "title": "5세기 모자이크",
+       "sub": "Mosaici paleocristiani",
+       "text": "본당 벽과 개선 아치의 모자이크는 고대 말기 성모 마리아를 표현한 가장 오래된 작품들 가운데 하나입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "살루스 포풀리 로마니 성화",
+       "sub": "Salus Populi Romani · 보르게세 경당",
+       "text": "‘로마 시민의 구원’이라는 이름의 성모 성화로, 로마 사람들이 가장 아끼는 성화입니다. 프란치스코 교황이 해외 순방 전후마다 찾아와 기도한 곳입니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "베르니니의 무덤과 종탑",
+       "sub": "Tomba di Bernini · Campanile",
+       "text": "바로크의 거장 베르니니가 이곳에 소박하게 묻혀 있습니다. 14세기 종탑은 높이 약 75m로 로마에서 가장 높은 종탑입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "라오콘 군상이 발굴된 1506년의 포도밭도 이 성당 근처 에스퀼리노 언덕이었습니다."
+     ],
+     "tips": [
+      "Via Principe Amedeo 호텔에서 걸어서 갈 수 있는 거리라 도착 다음 날 아침이나 출국 날 오전 산책으로 좋습니다.",
+      "입장은 무료이며 어깨와 무릎을 가리는 복장이 필요합니다.",
+      "프란치스코 교황 묘소를 참배하려는 줄이 있을 수 있으니 이른 시간에 가는 것이 좋습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Santa Maria Maggiore",
+       "u": "https://en.wikipedia.org/wiki/Santa_Maria_Maggiore"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/maggiore.jpg"
+    },
+    {
+     "id": "vittoriano",
+     "name": "비토리아노와 베네치아 광장",
+     "local": "Vittoriano (Altare della Patria) · Piazza Venezia",
+     "when": "1/7 투어",
+     "history": [
+      "통일 이탈리아의 첫 국왕 비토리오 에마누엘레 2세를 기리는 기념관입니다. 주세페 사코니가 설계해 1885년 착공했고 통일 50주년인 1911년에 개관, 1935년에 완공되었습니다.",
+      "가운데 ‘조국의 제단(Altare della Patria)’에는 무명용사의 묘가 있어, 이 이름이 건물 전체를 가리키는 말로도 쓰입니다.",
+      "건설 과정에서 캄피돌리오 언덕 주변의 중세 골목 일부가 철거되었고, 하얀 대리석이 주변 고색창연한 건물과 어울리지 않는다는 비판도 받았습니다."
+     ],
+     "highlights": [
+      {
+       "title": "옥상 전망대",
+       "sub": "Terrazza delle Quadrighe",
+       "text": "2007년 설치된 엘리베이터로 옥상에 오르면 콜로세움과 포로 로마노, 로마 시내가 360도로 보입니다. 196계단으로 테라스까지 걸어 오를 수도 있습니다.",
+       "img": "",
+       "credit": ""
+      },
+      {
+       "title": "베네치아 광장",
+       "sub": "Piazza Venezia",
+       "text": "비토리아노 바로 앞, 로마 주요 도로가 모이는 교통의 중심 광장입니다. 투어 차량이 지나가며 비토리아노 정면을 가장 넓게 볼 수 있는 곳입니다.",
+       "img": "",
+       "credit": ""
+      }
+     ],
+     "stories": [
+      "로마 사람들은 이 건물을 ‘웨딩 케이크’나 ‘타자기’라고 놀리듯 부릅니다."
+     ],
+     "tips": [
+      "무명용사의 묘 앞 계단에서는 앉거나 음식을 먹지 말고 예의를 지켜야 합니다.",
+      "광장은 차량 통행이 많으니 신호등 있는 횡단보도로 건너세요.",
+      "일부 테라스 조각상은 브레시아산 보티치노 대리석으로 만들어졌습니다. 하얗게 빛나는 외관을 사진에 담으려면 오후 햇빛이 좋습니다."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia - Victor Emmanuel II Monument",
+       "u": "https://en.wikipedia.org/wiki/Victor_Emmanuel_II_Monument"
+      }
+     ],
+     "lang": "it",
+     "photo": "img/sights/vittoriano.jpg"
+    },
+    {
+     "id": "roma-life",
+     "name": "먹고 다니는 법",
+     "local": "",
+     "when": "도시 생활 팁",
+     "history": [],
+     "highlights": [
+      {
+       "title": "카르보나라 (Carbonara)",
+       "sub": "",
+       "text": "관찰레(돼지 볼살 염장육), 달걀, 페코리노 로마노 치즈, 후추로 만듭니다. 이탈리아식에는 크림이 들어가지 않습니다. 이름은 2차 세계대전 이후에야 기록에 등장한 비교적 젊은 요리입니다.",
+       "img": ""
+      },
+      {
+       "title": "카초 에 페페 (Cacio e pepe)",
+       "sub": "",
+       "text": "페코리노 치즈와 후추, 면수만으로 만드는 가장 단순한 로마 파스타입니다. 관찰레를 더하면 그리차(Gricia)가 되고, 그리차·카르보나라는 같은 ‘염장육·치즈·후추’ 계열입니다.",
+       "img": ""
+      },
+      {
+       "title": "아마트리차나 (Amatriciana)",
+       "sub": "",
+       "text": "관찰레와 토마토, 페코리노로 만든 소스입니다. 로마식 트라토리아의 기본 메뉴이며 부카티니 면과 자주 나옵니다.",
+       "img": ""
+      },
+      {
+       "title": "수플리 (Supplì)",
+       "sub": "",
+       "text": "토마토 리조또 속에 모차렐라를 넣어 튀긴 로마식 주먹밥 튀김입니다. 피자 가게와 시장에서 간식으로 사 먹습니다.",
+       "img": ""
+      },
+      {
+       "title": "마리토초 (Maritozzo)",
+       "sub": "",
+       "text": "부드러운 빵을 갈라 생크림을 가득 채운 로마식 아침 빵입니다. ‘마리토(남편)’에서 온 이름으로, 예비 신랑이 신부에게 선물했다는 전설이 있습니다. 보통 에스프레소와 함께 먹습니다.",
+       "img": ""
+      },
+      {
+       "title": "트라피치노 (Trapizzino)",
+       "sub": "",
+       "text": "삼각형 피자 빵 주머니에 로마식 스튜를 채운 길거리 음식입니다. 2008년 셰프 스테파노 칼레가리가 테스타초 지구에서 처음 선보였습니다.",
+       "img": ""
+      }
+     ],
+     "stories": [],
+     "tips": [
+      "64번 버스(테르미니–바티칸 노선)는 관광객이 많아 소매치기가 자주 노리는 노선으로 알려져 있습니다. 가방은 앞으로 메고 휴대폰은 손에 쥐어 두세요.",
+      "콜로세움 주변의 로마 병사·검투사 복장을 한 사람들은 사진을 찍어 준 뒤 돈을 요구합니다. 로마시는 여러 차례 금지 조례를 냈지만 여전히 보이므로 응하지 마세요.",
+      "장미 한 송이를 여성에게 쥐여 준 뒤 남성에게 돈을 요구하는 수법이 있습니다. 처음부터 받지 말고 단호하게 거절하세요.",
+      "서명을 부탁하는 가짜 기부 청원, 지갑을 보여 달라는 가짜 경찰도 알려진 수법입니다."
+     ],
+     "sources": [],
+     "lang": "it"
+    }
+   ]
+  }
+ },
+ "foot": "명소 사진은 위키미디어 공용(Wikimedia Commons)의 자유 이용 사진입니다. 작품 사진은 저작권이 끝난 작품이거나 자유 라이선스이며, 라이선스가 필요한 사진은 사진 아래에 저작자를 적었습니다."
+}

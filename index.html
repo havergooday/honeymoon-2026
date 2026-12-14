@@ -183,6 +183,7 @@
   .tag.self { background: #ECEDF1; color: var(--muted); }
   .tag.booked { background: var(--ink); color: #fff; }
   .note { font-size: 0.9rem; color: var(--muted); }
+  .new, .note .new, .by .new { color: #6B3FA0; }
   .warn { font-size: 0.9rem; color: var(--roma); }
 
   details.more {
@@ -351,6 +352,8 @@
     <a class="today-link" id="todayLink" href="#">오늘 일정 보기</a>
     <a class="sights-link" href="sights.html">가볼 만한 곳 사진으로 보기</a>
     <a class="sights-link" href="plan.html">날짜별 자유시간·식사 추천</a>
+    <a class="sights-link" href="checklist.html">준비 체크리스트</a>
+    <a class="sights-link" href="know.html">가기 전에 읽어 두기</a>
   </div>
 </header>
 
@@ -367,12 +370,12 @@
       <tbody>
         <tr>
           <td class="when">12/28 (월)</td>
-          <td>인천 → 파리 샤를드골<span class="sub">대한항공 KE903 직항, 약 14시간 20분</span></td>
+          <td>인천 → 파리 샤를드골<span class="sub">대한항공 KE903 직항, 약 14시간 20분<span class="new">, 샤를드골 2E 터미널 도착</span></span></td>
           <td class="time">10:05 – 16:25</td>
         </tr>
         <tr>
           <td class="when">1/1 (금)</td>
-          <td>파리 → 베네치아<span class="sub">이지젯 EJU4551, 샤를드골 2터미널, 1시간 40분</span></td>
+          <td>파리 → 베네치아<span class="sub">이지젯 EJU4551, 샤를드골 2터미널<span class="new">(2D)</span>, 1시간 40분</span></td>
           <td class="time">14:25 – 16:05</td>
         </tr>
         <tr>
@@ -387,7 +390,7 @@
         </tr>
         <tr>
           <td class="when">1/8 (금) ~ 1/9 (토)</td>
-          <td>로마 → 인천<span class="sub">대한항공 KE932 직항</span></td>
+          <td>로마 → 인천<span class="sub">대한항공 KE932 직항<span class="new">, 피우미치노 3터미널 출발, 약 11시간 25분</span></span></td>
           <td class="time">22:00 – 다음날 17:25</td>
         </tr>
       </tbody>
@@ -397,7 +400,7 @@
   <!-- ===== 날짜별 일정 ===== -->
   <section class="block" id="days">
     <h2>날짜별 일정</h2>
-    <p class="lead"><span class="tag inc">포함</span> 상품에 포함된 일정, <span class="tag self">개별</span> 직접 이동하거나 따로 준비하는 일정입니다.</p>
+    <p class="lead"><span class="tag inc">포함</span> 상품에 포함된 일정, <span class="tag self">개별</span> 직접 이동하거나 따로 준비하는 일정입니다. <span class="new">보라색 글씨는 12/10 받은 바우처를 보고 새로 넣은 내용입니다.</span></p>
 
     <div class="city c-paris" id="city-paris">
       <h3 class="city-name">파리<span class="city-dates">12/28 ~ 1/1, 4박</span></h3>
@@ -499,8 +502,8 @@
         <h4>인천에서 <span class="place">파리</span>로</h4>
         <ul class="plan">
           <li><span class="t">10:05</span><span>인천공항 출발, 대한항공 KE903 (약 14시간 20분)<br><span class="note">출발 3시간 전까지 공항에 도착합니다.</span></span></li>
-          <li><span class="t">16:25</span><span>파리 샤를드골 공항 도착</span></li>
-          <li><span class="t soft">도착 후</span><span>공항 미팅 후 호텔까지 1커플 단독 전용차량 <span class="tag inc">포함</span><br><span class="note">짐을 찾고 나오면 현지인 기사가 맞이합니다. 기사는 당일 WhatsApp 메시지나 문자로 연락합니다. 캐리어는 1인 1개 기준이며, 더 있으면 추가 요금이 붙습니다.</span></span></li>
+          <li><span class="t">16:25</span><span>파리 샤를드골 공항 도착 <span class="new">(2E 터미널)</span></span></li>
+          <li><span class="t soft">도착 후</span><span>공항 미팅 후 호텔까지 1커플 단독 전용차량 <span class="tag inc">포함</span><br><span class="note">짐을 찾고 나오면 현지인 기사가 맞이합니다. 기사는 당일 WhatsApp 메시지나 문자로 연락합니다. 캐리어는 1인 1개 기준이며, 더 있으면 추가 요금이 붙습니다. <span class="new">가장 가까운 출구로 나가면 기사가 신랑님 영문 이름이 적힌 팻말(태블릿, 종이, 휴대폰)을 들고 있습니다. 기사는 실제 착륙 시각부터 1시간만 기다리고, 넘으면 추가 요금이 붙거나 기사가 떠납니다. 못 찾으면 출구 위치가 보이게 사진을 찍어 카카오톡 채널 @트립컨시어지로 보냅니다.</span></span></span></li>
           <li><span class="t soft">저녁</span><span>New Hotel Lafayette 체크인 후 자유 시간</span></li>
         </ul>
         <div class="meals">조식 기내식, 중식 기내식, 석식 자유</div>
@@ -514,7 +517,7 @@
       <div>
         <h4><span class="place">파리</span> 허니문 스냅촬영, 자유 관광</h4>
         <ul class="plan">
-          <li><span class="t">11:00</span><span><strong>파리 허니문 스냅촬영</strong> <span class="tag gift">허니문 특전</span><br>에펠탑 주변 1시간 단독 파파라치 촬영 (150컷, 보정 15컷)<br><span class="note">메트로 6·9호선 트로카데로(Trocadéro)역 1번 출구 앞에서 미팅합니다. 호텔 근처 Grands Boulevards역에서 9호선을 타면 갈아타지 않고 갑니다. 시작 전에 여유 있게 도착하세요. 작가 팁 1인 €25(커플 €50)는 현장에서 따로 냅니다.</span></span></li>
+          <li><span class="t">11:00</span><span><strong>파리 허니문 스냅촬영</strong> <span class="tag gift">허니문 특전</span><br>에펠탑 주변 1시간 단독 파파라치 촬영 (150컷, 보정 15컷)<br><span class="note">메트로 6·9호선 트로카데로(Trocadéro)역 1번 출구 앞에서 미팅합니다. 호텔 근처 Grands Boulevards역에서 9호선을 타면 갈아타지 않고 갑니다. 시작 전에 여유 있게 도착하세요. 작가 팁 1인 €25(커플 €50)는 현장에서 따로 냅니다. <span class="new">걸으며 찍으니 하이힐보다 웨지힐, 스카프나 페도라 같은 포인트 소품, 작은 가방 하나만 권합니다(작가가 가방을 들어 주지 않습니다). 보정 사진은 최대 6주 뒤에 오고, 원본은 받은 날부터 1개월 뒤 삭제되니 받으면 바로 내려받으세요.</span></span></span></li>
           <li><span class="t soft">자유</span><span>파리지앵처럼 걷고 먹고 즐기는 자유 일정 <span class="tag self">개별</span></span></li>
         </ul>
         <details class="more">
@@ -538,7 +541,7 @@
         <ul class="plan">
           <li><span class="t">08:50</span><span><strong>파리 시내 + 루브르 박물관 가이드 투어</strong> <span class="tag inc">포함</span><br><span class="note">Franklin D. Roosevelt역 1번 출구 라코스테 매장 앞에서 미팅, 16:50 종료 예정. 박물관과 시내 투어 순서는 바뀔 수 있습니다. <strong>유선 이어폰(3.5mm)을 꼭 챙기세요.</strong></span></span></li>
           <li><span class="t soft">투어 후</span><span>자유 관광</span></li>
-          <li><span class="t soft">저녁</span><span><strong>바토무슈 센강 유람선</strong> <span class="tag inc">포함</span><br><span class="note">원하는 시간에 직접 탑승합니다. 약 1시간. 12/19~1/2에는 16시부터 30분 간격으로 운항합니다.</span></span></li>
+          <li><span class="t soft">저녁</span><span><strong>바토무슈 센강 유람선</strong> <span class="tag inc">포함</span><br><span class="note">원하는 시간에 직접 탑승합니다. 약 1시간. 12/19~1/2에는 16시부터 30분 간격으로 운항합니다. <span class="new">티켓은 2027-07-13까지 쓸 수 있어 다른 날 타도 됩니다. 2인분 바코드 2장을 모두 보여 줍니다.</span></span></span></li>
         </ul>
         <details class="more">
           <summary>가이드 투어 상세</summary>
@@ -548,7 +551,8 @@
               <dt>포함</dt><dd>가이드비, 수신기 대여</dd>
               <dt>불포함</dt><dd>교통비, 식사비, 루브르 입장료 1인 €33 (입장권 €28 + 예약비 €5)</dd>
               <dt>준비물</dt><dd>유선 이어폰 (일반 3.5mm 단자). 아이폰 전용·블루투스 이어폰은 쓸 수 없습니다.</dd>
-              <dt>알아둘 것</dt><dd>루브르는 단체 예약으로 발권되어 취소·환불이 안 되고 뮤지엄 패스도 쓸 수 없습니다. 투어 일주일 전쯤 현지 담당자가 카카오톡으로 입장료 송금을 요청할 수 있습니다.</dd>
+              <dt>알아둘 것</dt><dd>루브르는 단체 예약으로 발권되어 취소·환불이 안 되고 뮤지엄 패스도 쓸 수 없습니다. 투어 일주일 전쯤 현지 담당자가 카카오톡으로 입장료 송금을 요청할 수 있습니다. <span class="new">이어폰을 안 가져가면 현장에서 €1에 삽니다. 루브르에는 셀카봉, 삼각대, 큰 캐리어를 들고 갈 수 없고 물 말고는 음료·간식을 먹을 수 없습니다. 투어 전날 가이드가 카톡을 보내며, 현지 18시까지 연락이 없으면 바우처의 현지 연락처로 연락합니다.</span></dd>
+              <dt class="new">교통권</dt><dd class="new">시내 투어 중 대중교통을 3번 탑니다. 투어 전에 교통권을 준비하세요.</dd>
             </dl>
             <p><strong>시내</strong>: 샹젤리제 거리, 개선문, 트로카데로 광장(에펠탑 전망), 알렉상드르 3세교, 그랑팔레와 쁘띠팔레, 파리 시청, 노트르담 성당, 셰익스피어 앤 컴퍼니, 생미셸 거리</p>
             <p><strong>루브르</strong>: 박물관 내부를 가이드와 함께 관람</p>
@@ -624,10 +628,10 @@
       <div>
         <h4>파리에서 <span class="place">베네치아</span>로</h4>
         <ul class="plan">
-          <li><span class="t soft">오전</span><span>호텔 조식 후 체크아웃, 샤를드골 공항 2터미널로 이동 <span class="tag self">개별</span><br><span class="note">출발 2시간 30분 전(11:55)까지 공항에 도착해 이지젯 카운터에서 수속합니다. 1월 1일은 공휴일이라 대중교통 배차가 줄 수 있습니다.</span></span></li>
+          <li><span class="t soft">오전</span><span>호텔 조식 후 체크아웃, 샤를드골 공항 2터미널로 이동 <span class="tag self">개별</span><br><span class="note">출발 2시간 30분 전(11:55)까지 공항에 도착해 이지젯 카운터에서 수속합니다. 1월 1일은 공휴일이라 대중교통 배차가 줄 수 있습니다. <span class="new">2D 터미널에서 짐 맡기기는 13:25, 탑승구는 13:55에 닫힙니다. 여권을 꼭 챙깁니다.</span></span></span></li>
           <li><span class="t">14:25</span><span>파리 출발, 이지젯 EJU4551</span></li>
           <li><span class="t">16:05</span><span>베네치아 공항 도착</span></li>
-          <li><span class="t soft">도착 후</span><span>공항 미팅 후 호텔까지 1커플 단독 전용차량 <span class="tag inc">포함</span><br><span class="note">짐을 찾고 나오면 한국인 기사가 맞이합니다.</span></span></li>
+          <li><span class="t soft">도착 후</span><span>공항 미팅 후 호텔까지 1커플 단독 전용차량 <span class="tag inc">포함</span><br><span class="note">짐을 찾고 나오면 한국인 기사가 맞이합니다. <span class="new">메인 게이트로 나오면 팻말을 들고 있습니다. 착륙 뒤 1시간이 지나도 나가지 못하면 바우처의 비상 연락처로 연락합니다.</span></span></span></li>
           <li><span class="t soft">저녁</span><span>Plaza Venice 체크인 후 휴식</span></li>
         </ul>
         <p class="note">이지젯 수하물: 위탁 1인 1개 23kg, 기내는 앞 좌석 아래에 들어가는 가방(45×36×20cm) 1인 1개만 됩니다. 기내용 캐리어를 들고 타거나 짐이 더 있으면 탑승 일주일 전(12/25)까지 이지젯 웹사이트에서 추가 요금을 내야 합니다.</p>
@@ -642,7 +646,7 @@
       <div>
         <h4><span class="place">베네치아</span> 가이드 투어, 스냅촬영, 곤돌라</h4>
         <ul class="plan">
-          <li><span class="t">08:30</span><span><strong>베네치아 시내 가이드 투어 + 스냅촬영</strong> <span class="tag inc">포함</span><br><span class="note">묵는 호텔(Plaza Venice) 로비에서 미팅, 12:30 종료 예정</span></span></li>
+          <li><span class="t">08:30</span><span><strong>베네치아 시내 가이드 투어 + 스냅촬영</strong> <span class="tag inc">포함</span><br><span class="note">묵는 호텔(Plaza Venice) 로비에서 미팅, 12:30 종료 예정. <span class="new">산마르코 광장에서 끝나고, 그 뒤 이동은 각자 합니다. 늦으면 기다리지 않습니다. 투어 전날 가이드가 카톡을 보내며, 현지 20시까지 연락이 없으면 바우처의 현지 연락처로 연락합니다.</span></span></span></li>
           <li><span class="t soft">투어 중</span><span><strong>곤돌라 30분 탑승</strong> <span class="tag inc">포함</span></span></li>
           <li><span class="t soft">투어 후</span><span>자유 관광</span></li>
         </ul>
@@ -707,9 +711,9 @@
         <h4>베네치아에서 <span class="place">피렌체</span>로</h4>
         <ul class="plan">
           <li><span class="t soft">아침</span><span>호텔 조식 후 체크아웃, 메스트레역으로 이동 <span class="tag self">개별</span></span></li>
-          <li><span class="t">10:17</span><span>베네치아 메스트레역 출발, Italo 8902<br><span class="note">출발 20분 전까지 역에 도착해 플랫폼과 시각을 다시 확인합니다.</span></span></li>
+          <li><span class="t">10:17</span><span>베네치아 메스트레역 출발, Italo 8902<br><span class="note">출발 20분 전까지 역에 도착해 플랫폼과 시각을 다시 확인합니다. <span class="new">출발 2분 전까지만 탈 수 있고, 짐은 75×53×30cm 이하여야 합니다. 역에서 티켓 화면을 보여 달라고 할 수 있습니다.</span></span></span></li>
           <li><span class="t">12:20</span><span>피렌체 산타마리아노벨라(S.M.N)역 도착</span></li>
-          <li><span class="t soft">오후</span><span>Hotel Albani Firenze에 짐을 두고 피렌체 자유 관광 <span class="tag self">개별</span><br><span class="note">체크인 시간 전이면 호텔에 짐을 맡기면 됩니다.</span></span></li>
+          <li><span class="t soft">오후</span><span>Hotel Albani Firenze에 짐을 두고 피렌체 자유 관광 <span class="tag self">개별</span><br><span class="note">체크인 시간 전이면 호텔에 짐을 맡기면 됩니다. <span class="new">체크인은 14:00부터, 체크아웃은 1/5 12:00까지입니다. 도시세는 2박 합계 약 €28이고 도착할 때 냅니다.</span></span></span></li>
         </ul>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
         <a class="plan-link" href="plan.html#d2027-01-03">이날 자유시간·식사 추천 →</a>
@@ -778,7 +782,7 @@
         <ul class="plan">
           <li><span class="t soft">아침</span><span>호텔 조식 후 체크아웃, 짐은 호텔에 맡기기</span></li>
           <li><span class="t soft">낮</span><span>피렌체 자유 관광 <span class="tag self">개별</span><br><span class="note">세계 3대 미술관으로 꼽히는 우피치 미술관 관람 추천</span></span></li>
-          <li><span class="t">18:43</span><span>피렌체 S.M.N역 출발, Italo 9951<br><span class="note">출발 20분 전까지 역에 도착합니다.</span></span></li>
+          <li><span class="t">18:43</span><span>피렌체 S.M.N역 출발, Italo 9951<br><span class="note">출발 20분 전까지 역에 도착합니다. <span class="new">출발 2분 전까지만 탈 수 있습니다.</span></span></span></li>
           <li><span class="t">20:22</span><span>로마 테르미니역 도착, Hotel Diana Roof Garden으로 걸어서 이동해 체크인 (약 10분)</span></li>
         </ul>
         <div class="meals">조식 호텔, 중식 자유, 석식 자유</div>
@@ -822,7 +826,7 @@
             <dl>
               <dt>포함</dt><dd>가이드비, 차량비</dd>
               <dt>불포함</dt><dd>바티칸 박물관 입장료 1인 €56.5 (대행사 티켓), 수신기 대여 1인 €3.5, 식사비</dd>
-              <dt>알아둘 것</dt><dd>입구에서 금속 탐지기를 통과합니다. 가로·세로 50cm 넘는 배낭, 삼각대, 뾰족한 물건, 큰 우산은 들고 갈 수 없고, 민소매·짧은 치마·반바지·슬리퍼 차림은 입장이 제한됩니다. 입장 시간에 따라 오전 시내, 오후 바티칸 순서로 바뀔 수 있습니다.</dd>
+              <dt>알아둘 것</dt><dd>입구에서 금속 탐지기를 통과합니다. 가로·세로 50cm 넘는 배낭, 삼각대, 뾰족한 물건, 큰 우산은 들고 갈 수 없고, 민소매·짧은 치마·반바지·슬리퍼 차림은 입장이 제한됩니다. 입장 시간에 따라 오전 시내, 오후 바티칸 순서로 바뀔 수 있습니다. <span class="new">한국인 가이드와 이탈리아 현지 가이드가 함께합니다. 호텔 앞까지 차가 못 들어오면(차량 제한 구역 ZTL) 가이드가 미팅 장소를 알려 줍니다. 셀카봉과 레이저 펜도 반입 금지이고, 가이드 설명은 녹음할 수 없습니다. 투어 전날 가이드가 카톡을 보내며, 현지 18시까지 연락이 없으면 바우처의 현지 연락처로 연락합니다.</span></dd>
             </dl>
             <p><strong>바티칸 박물관</strong>: 피나코테카, 솔방울 정원, 동물의 방, 팔각 정원, 원형의 방, 이집트관, 피오 클레멘티노관, 뮤즈의 방, 아라찌의 방, 성모 마리아의 방, 그리스 십자가의 방, 촛대의 회랑, 라파엘로의 방, 시스티나 성당, 성 베드로 광장과 대성당, 미켈란젤로의 피에타</p>
             <p><strong>로마 시내</strong>: 콜로세움과 포로 로마노(외관), 대전차 경기장, 트레비 분수, 스페인 계단</p>
@@ -841,8 +845,8 @@
         <h4><span class="place">로마</span>에서 집으로</h4>
         <ul class="plan">
           <li><span class="t soft">오전</span><span>호텔 조식 후 체크아웃, 로마 시내 자유 관광 <span class="tag self">개별</span></span></li>
-          <li><span class="t soft">저녁</span><span>로마 공항으로 이동 <span class="tag self">개별</span><br><span class="note">허니문 특전을 스냅촬영으로 골라 공항 픽업 차량은 없습니다. 국제선이니 출발 3시간 전(19시 무렵)까지 도착하는 것을 권합니다.</span></span></li>
-          <li><span class="t">22:00</span><span>로마 출발, 대한항공 KE932</span></li>
+          <li><span class="t soft">저녁</span><span>로마 공항으로 이동 <span class="tag self">개별</span><br><span class="note">허니문 특전을 스냅촬영으로 골라 공항 픽업 차량은 없습니다. 국제선이니 출발 3시간 전(19시 무렵)까지 도착하는 것을 권합니다. <span class="new">피우미치노 3터미널에서 출발합니다.</span></span></span></li>
+          <li><span class="t">22:00</span><span>로마 출발, 대한항공 KE932 <span class="new">(약 11시간 25분)</span></span></li>
         </ul>
         <div class="meals">조식 호텔, 중식 자유, 석식 기내식</div>
         <a class="plan-link" href="plan.html#d2027-01-08">이날 자유시간·식사 추천 →</a>
@@ -905,10 +909,13 @@
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">여권 유효기간 6개월 이상 확인<span class="by">출발일 기준 6개월 미만이면 출입국과 열차 발권이 안 됩니다.</span></span></li>
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">대한항공 스카이패스 회원 가입<span class="by">출발 전에 가입해야 마일리지가 적립됩니다.</span></span></li>
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">카카오톡 "전화번호로 친구 추가 허용" 켜기<span class="by">현지 가이드와 픽업 연락이 카카오톡으로 옵니다. 친구 관리 설정에서 켜야 하며, 꺼져 있어 생긴 문제는 여행사가 책임지지 않습니다. 현지 유심을 쓰면 출발 전에 여행사에 카카오톡 ID를 보냅니다.</span></span></li>
-      <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">WhatsApp 설치하고 로그인<span class="by">파리 픽업 기사가 WhatsApp이나 문자로 연락합니다. 한국에서 미리 로그인해 둡니다.</span></span></li>
+      <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">WhatsApp 설치하고 로그인<span class="by">파리 픽업 기사가 WhatsApp이나 문자로 연락합니다. 한국에서 미리 로그인해 둡니다. <span class="new">한국 번호(+82)로 인증해야 하며, 인증한 뒤 현지 유심으로 바꾸면 메시지를 못 받을 수 있습니다.</span></span></span></li>
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">유선 이어폰(3.5mm) 챙기기<span class="by">12/30 루브르 투어 수신기에 씁니다. 아이폰 전용·블루투스 이어폰은 안 됩니다.</span></span></li>
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">휴대폰으로 이 페이지를 한 번 열고 홈 화면에 추가<span class="by">한 번 열어 두면 인터넷이 끊겨도 일정과 지도를 볼 수 있습니다.</span></span></li>
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">유로 현금 준비<span class="by">스냅 작가 팁(파리, 베네치아 각 1인 €25)과 도시세(1인 1박 €3~8)는 현장에서 냅니다.</span></span></li>
+      <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what new">호텔 바우처 인쇄해 챙기기<span class="by new">호텔 바우처는 인쇄해서 프런트에 보여 주라고 되어 있습니다. 바우처 PDF는 두 사람 휴대폰에도 저장해 둡니다.</span></span></li>
+      <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what new">카카오톡 채널 @트립컨시어지 추가<span class="by new">여행 중 사고나 항공·열차 문제를 도와주는 채널입니다. 한국에서 미리 추가해 두라고 안내되어 있습니다.</span></span></li>
+      <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what new">여행자 보험 주의점 알아 두기<span class="by new">휴대품은 분실하면 보상되지 않고, 물건 하나당 20만 원까지만 보상됩니다. 보험 기간은 12/28 0시부터 1/9 24시까지입니다.</span></span></li>
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">호텔 체크인용 신용카드 챙기기<span class="by">미니바 등 개인 경비 보증용으로 요구할 수 있으며, 사용하지 않으면 청구되지 않습니다.</span></span></li>
       <li data-due="2026-12-27"><span class="due">출발 전까지</span><span class="what">캐리어는 1인 1개로 꾸리기<span class="by">전용차량 픽업과 이지젯(위탁 23kg) 모두 1인 1개 기준입니다. 더 있으면 여행사에 미리 알려야 합니다.</span></span></li>
     </ul>
@@ -943,7 +950,7 @@
         </ul>
       </div>
     </div>
-    <p class="note" style="margin-top:12px">Trip Concierge Service: 여행 중 사고나 항공·열차 문제가 생기면 현지 매니저가 언어를 도와줍니다. 현지 시간 09:00~18:00에 전화나 카카오톡으로 연락하며, 연락처는 바우처에 있습니다. 항공 지연 등으로 픽업 시각이 바뀌면 바우처의 현지 연락처로 미리 연락해야 하며, 연락 없이 늦으면 환불되지 않습니다.</p>
+    <p class="note" style="margin-top:12px">Trip Concierge Service: 여행 중 사고나 항공·열차 문제가 생기면 현지 매니저가 언어를 도와줍니다. <span class="new">파리·이탈리아 시간 10:00~19:00(런던 시간 09:00~18:00)에만 운영하며, 카카오톡 채널 @트립컨시어지에서 메시지나 보이스톡으로 연락합니다. 맛집·쇼핑·개인 이동 같은 문의는 받지 않습니다.</span> 항공 지연 등으로 픽업 시각이 바뀌면 바우처의 현지 연락처로 미리 연락해야 하며, 연락 없이 늦으면 환불되지 않습니다.</p>
   </section>
 
 

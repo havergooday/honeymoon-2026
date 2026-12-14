@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>신혼여행 준비 체크리스트</title>
+<meta name="theme-color" content="#172033">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+  @font-face {
+    font-family: "Pretendard Variable";
+    src: url("fonts/pretendard-subset.woff2") format("woff2");
+    font-weight: 100 900; font-display: swap;
+  }
+  :root {
+    --paper: #F5F6F8; --card: #FFFFFF; --ink: #172033; --muted: #5D6678; --line: #DCE0E7; --due: #9E2F37;
+    --sans: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.55; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; color: var(--muted); text-decoration: none; font-size: 0.95rem; margin-bottom: 8px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0; font-size: 0.95rem; }
+  .count { margin: 12px 0 0; font-weight: 700; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  ul { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+  li + li { border-top: 1px solid var(--line); }
+  label { display: flex; gap: 12px; padding: 12px 14px; cursor: pointer; align-items: flex-start; }
+  input { width: 22px; height: 22px; margin: 2px 0 0; flex: none; accent-color: var(--ink); }
+  .due { flex: none; min-width: 3.4em; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .what small { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+  li.late .due { color: var(--due); }
+  li.done .what, li.done .due { color: var(--muted); text-decoration: line-through; }
+  li.done .what small { text-decoration: none; }
+  .reset { margin-top: 28px; background: none; border: 0; color: var(--muted); text-decoration: underline; font: inherit; font-size: 0.9rem; cursor: pointer; padding: 8px 0; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="index.html">← 일정으로 돌아가기</a>
+  <h1>신혼여행 준비 체크리스트</h1>
+  <p class="sub">12/28(월) 출발 ~ 1/9(토) 귀국 · 파리 → 베네치아 → 피렌체 → 로마<br>2026-12-14 기준 정리</p>
+  <p class="count" id="count"></p>
+  <div id="list"></div>
+  <button type="button" class="reset" id="reset">체크 모두 지우기</button>
+</main>
+<script>
+// [날짜(MM/DD), 할 일, 덧붙임(줄마다 하나)]
+var LIST = [
+  ["예약", [
+    ["12/16", "로마 1/7 저녁 식당 예약", ["Imàgo·Aroma·Armando는 식당 직접 예약, Roscioli는 공식 사이트(카드 보증)", "1월 초 휴가 가는 곳이 있으니 영업 여부 확인"]],
+    ["12/20", "우피치 1/5(화) 시간 지정 예약", ["온라인 €29(현장 €25, 줄 김). 18:43 열차라 17:30에는 나오기"]],
+    ["12/20", "두오모 쿠폴라 1/4 시간 예약 (오를 경우)", ["두오모 패스 약 €30~35, 19:00 자자 저녁과 겹치지 않게"]],
+    ["12/20", "오페라 가르니에 12/29 자유 관람 예약 (갈 경우)", ["온라인만, 환불 불가, €25"]],
+    ["12/27", "베네치아 1/2 저녁 예약", ["토요일이라 붐비고 1월에 쉬는 식당 많음"]]
+  ]],
+  ["서류·돈", [
+    ["12/16", "여권 유효기간 확인 (두 사람, 출발일 기준 6개월 이상)", ["ETIAS는 아직 시행 전이라 신청 불필요 (지금 신청받는 사이트는 사기)"]],
+    ["12/18", "휴가 신청 마무리, 회사 경조금 신청", ["12/28~1/8, 경조 7일 + 1/8 개인연차"]],
+    ["12/23", "루브르 입장료 송금 요청 확인", ["투어 일주일 전쯤 카톡으로 옴, 1인 €33"]],
+    ["12/24", "유로 현금", ["스냅 작가 팁 파리·베네치아 각 2인 €50", "도시세 1인 1박 €3~8 (피렌체 2박 약 €28)"]],
+    ["12/24", "결제 카드", ["트래블카드, 해외결제 신용카드(호텔 보증용), 두 사람이 나눠 보관"]],
+    ["12/27", "호텔 바우처 인쇄, 바우처·항공권·열차표 PDF 두 사람 휴대폰에 저장", []],
+    ["12/27", "여권 사본·사진", ["종이 사본은 여권과 다른 가방에"]],
+    ["12/27", "여행자 보험 주의점", ["휴대품 분실은 보상 안 됨, 물건 하나당 20만 원까지, 도난 시 현지 경찰 확인서"]]
+  ]],
+  ["앱·연락", [
+    ["12/22", "데이터 정하기 (eSIM·유심·로밍)", ["현지 유심이면 여행사에 카톡 ID 보내기"]],
+    ["12/27", "카카오톡 \"전화번호로 친구 추가 허용\" 켜기", ["설정 → 친구 → 친구 관리"]],
+    ["12/27", "WhatsApp 설치, 한국 번호로 로그인", ["파리 픽업 기사 연락용, 유심 바꾸기 전에"]],
+    ["12/27", "카카오톡 채널 @트립컨시어지 추가", ["현지 10:00~19:00 운영"]],
+    ["12/27", "대한항공 스카이패스 가입", ["출발 전에 해야 적립"]],
+    ["12/27", "여행 페이지 휴대폰 홈 화면에 추가", ["한 번 열면 오프라인 가능"]],
+    ["12/27", "현지 교통 앱", ["RATP(파리), Italo·Trenitalia, AVM·hi!tide Venice(베네치아)"]]
+  ]],
+  ["짐", [
+    ["12/25", "이지젯 추가 수하물 (필요 시)", ["기본은 위탁 23kg + 좌석 아래 가방(45×36×20cm) 1인 1개씩, 기내용 캐리어는 추가 요금"]],
+    ["12/27", "캐리어 1인 1개 (픽업 차량·이지젯 기준)", ["예식 전에 미리 싸 두기"]],
+    ["12/27", "유선 이어폰(3.5mm) 2개", ["12/30 루브르 수신기용, 블루투스 안 됨"]],
+    ["12/27", "겨울 옷과 신발", ["1월 0~11℃·비 잦음, 방수 신발, 작은 우산", "바티칸: 민소매·반바지·짧은 치마·슬리퍼 안 됨, 큰 우산·50cm 넘는 배낭 반입 금지", "파리 스냅(12/29): 웨지힐, 스카프 같은 소품, 작은 가방"]],
+    ["12/27", "멀티 어댑터, 보조배터리는 기내 가방에", ["이탈리아 일부 콘센트 대비"]],
+    ["12/27", "지퍼 달린 크로스백, 상비약", ["소매치기 대비"]]
+  ]],
+  ["이동", [
+    ["12/27", "파업 공지 확인", ["출발 전날, 이동하는 날 아침"]],
+    ["12/28", "인천공항 7시 도착 (KE903 10:05)", ["첫 입국 때 지문·얼굴 등록(EES)으로 줄이 길 수 있음", "파리 픽업 기사는 착륙 후 1시간만 대기"]],
+    ["12/31", "1/1 호텔 → 샤를드골 공항 방법 정하기", ["11:55까지 2터미널, 택시 정액 €56 또는 RER B €14", "전날 베네치아 만조(아쿠아 알타) 예보도 확인"]],
+    ["1/3", "메스트레역 Italo 8902 (10:17)", ["20분 전 도착, 2분 전까지만 탑승"]],
+    ["1/5", "12:00 체크아웃, 짐 맡기고 우피치 → 피렌체 S.M.N역 Italo 9951 (18:43)", ["로마 20:22 도착"]],
+    ["1/8", "체크아웃, 짐 맡기고 관광 → 피우미치노 3터미널 19시 도착", ["KE932 22:00, 공항 픽업 없음"]]
+  ]]
+];
+
+var KEY = "honeymoon-checklist";
+var saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function dueDate(md) { var p = md.split("/"); var m = +p[0]; return new Date(m === 12 ? 2026 : 2027, m - 1, +p[1], 23, 59); }
+
+var now = new Date(), html = "";
+LIST.forEach(function (sec) {
+  html += "<h2>" + esc(sec[0]) + "</h2><ul>";
+  sec[1].forEach(function (it) {
+    var id = it[0] + " " + it[1];
+    var late = dueDate(it[0]) < now;
+    html += '<li data-id="' + esc(id) + '"' + (late ? ' class="late"' : "") + '><label><input type="checkbox"' + (saved[id] ? " checked" : "") + '>' +
+      '<span class="due">' + esc(it[0]) + '</span><span class="what">' + esc(it[1]) +
+      it[2].map(function (n) { return "<small>" + esc(n) + "</small>"; }).join("") + "</span></label></li>";
+  });
+  html += "</ul>";
+});
+var list = document.getElementById("list");
+list.innerHTML = html;
+
+function refresh() {
+  var all = list.querySelectorAll("li"), left = 0;
+  all.forEach(function (li) {
+    var on = li.querySelector("input").checked;
+    li.classList.toggle("done", on);
+    if (!on) left++;
+  });
+  document.getElementById("count").textContent = left ? "남은 일 " + left + "개 / 전체 " + all.length + "개" : "모두 끝냈어요!";
+}
+list.addEventListener("change", function (e) {
+  var li = e.target.closest("li");
+  if (e.target.checked) saved[li.dataset.id] = 1; else delete saved[li.dataset.id];
+  try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (err) {}
+  refresh();
+});
+document.getElementById("reset").addEventListener("click", function () {
+  if (!confirm("체크 표시를 모두 지울까요?")) return;
+  saved = {};
+  try { localStorage.removeItem(KEY); } catch (err) {}
+  list.querySelectorAll("input").forEach(function (i) { i.checked = false; });
+  refresh();
+});
+refresh();
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
+</script>
+</body>
+</html>

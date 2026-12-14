@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>가기 전에 읽어 두기 — 파리에서 로마까지</title>
+<meta name="theme-color" content="#172033">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/noto-serif-kr-subset.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Pretendard Variable"; src: url("fonts/pretendard-subset.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; src: url("fonts/noto-serif-kr-subset.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+  :root {
+    --wall: #E9EAE6;      /* 전시실 벽 */
+    --label: #FFFFFF;     /* 작품 설명표 */
+    --ink: #172033;
+    --muted: #5A6273;
+    --line: #CFD3CC;
+    --paris: #34508F; --venezia: #157F86; --firenze: #A0721A; --roma: #9E2F37;
+    --c: var(--ink);
+    --serif: "Noto Serif KR", "Apple SD Gothic Neo", serif;
+    --sans: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  .c-paris { --c: var(--paris); } .c-venezia { --c: var(--venezia); } .c-firenze { --c: var(--firenze); } .c-roma { --c: var(--roma); }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--wall); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--c); outline-offset: 2px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+  /* 머리 */
+  header.top { padding-top: 22px; padding-bottom: 8px; }
+  .back { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+  h1 { font-family: var(--serif); font-weight: 900; font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1.18; letter-spacing: -0.02em; margin: 18px 0 12px; }
+  .lead { font-family: var(--serif); font-size: 1.08rem; line-height: 1.85; max-width: 34em; margin: 0 0 6px; }
+  .lead-note { color: var(--muted); font-size: 0.9rem; margin: 0; }
+
+  /* 도시 탭 */
+  nav.tabs { position: sticky; top: 0; z-index: 5; background: rgba(233, 234, 230, 0.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); margin-top: 24px; }
+  nav.tabs ol { list-style: none; margin: 0 auto; padding: 0 20px; max-width: 860px; display: grid; grid-template-columns: repeat(4, 1fr); }
+  nav.tabs a { display: block; padding: 14px 0 12px; text-decoration: none; border-bottom: 4px solid transparent; font-family: var(--serif); font-weight: 700; color: var(--muted); }
+  nav.tabs a span { display: block; font-family: var(--sans); font-weight: 400; font-size: 0.82rem; }
+  nav.tabs a[aria-current="true"] { color: var(--c); border-bottom-color: var(--c); }
+
+  /* 도시 */
+  section.city { display: none; padding: 34px 0 20px; }
+  section.city.on { display: block; }
+  .city-intro { font-family: var(--serif); font-size: 1.06rem; line-height: 1.9; max-width: 36em; margin: 0 0 18px; }
+  .words { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0; margin: 0 0 8px; border-top: 1px solid var(--line); }
+  .words div { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+  .words dt { font-family: var(--serif); font-weight: 700; color: var(--c); }
+  .words dd { margin: 0; font-size: 0.92rem; color: var(--muted); }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 20px 0 0; padding: 0; list-style: none; font-size: 0.95rem; }
+  .jump a { color: var(--c); text-underline-offset: 3px; }
+
+  /* 명소 */
+  article.sight { margin-top: 56px; padding-top: 22px; border-top: 3px solid var(--c); }
+  .s-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .s-head h2 { font-family: var(--serif); font-weight: 900; font-size: 1.7rem; line-height: 1.25; margin: 0; }
+  .s-local { font-family: var(--serif); font-style: italic; color: var(--muted); }
+  .when { display: inline-block; margin-top: 8px; padding: 2px 10px; border-radius: 999px; background: var(--c); color: #fff; font-size: 0.82rem; font-weight: 700; }
+  .s-photo { margin: 18px 0 0; }
+  .s-photo img { display: block; width: 100%; height: auto; max-height: 380px; object-fit: cover; border-radius: 2px; }
+  .s-photo figcaption, .cap-credit { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
+  .history p { font-family: var(--serif); font-size: 1.02rem; line-height: 1.95; max-width: 36em; margin: 16px 0 0; }
+  h3 { font-size: 1rem; font-weight: 800; margin: 30px 0 10px; color: var(--c); }
+
+  /* 작품 설명표 */
+  .labels { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+  .lab { background: var(--label); padding: 0 0 14px; box-shadow: 0 1px 0 var(--line); }
+  .lab img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #d9dbd5; }
+  .lab .in { padding: 12px 14px 0; }
+  .lab h4 { font-family: var(--serif); font-weight: 700; font-size: 1.05rem; margin: 0; line-height: 1.4; }
+  .lab .sub { font-size: 0.82rem; color: var(--muted); margin: 2px 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  .lab p { font-size: 0.93rem; line-height: 1.65; margin: 0; }
+  .lab .cap-credit { padding: 6px 14px 0; overflow-wrap: anywhere; }
+
+  /* 이야기 */
+  .stories { margin: 0; padding: 0; list-style: none; }
+  .stories li { font-family: var(--serif); line-height: 1.85; padding: 4px 0 4px 18px; border-left: 3px solid var(--c); margin: 0 0 14px; max-width: 38em; }
+
+  /* 팁 */
+  .tips { margin: 0; padding: 14px 18px; list-style: none; background: var(--label); max-width: 42em; }
+  .tips li { padding: 6px 0 6px 24px; position: relative; font-size: 0.96rem; }
+  .tips li + li { border-top: 1px dashed var(--line); }
+  .tips li::before { content: ""; position: absolute; left: 2px; top: 14px; width: 10px; height: 10px; border: 2px solid var(--c); border-radius: 2px; }
+
+  details.src { margin-top: 18px; font-size: 0.85rem; color: var(--muted); }
+  details.src summary { cursor: pointer; }
+  details.src ul { margin: 6px 0 0; padding-left: 18px; }
+  details.src a { word-break: break-all; }
+
+  footer { padding: 40px 0 60px; color: var(--muted); font-size: 0.85rem; }
+  .loading { padding: 40px 0; color: var(--muted); }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    nav.tabs a { font-size: 0.95rem; }
+    .s-head h2 { font-size: 1.45rem; }
+  }
+  @media print { nav.tabs, .back, .jump { display: none; } section.city { display: block; } }
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <a class="back" href="index.html">← 일정으로 돌아가기</a>
+  <h1>가기 전에 읽어 두기</h1>
+  <p class="lead">같은 그림도 사연을 알고 보면 다르게 보입니다. 투어 코스와 자유 일정에 들어 있는 명소의 역사와 꼭 볼 것, 얽힌 이야기, 현장 팁을 도시별로 모았습니다.</p>
+  <p class="lead-note" id="checked"></p>
+</header>
+
+<nav class="tabs" aria-label="도시 고르기">
+  <ol id="tabs"></ol>
+</nav>
+
+<main class="wrap" id="main"><p class="loading">불러오는 중입니다…</p></main>
+
+<footer class="wrap" id="foot"></footer>
+
+<script>
+var CITY = { paris: "파리", venezia: "베네치아", firenze: "피렌체", roma: "로마" };
+var ORDER = ["paris", "venezia", "firenze", "roma"];
+
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+function sightHtml(s) {
+  var h = '<article class="sight" id="' + esc(s.id) + '"><div class="s-head"><h2>' + esc(s.name) + '</h2>' +
+    (s.local ? '<span class="s-local" lang="' + (s.lang || "") + '">' + esc(s.local) + "</span>" : "") + "</div>" +
+    (s.when ? '<span class="when">' + esc(s.when) + "</span>" : "");
+  if (s.photo) h += '<figure class="s-photo"><img src="' + esc(s.photo) + '" alt="' + esc(s.name) + '" loading="lazy"></figure>';
+  if (s.history && s.history.length) h += '<div class="history">' + s.history.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>";
+  if (s.highlights && s.highlights.length) {
+    h += "<h3>꼭 볼 것</h3><div class=\"labels\">" + s.highlights.map(function (x) {
+      return '<div class="lab">' + (x.img ? '<img src="' + esc(x.img) + '" alt="' + esc(x.title) + '" loading="lazy">' : "") +
+        '<div class="in"><h4>' + esc(x.title) + "</h4>" + (x.sub ? '<p class="sub">' + esc(x.sub) + "</p>" : "") + "<p>" + esc(x.text) + "</p></div>" +
+        (x.img && (x.credit || x.credit_u) ? '<div class="cap-credit">' + esc(x.credit || "") + (x.credit_u ? ' <a href="' + esc(x.credit_u) + '" target="_blank" rel="noopener">원본</a>' : "") + "</div>" : "") + "</div>";
+    }).join("") + "</div>";
+  }
+  if (s.stories && s.stories.length) h += '<h3>얽힌 이야기</h3><ul class="stories">' + s.stories.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>";
+  if (s.tips && s.tips.length) h += '<h3>가서 챙길 것</h3><ul class="tips">' + s.tips.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>";
+  if (s.sources && s.sources.length) h += '<details class="src"><summary>출처 ' + s.sources.length + "곳</summary><ul>" + s.sources.map(function (x) {
+    return '<li><a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t || x.u) + "</a></li>"; }).join("") + "</ul></details>";
+  return h + "</article>";
+}
+
+function render(D) {
+  var cities = ORDER.filter(function (c) { return D.cities[c]; });
+  document.getElementById("tabs").innerHTML = cities.map(function (c) {
+    return '<li class="c-' + c + '"><a href="#' + c + '" data-city="' + c + '">' + CITY[c] + "<span>" + D.cities[c].sights.length + "곳</span></a></li>";
+  }).join("");
+  document.getElementById("main").innerHTML = cities.map(function (c) {
+    var C = D.cities[c];
+    return '<section class="city c-' + c + '" id="' + c + '" aria-label="' + CITY[c] + '"><p class="city-intro">' + esc(C.intro) + "</p>" +
+      (C.words && C.words.length ? '<dl class="words">' + C.words.map(function (w) { return "<div><dt>" + esc(w.term) + "</dt><dd>" + esc(w.meaning) + "</dd></div>"; }).join("") + "</dl>" : "") +
+      '<ul class="jump">' + C.sights.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + esc(s.name) + "</a></li>"; }).join("") + "</ul>" +
+      C.sights.map(sightHtml).join("") + "</section>";
+  }).join("");
+  document.getElementById("checked").textContent = D.checked ? D.checked + " 기준으로 인터넷 자료를 찾아 정리했습니다. 요금·운영 시간은 바뀔 수 있으니 가기 전에 공식 사이트에서 다시 확인하세요." : "";
+  document.getElementById("foot").innerHTML = esc(D.foot || "");
+
+  // 탭: 주소의 #도시 또는 #명소를 보고 해당 도시를 연다
+  function cityOf(hash) {
+    var id = (hash || "").replace("#", "");
+    if (CITY[id] && D.cities[id]) return id;
+    var el = id && document.getElementById(id);
+    var sec = el && el.closest && el.closest("section.city");
+    return sec ? sec.id : cities[0];
+  }
+  function show(c, scrollTo) {
+    document.querySelectorAll("section.city").forEach(function (s) { s.classList.toggle("on", s.id === c); });
+    document.querySelectorAll("nav.tabs a").forEach(function (a) { a.setAttribute("aria-current", a.dataset.city === c ? "true" : "false"); });
+    document.querySelector("nav.tabs").className = "tabs c-" + c;
+    if (scrollTo) { var el = document.getElementById(scrollTo); if (el) el.scrollIntoView(); }
+  }
+  window.addEventListener("hashchange", function () { var id = location.hash.slice(1); var c = cityOf(location.hash); show(c, CITY[id] ? null : id); if (CITY[id]) window.scrollTo(0, document.querySelector("nav.tabs").offsetTop); });
+  var id0 = location.hash.slice(1);
+  show(cityOf(location.hash), id0 && !CITY[id0] ? id0 : null);
+}
+
+fetch("data/know.json").then(function (r) { return r.json(); }).then(render).catch(function () {
+  document.getElementById("main").innerHTML = '<p class="loading">내용을 불러오지 못했습니다. 인터넷에 연결한 뒤 다시 열어 주세요.</p>';
+});
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(function () {});
+</script>
+</body>
+</html>
