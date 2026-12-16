@@ -144,8 +144,9 @@
        "title": "나폴레옹 3세 아파트",
        "sub": "Appartements Napoléon III · 1850~1860년대 · 리슐리외관 1층",
        "text": "제2제정 시대 국무부 응접실로 꾸민 방들로, 붉은 벨벳과 금박, 거대한 샹들리에가 그대로 남아 있습니다. 궁전이었던 루브르의 화려함을 가장 실감 나게 보여 주는 곳이라 커플 사진 배경으로도 인기가 많습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/louvre-13.jpg",
+       "credit": "Fred Romero, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Napoleon_III_apartments_(31064723230).jpg"
       }
      ],
      "stories": [
@@ -246,15 +247,17 @@
        "title": "복원된 내부",
        "sub": "화재 뒤 새로 씻어낸 석재",
        "text": "수백 년 그을음을 걷어내 밝은 크림색 돌이 드러났습니다. 화재 전보다 성당 안이 훨씬 환하다는 평이 많습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/notre-dame-1.jpg",
+       "credit": "The wub, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Notre_Dame_interior_2025-09-02_-_01.jpg"
       },
       {
        "title": "가시면류관",
        "sub": "성 루이 왕이 들여온 성유물",
        "text": "화재 때 구조되어 루브르에 보관되었다가 2024년 12월 13일 성당으로 돌아왔습니다. 이 성유물을 모시려고 지은 곳이 바로 근처 생트샤펠입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/notre-dame-2.jpg",
+       "credit": "Luistxo, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Notre_dame_reliquia_santa_corona_de_espinas.jpg"
       },
       {
        "title": "종탑",
@@ -269,7 +272,8 @@
        "sub": "2027년 2월 2일까지",
        "text": "프로방스 아를 지방의 산통 인형으로 꾸민 구유가 무료로 전시됩니다.",
        "img": "",
-       "credit": ""
+       "credit": "",
+       "link": "https://www.google.com/search?tbm=isch&q=cr%C3%A8che%20Notre-Dame%20de%20Paris%20santons%20Arles%202026"
       }
      ],
      "stories": [
@@ -330,15 +334,17 @@
        "title": "서쪽 장미창",
        "sub": "15세기 말, 지름 약 9m",
        "text": "요한계시록 장면 89개가 담겨 있습니다. 오후 햇빛이 들 때 가장 아름답습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sainte-chapelle-2.jpg",
+       "credit": "Gerda Arendt, CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Sainte-Chapelle,_Paris,_upper_chapel_rose.jpg"
       },
       {
        "title": "아래층 예배당",
        "sub": "궁정 사람들의 예배 공간",
        "text": "위층은 왕실 전용, 아래층은 신하와 병사들의 공간이었습니다. 파란 바탕에 금색 백합 문양 천장이 인상적입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sainte-chapelle-3.jpg",
+       "credit": "Benh LIEU SONG, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Ste_Chapelle_Basse_s.jpg"
       }
      ],
      "stories": [
@@ -387,14 +393,16 @@
        "sub": "해가 진 뒤 매시 정각 5분",
        "text": "약 2만 개의 전구가 매시 정각에 5분 동안 반짝입니다. 2000년 새천년 축하 때 설치된 조명입니다.",
        "img": "",
-       "credit": ""
+       "credit": "",
+       "link": "https://www.toureiffel.paris/en/the-monument/lighting"
       },
       {
        "title": "꼭대기층 에펠의 방",
        "sub": "정상 276m",
        "text": "에펠이 손님을 맞던 작은 개인 공간이 꼭대기에 남아 있습니다. 토머스 에디슨도 이곳을 찾았습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/eiffel-3.jpg",
+       "credit": "Serge Melki, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Gustaves_Apartment_-_Eiffel_(3384390462).jpg"
       }
      ],
      "stories": [
@@ -448,22 +456,25 @@
        "title": "옥상 전망대",
        "sub": "계단 284개",
        "text": "에펠탑과 샹젤리제, 멀리 라데팡스의 신개선문까지 한 줄로 보입니다. 12개 대로가 별처럼 퍼지는 모습은 위에서만 보입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/arc-1.jpg",
+       "credit": "ASaber91, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:View_from_the_Arc_de_Triomphe.jpg"
       },
       {
        "title": "라 마르세예즈 부조",
        "sub": "프랑수아 뤼드 작 「1792년 의용군의 출정」",
        "text": "샹젤리제 쪽을 바라보는 남쪽 기둥의 조각입니다. 외치는 날개 달린 여신이 인상적입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/arc-2.jpg",
+       "credit": "Gerd Eichmann, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Paris-Arc_de_Triomphe-106-Le_Depart_des_volontaires_de_1792-Francois_Rude-2017-gje.jpg"
       },
       {
        "title": "샹젤리제 크리스마스 조명",
        "sub": "가로수 조명",
        "text": "연말에는 가로수마다 조명이 걸려 개선문까지 빛의 길이 이어집니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/arc-3.jpg",
+       "credit": "Tangopaso, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Illuminations_de_No%C3%ABl_2024_des_Champs-%C3%89lys%C3%A9es.jpg"
       }
      ],
      "stories": [
@@ -512,22 +523,25 @@
        "title": "황금 페가수스 기둥",
        "sub": "네 모서리의 금빛 '명성의 여신'상",
        "text": "다리 양 끝 기둥 위에서 날개 달린 말과 여신이 금빛으로 빛납니다. 흐린 날에도 사진이 화사하게 나옵니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/alexandre-1.jpg",
+       "credit": "Unknown photographer, CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:P%C3%A9gase_tenu_par_la_Renomm%C3%A9e_de_la_Guerre.jpg"
       },
       {
        "title": "센강과 네바강의 님프",
        "sub": "다리 중앙 부조",
        "text": "파리의 센강과 상트페테르부르크의 네바강을 나란히 새겨 두 나라의 동맹을 표현했습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/alexandre-2.jpg",
+       "credit": "Zairon, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Paris_Pont_Alexandre-III_Nymphes_de_la_Seine_2.jpg"
       },
       {
        "title": "아르누보 가로등",
        "sub": "다리 위 장식 조명",
        "text": "아기 천사와 꽃 장식이 붙은 가로등이 줄지어 있어 커플 사진 배경으로 사랑받습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/alexandre-3.jpg",
+       "credit": "Thesupermat, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Lampadaire_du_pont_Alexandre_III_-_004.JPG"
       }
      ],
      "stories": [
@@ -560,29 +574,33 @@
        "title": "론강의 별이 빛나는 밤",
        "sub": "빈센트 반 고흐, 1888",
        "text": "아를의 강변에서 그린 밤 풍경으로, 강물에 비친 가스등 불빛과 산책하는 연인이 함께 그려져 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/orsay-1.jpg",
+       "credit": "Vincent van Gogh, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg"
       },
       {
        "title": "물랭 드 라 갈레트의 무도회",
        "sub": "피에르 오귀스트 르누아르, 1876",
        "text": "몽마르트르 야외 무도장의 햇살과 사람들의 즐거움을 담았습니다. 몽마르트르에 간다면 그 장소를 떠올려 보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/orsay-2.jpg",
+       "credit": "Pierre-Auguste Renoir, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg"
       },
       {
        "title": "올랭피아",
        "sub": "에두아르 마네, 1863",
        "text": "발표 당시 큰 스캔들을 일으킨 그림으로, 현대 미술의 출발점으로 꼽힙니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/orsay-3.jpg",
+       "credit": "Édouard Manet, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg"
       },
       {
        "title": "역 시절의 대형 시계",
        "sub": "본관 홀",
        "text": "기차역 시절 시계가 그대로 남아 있어 건물의 역사를 보여 줍니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/orsay-4.jpg",
+       "credit": "Ibex73, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Grande_Horloge_int%C3%A9rieure_de_la_Gare_d'Orsay_(Paris)_2023.jpg"
       }
      ],
      "stories": [
@@ -625,22 +643,25 @@
        "title": "대계단",
        "sub": "Grand Escalier",
        "text": "흰 대리석 계단이 두 갈래로 갈라지며 대연회실로 이어집니다. 신혼 커플 사진의 단골 배경입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/garnier-1.jpg",
+       "credit": "Benh LIEU SONG, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Opera_Garnier_Grand_Escalier.jpg"
       },
       {
        "title": "대연회실",
        "sub": "Grand Foyer",
        "text": "금빛 거울과 천장화로 가득한 긴 홀로, 베르사유 거울의 방에 비유됩니다. 이번 시즌에는 크리스마스트리가 놓여 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/garnier-2.jpg",
+       "credit": "Miguel Hermoso Cuesta, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Garnier_Grand_Foyer_03.JPG"
       },
       {
        "title": "샤갈 천장화와 대형 샹들리에",
        "sub": "1964년 · 7톤",
        "text": "1964년 샤갈이 오페라 작곡가 14명의 작품 장면으로 천장을 그렸습니다. 다만 리허설이 있으면 객석은 예고 없이 닫힙니다.",
        "img": "",
-       "credit": ""
+       "credit": "",
+       "link": "https://www.google.com/search?tbm=isch&q=Chagall%20plafond%20Op%C3%A9ra%20Garnier%20lustre"
       }
      ],
      "stories": [
@@ -684,22 +705,25 @@
        "title": "돔 전망대",
        "sub": "약 300계단, 엘리베이터 없음",
        "text": "높이 83m 돔에서 파리 시내를 360도로 내려다봅니다. 맑은 날에는 약 30km 떨어진 곳까지 보입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sacre-coeur-1.jpg",
+       "credit": "Pline, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Nord_est_paris_vu_depuis_le_dome_du_Sacr%C3%A9_Coeur_DSC_0239.JPG"
       },
       {
        "title": "제단 뒤 모자이크",
        "sub": "475㎡, 1923년",
        "text": "세계에서 손꼽히게 큰 모자이크 가운데 하나로, 팔을 벌린 그리스도가 성당 안을 내려다봅니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sacre-coeur-2.jpg",
+       "credit": "Octave 444, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Sacr%C3%A9-C%C5%93ur_de_J%C3%A9sus_Montmartre_mosa%C3%AFque.jpg"
       },
       {
        "title": "사부아야르드 종",
        "sub": "약 19톤",
        "text": "프랑스에서 가장 무거운 종으로 알려진 거대한 종이 종탑에 걸려 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sacre-coeur-3.jpg",
+       "credit": "Unidentified photographer (George Eastman House), Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:PARIS_-_La_Basilique_du_Sacr%C3%A9-Coeur_de_Montmartre_et_la_Savoyarde.jpg"
       }
      ],
      "stories": [
@@ -914,22 +938,25 @@
        "title": "카 포스카리",
        "sub": "Ca' Foscari",
        "text": "운하가 크게 굽는 지점의 15세기 고딕 궁전입니다. 지금은 베네치아 대학교 건물로 쓰입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/canal-grande-2.jpg",
+       "credit": "Wolfgang Moroder, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Palazzo_Ca_Foscari_facciata_Canal_Grande.jpg"
       },
       {
        "title": "폰다코 데이 테데스키",
        "sub": "Fondaco dei Tedeschi",
        "text": "리알토 다리 옆 옛 독일 상인 숙소 겸 창고입니다. 공화국은 외국 상인을 이곳에 모아 숙박과 거래를 관리했습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/canal-grande-3.jpg",
+       "credit": "Wolfgang Moroder, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Fondaco_dei_Tedeschi_Canal_Grande_Venezia.jpg"
       },
       {
        "title": "밤의 운하",
        "sub": "야간 풍경",
        "text": "밤에는 궁전 창문 불빛이 물에 비쳐 낮과 전혀 다른 분위기입니다. 사람도 적어 배 앞쪽 바깥 좌석을 잡기 쉽습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/canal-grande-4.jpg",
+       "credit": "Mike Norton, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Venice_Grand_Canal_at_Night_(7362683232).jpg"
       }
      ],
      "stories": [
@@ -981,15 +1008,17 @@
        "title": "역 앞 계단의 첫 장면",
        "sub": "대운하와의 첫 만남",
        "text": "역 문을 나서는 순간 눈앞에 대운하와 초록 돔의 산 시메오네 피콜로 성당이 펼쳐집니다. 베네치아 여행 사진 1순위 장소입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/santa-lucia-1.jpg",
+       "credit": "Derbrauni, CC BY 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Canal_Grande_at_Stazione_di_Venezia_Santa_Lucia.jpg"
       },
       {
        "title": "바포레토 정류장 Ferrovia",
        "sub": "교통 허브",
        "text": "역 바로 앞 선착장에 바포레토 8개 노선이 섭니다. 대운하 1번·2번 노선을 여기서 탑니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/santa-lucia-2.jpg",
+       "credit": "Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Vaporetto_stop_Ferrovia_Venezia_07_2017_4251.jpg"
       }
      ],
      "stories": [
@@ -1024,22 +1053,25 @@
        "title": "단일 아치 돌다리",
        "sub": "1591년 완공",
        "text": "폭 약 22.9m, 경간 약 31.8m의 아치 하나로 운하를 건넙니다. 다리 위 양쪽에 상점이 줄지어 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/rialto-1.jpg",
+       "credit": "kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg"
       },
       {
        "title": "리알토 시장",
        "sub": "Pescheria · Erbaria",
        "text": "다리 북서쪽에 생선 시장(페스케리아)과 채소·과일 시장(에르바리아)이 있습니다. 베네치아 사람들의 부엌 역할을 해 온 곳입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/rialto-2.jpg",
+       "credit": "Didier Descouens, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Pescheria_Venezia.jpg"
       },
       {
        "title": "다리 위 전망",
        "sub": "대운하 포토 스팟",
        "text": "다리 양 옆 난간에서 대운하가 굽어 흐르는 모습이 가장 잘 보입니다. 스냅 촬영 명소입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/rialto-3.jpg",
+       "credit": "Wolfgang Moroder, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Canal_Grande_from_Rialto_bridge_SW.jpg"
       }
      ],
      "stories": [
@@ -1103,15 +1135,17 @@
        "title": "로자 데이 카발리",
        "sub": "정면 테라스",
        "text": "박물관 입장권으로 성당 정면 테라스에 나갈 수 있습니다. 복제 말 옆에서 산마르코 광장을 내려다보는 전망이 훌륭합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/san-marco-3.jpg",
+       "credit": "Gary Houston, CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Basilica-di-San-Marco-horses-20050524-031.jpg"
       },
       {
        "title": "종탑 전망대",
        "sub": "Campanile",
        "text": "1962년 설치된 엘리베이터로 약 30초 만에 종루에 오릅니다. 석호와 섬들, 맑은 날에는 알프스까지 보입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/san-marco-4.jpg",
+       "credit": "Joanbanjo, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Ciutat_de_Ven%C3%A8cia_des_del_campanar_de_sant_Marc.JPG"
       }
      ],
      "stories": [
@@ -1177,29 +1211,33 @@
        "title": "대평의회의 방",
        "sub": "Sala del Maggior Consiglio",
        "text": "약 53×25m로 유럽에서 가장 큰 방 중 하나입니다. 벽면을 틴토레토의 「천국」(1588~1592)이 채우는데, 세계에서 가장 폭이 넓은 캔버스 그림으로 꼽힙니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ducale-1.jpg",
+       "credit": "Armin Kleiner, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Venice,_Palazzo_Ducale,_Sala_del_Mag._Consiglio_2.jpg"
       },
       {
        "title": "거인의 계단",
        "sub": "Scala dei Giganti",
        "text": "도제 대관식이 열린 계단입니다. 1567년부터 산소비노의 마르스와 넵투누스 조각이 지키며, 바다와 육지에 걸친 베네치아의 힘을 상징합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ducale-2.jpg",
+       "credit": "Andraszy, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Scala_dei_Giganti_totale.jpg"
       },
       {
        "title": "포르타 델라 카르타",
        "sub": "Porta della Carta",
        "text": "1438~1442년 조반니·바르톨로메오 본 부자가 만든 화려한 고딕 정문입니다. 투어 중 외관에서 꼭 보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ducale-3.jpg",
+       "credit": "Didier Descouens, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducale_(Venice)_-_Porta_della_carta.jpg"
       },
       {
        "title": "사자의 입",
        "sub": "Bocca di Leone",
        "text": "벽에 뚫린 사자 얼굴 모양 투서함입니다. 시민들이 익명 고발장을 넣던 곳으로, 공화국의 감시 체계를 보여 줍니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ducale-4.jpg",
+       "credit": "Didier Descouens, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:(Venice)_Bocca_di_Leone_in_the_Doge's_Palace.jpg"
       }
      ],
      "stories": [
@@ -1252,8 +1290,9 @@
        "title": "카노니카 다리에서 보기",
        "sub": "Ponte della Canonica · Ponte della Paglia",
        "text": "바깥에서는 해안 쪽 파질리아 다리에서 보는 것이 정석입니다. 두칼레 궁전 내부 관람 동선에서는 다리 안을 직접 건너게 됩니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sospiri-2.jpg",
+       "credit": "Armin Kleiner, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Venice,_Ponte_dei_Sospiri_from_south.jpg"
       }
      ],
      "stories": [
@@ -1303,15 +1342,17 @@
        "title": "페로",
        "sub": "Ferro · 뱃머리 쇠장식",
        "text": "뱃머리의 빗 모양 쇠장식입니다. 앞쪽 이빨 6개는 6개 세스티에레, 뒤로 튀어나온 하나는 주데카 섬을 뜻한다는 이야기가 유명합니다. 다만 근거 없는 민간 해석이며, 사공의 무게와 균형을 맞추는 실용적 역할도 합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/gondola-2.jpg",
+       "credit": "Abxbay, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Gondola_-_ferro_01.jpg"
       },
       {
        "title": "포르콜라",
        "sub": "Forcola · 노걸이",
        "text": "복잡하게 굽은 나무 노걸이입니다. 노를 거는 위치에 따라 전진, 회전, 감속, 후진, 정지를 할 수 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/gondola-3.jpg",
+       "credit": "Sbisolo, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Forcola_di_gondola_veneziana.jpg"
       }
      ],
      "stories": [
@@ -1366,15 +1407,17 @@
        "title": "주 제단의 성모 이콘",
        "sub": "Panagia Mesopantitissa",
        "text": "1669년 크레타섬 칸디아에서 옮겨 온 비잔틴 성모자 이콘이 주 제단에 모셔져 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/salute-2.jpg",
+       "credit": "Unknown Cretan icon painter, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Unknown_painter_-_The_Madonna_della_Salute_-_WGA23479.jpg"
       },
       {
        "title": "성구실의 명화",
        "sub": "티치아노 · 틴토레토",
        "text": "성구실(유료)에 티치아노와 틴토레토의 작품이 있습니다. 틴토레토의 「가나의 혼인 잔치」가 대표작입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/salute-3.jpg",
+       "credit": "Jacopo Tintoretto, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_-_Marriage_at_Cana_-_WGA22470.jpg"
       }
      ],
      "stories": [
@@ -1426,15 +1469,17 @@
        "title": "폭풍",
        "sub": "조르조네",
        "text": "번개 치는 하늘 아래 군인과 아기에게 젖을 먹이는 여인을 그린 수수께끼 같은 작품입니다. 무엇을 그렸는지 지금도 해석이 분분합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/accademia-ve-2.jpg",
+       "credit": "Giorgione, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Accademia_-_La_tempesta_-_Giorgione.jpg"
       },
       {
        "title": "피에타",
        "sub": "티치아노",
        "text": "티치아노가 생애 마지막에 그린 작품입니다. 거칠고 어두운 붓질에서 노화가의 깊은 감정이 느껴집니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/accademia-ve-3.jpg",
+       "credit": "Titian, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Accademia_-_Piet%C3%A0_by_Titian.jpg"
       }
      ],
      "stories": [
@@ -1482,15 +1527,17 @@
        "title": "레이스 같은 고딕 정면",
        "sub": "대운하에서 보기",
        "text": "바포레토 1번을 타고 지나가며 보는 정면이 가장 아름답습니다. 뾰족 아치와 사엽 장식 창이 겹겹이 이어집니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ca-doro-1.jpg",
+       "credit": "Wolfgang Moroder, CC BY 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_Venezia_facciata_Canal_Grande.jpg"
       },
       {
        "title": "만테냐의 성 세바스티아노",
        "sub": "프란케티 미술관 대표작",
        "text": "화살을 맞은 성인을 그린 만테냐의 후기작입니다. 미술관이 다시 열면 꼭 봐야 할 작품입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ca-doro-2.jpg",
+       "credit": "Wolfgang Moroder, CC BY 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_San_Sebastiano_Mantegna_Venezia.jpg"
       }
      ],
      "stories": [
@@ -1540,15 +1587,17 @@
        "title": "무라노 유리 공방",
        "sub": "유리 불기 시연",
        "text": "섬 곳곳 공방에서 유리 불기 시연을 볼 수 있습니다. 밀레피오리(천 개의 꽃) 무늬와 샹들리에가 대표적입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/isole-2.jpg",
+       "credit": "Miguel Mendez, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Glass_blowing_in_the_Murano_island_(14023312236).jpg"
       },
       {
        "title": "부라노의 기울어진 종탑",
        "sub": "산 마르티노 성당",
        "text": "눈에 띄게 기울어진 산 마르티노 성당 종탑이 섬의 랜드마크입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/isole-3.jpg",
+       "credit": "Didier Descouens, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:San_Martino_(Burano)_Campanile.jpg"
       }
      ],
      "stories": [
@@ -1627,15 +1676,17 @@
        "title": "브루넬레스키의 쿠폴라",
        "sub": "463계단, 엘리베이터 없음",
        "text": "돔 안쪽 두 겹 껍질 사이의 좁은 계단으로 올라갑니다. 중간에 바사리와 추카리가 그린 「최후의 심판」 천장화를 바로 아래에서 볼 수 있습니다. 정상에서는 붉은 지붕의 바다 같은 피렌체 시내가 내려다보입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/duomo-1.jpg",
+       "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi's_Dome_of_Florence_Cathedral.jpg"
       },
       {
        "title": "조토의 종탑",
        "sub": "414계단",
        "text": "돔과 높이가 비슷해서, 종탑에 오르면 돔을 정면으로 보며 사진을 찍을 수 있습니다. 현재 대규모 복원 공사 중이라 전망이 일부 가려질 수 있지만 꼭대기 테라스는 열려 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/duomo-2.jpg",
+       "credit": "Acediscovery, CC BY 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Giotto-Campanile-Florence-Italy-2012.jpg"
       },
       {
        "title": "세례당의 ‘천국의 문’",
@@ -1649,8 +1700,9 @@
        "title": "대성당 내부",
        "sub": "무료 입장",
        "text": "대성당 본당은 무료입니다. 밖의 화려함에 비해 내부는 소박해서 놀라는 분이 많습니다. 돔 아래에 서서 천장화를 올려다보는 것만으로도 충분히 가치가 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/duomo-4.jpg",
+       "credit": "Dimitris Kamaras, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_(Duomo),_Florence_(26070271124).jpg"
       }
      ],
      "stories": [
@@ -1740,8 +1792,9 @@
        "title": "황금방울새의 성모",
        "sub": "Madonna del Cardellino · 라파엘로 · 1506년 이전 · 전시실 A38",
        "text": "1506년 피렌체 상인 로렌초 나시의 결혼 선물로 그려졌습니다. 어린 요한이 아기 예수에게 내미는 황금방울새는 훗날의 수난을 예고합니다. 1547년 산사태로 집이 무너져 그림이 17조각으로 부서졌다가 복원된 사연이 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/uffizi-5.jpg",
+       "credit": "Raphael, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_Madonna_del_Cardellino_-_Google_Art_Project.jpg"
       },
       {
        "title": "우르비노의 비너스",
@@ -1763,22 +1816,25 @@
        "title": "바쿠스",
        "sub": "Bacco · 카라바조 · 1598년경 · 전시실 D32",
        "text": "술에 취해 멍한 표정의 술의 신이 와인 잔을 건넵니다. 앞쪽 과일 바구니는 그 자체로 훌륭한 정물화입니다. 1913년 미술관 수장고에서 발견되어 카라바조 작품으로 확인되었습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/uffizi-8.jpg",
+       "credit": "Caravaggio, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Bacchus-Caravaggio_(1598).jpg"
       },
       {
        "title": "우르비노 공작 부부 초상",
        "sub": "Federico da Montefeltro e Battista Sforza · 피에로 델라 프란체스카 · 1473~1475년경 · 전시실 A25",
        "text": "부부가 옆얼굴로 마주 보고 있습니다. 옆모습은 생김새를 정확히 담으면서 감정은 드러내지 않는 방식입니다. 부인의 창백한 얼굴은 그녀가 1472년 세상을 떠난 뒤 그려졌다는 근거로 봅니다. 패널 뒷면의 개선 행렬 그림도 놓치지 마세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/uffizi-9.jpg",
+       "credit": "사진: 원본 페이지 참조, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Double_portrait_of_the_Dukes_of_Urbino.jpg"
       },
       {
        "title": "옹니산티의 마에스타",
        "sub": "Maestà di Ognissanti · 조토 · 1300~1305년경 · 전시실 A4",
        "text": "높이 3m가 넘는 금빛 제단화입니다. 옷 장식을 줄이고 빛과 그림자로 몸의 부피를 살려, 중세 그림에서 르네상스로 넘어가는 첫걸음을 보여 줍니다. 같은 방의 치마부에 작품과 나란히 비교해 보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/uffizi-10.jpg",
+       "credit": "Giotto, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg"
       }
      ],
      "stories": [
@@ -1868,15 +1924,17 @@
        "title": "다리 위 보석상 거리",
        "sub": "16세기부터 이어진 금세공 전통",
        "text": "작은 상점들이 다리 양쪽 난간에 매달리듯 붙어 있습니다. 밤에 셔터를 내리면 나무 상자들이 닫힌 모습이 됩니다. 다리 한가운데 트인 곳에서 아르노 강 풍경을 감상하세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ponte-vecchio-1.jpg",
+       "credit": "Dennis G. Jarvis, CC BY-SA 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Italy-0975_-_Ponte_Vecchio_(5195662267).jpg"
       },
       {
        "title": "바사리 회랑",
        "sub": "2024년 12월 21일 재개방",
        "text": "2016년 안전 공사로 닫혔다가 약 1,000만 유로를 들인 복원을 마치고 2024년 12월 21일 다시 열렸습니다. 우피치에서 들어가 베키오 다리 위를 건너고 산타 펠리치타 성당을 지나 보볼리 정원으로 나옵니다. 나무 틀 창문으로 강과 도시가 내다보입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/ponte-vecchio-2.jpg",
+       "credit": "Diomidis Spinellis, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Inside_view_of_the_Vasari_Corridor_(corridoio_vasariano)_in_Florence,_Italy_(1).jpg"
       }
      ],
      "stories": [
@@ -1933,22 +1991,25 @@
        "title": "광장의 다비드 복제상",
        "sub": "원래 자리를 지키는 복제품",
        "text": "미켈란젤로의 다비드는 1504년 바로 이 팔라초 베키오 입구 앞에 세워졌습니다. 원본은 1873년 아카데미아 미술관으로 옮겨졌고, 1910년부터 복제상이 그 자리를 지키고 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/signoria-1.jpg",
+       "credit": "Peter K Burian, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Replica_of_David,_Piazza_della_Signoria,_Florence.jpg"
       },
       {
        "title": "첼리니의 페르세우스",
        "sub": "로자 데이 란치 · 1545~1554",
        "text": "메두사의 머리를 높이 든 청동상입니다. 우피치에서 카라바조의 메두사를 본 뒤 여기서 같은 신화를 조각으로 다시 만나 보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/signoria-2.jpg",
+       "credit": "Bradley Weber, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Benvenuto_Cellini_%E2%80%93_Perseus_(cropped).jpg"
       },
       {
        "title": "500인의 방",
        "sub": "Salone dei Cinquecento",
        "text": "1494년 사보나롤라의 대평의회를 위해 만들어지고 바사리가 넓힌 거대한 홀입니다. 레오나르도의 「앙기아리 전투」와 미켈란젤로의 「카시나 전투」가 이 방을 위해 기획되었지만 끝내 완성되지 못하고 사라졌습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/signoria-3.jpg",
+       "credit": "Eusebius, CC BY 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Palazzo_Vecchio_-_grand_hall.jpg"
       }
      ],
      "stories": [
@@ -2004,15 +2065,17 @@
        "title": "미완성 노예상들",
        "sub": "Prigioni · 미켈란젤로",
        "text": "다비드 주변에는 돌 속에서 몸부림치며 빠져나오려는 듯한 미완성 조각 4점이 서 있습니다. 미켈란젤로가 대리석을 어떻게 깎아 나갔는지 그대로 볼 수 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/accademia-fi-2.jpg",
+       "credit": "Miguel Hermoso Cuesta, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Academia_esclavo_joven_01.JPG"
       },
       {
        "title": "악기 컬렉션",
        "sub": "스트라디바리, 아마티, 크리스토포리",
        "text": "2001년 문을 연 악기 전시실에는 스트라디바리와 아마티의 현악기, 피아노를 발명한 크리스토포리의 악기가 있습니다.",
        "img": "",
-       "credit": ""
+       "credit": "",
+       "link": "https://www.google.com/search?tbm=isch&q=Galleria%20dell%27Accademia%20Firenze%20museo%20degli%20strumenti%20musicali"
       }
      ],
      "stories": [
@@ -2065,15 +2128,17 @@
        "title": "피렌체 파노라마",
        "sub": "두오모, 베키오 다리, 팔라초 베키오가 한눈에",
        "text": "두오모의 돔과 종탑, 팔라초 베키오의 탑, 아르노 강의 다리들이 한 장면에 들어옵니다. 신혼여행 사진을 찍기 가장 좋은 곳입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/michelangelo-1.jpg",
+       "credit": "Txllxt TxllxT, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazzale_Michelangelo_1865_by_Giuseppe_Poggi_-_View_NW_towards_il_Duomo.jpg"
       },
       {
        "title": "산 미니아토 알 몬테",
        "sub": "이탈리아에서 가장 경치 좋은 성당 중 하나",
        "text": "흰색과 녹색 대리석 정면은 직물 상인 길드가 비용을 댔습니다. 내부의 1207년 바닥 모자이크와 1297년 제단 모자이크를 보세요. 성당 앞 계단에서 보는 전망은 광장보다 한적합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/michelangelo-2.jpg",
+       "credit": "Bradley Weber, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte.jpg"
       }
      ],
      "stories": [
@@ -2113,22 +2178,25 @@
        "title": "위인들의 무덤",
        "sub": "미켈란젤로 · 갈릴레이 · 마키아벨리 · 로시니",
        "text": "본당 양쪽 벽을 따라 이탈리아 역사를 만든 인물들의 무덤과 기념비가 이어집니다. 피렌체 출신 미켈란젤로와 교회와 갈등했던 갈릴레이가 같은 성당에 잠들어 있다는 점이 흥미롭습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/santa-croce-1.jpg",
+       "credit": "Rufus46, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Grab_Michelangelo_Buonarroti_Santa_Croce_Florenz-1.jpg"
       },
       {
        "title": "조토의 프레스코",
        "sub": "바르디·페루치 예배당",
        "text": "제단 쪽 예배당에 조토와 제자들이 그린 프레스코가 남아 있습니다. 우피치에서 본 조토의 마에스타와 비교해 보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/santa-croce-2.jpg",
+       "credit": "gaspa, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Santa_croce,_cappella_bardi_00.jpg"
       },
       {
        "title": "단테 기념 묘",
        "sub": "비어 있는 무덤",
        "text": "피렌체에서 추방된 단테는 끝내 고향에 돌아오지 못했습니다. 피렌체는 그를 기리는 기념 묘를 세웠지만 유해는 라벤나에 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/santa-croce-3.jpg",
+       "credit": "Richard Mortel, CC BY 2.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Cenotaph_of_Dante%3B_Basilica_of_Santa_Croce,_Florence.jpg"
       }
      ],
      "stories": [
@@ -2176,22 +2244,25 @@
        "title": "마사초의 「성 삼위일체」",
        "sub": "Trinità · 마사초",
        "text": "선원근법을 쓴 최초의 대형 르네상스 회화로 꼽힙니다. 평평한 벽에 그린 그림인데 안쪽으로 깊은 예배당이 있는 것처럼 보입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/smn-1.jpg",
+       "credit": "Masaccio, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Masaccio,_trinit%C3%A0.jpg"
       },
       {
        "title": "조토의 십자가",
        "sub": "본당 중앙에 걸린 십자가",
        "text": "본당 한가운데 매달린 거대한 십자가입니다. 고통받는 인간 예수의 몸을 사실적으로 표현했습니다. 곤디 예배당의 브루넬레스키 십자가와 비교해 보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/smn-2.jpg",
+       "credit": "Giotto, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Giotto._the-crucifix-1290-1300_Florence,_Santa_Maria_Novella.jpg"
       },
       {
        "title": "토르나부오니 예배당",
        "sub": "도메니코 기를란다요의 프레스코",
        "text": "주 제단 뒤 예배당 벽 전체가 성모와 세례 요한의 이야기로 채워져 있습니다. 성경 장면 속 인물들이 15세기 피렌체 사람들의 옷을 입고 있어 당시 생활상을 엿볼 수 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/smn-3.jpg",
+       "credit": "Sailko, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Cappella_tornabuoni_smn,_00.JPG"
       }
      ],
      "stories": [
@@ -2234,22 +2305,25 @@
        "title": "1층 시장",
        "sub": "토스카나 식재료 시장",
        "text": "고기, 생선, 치즈, 햄, 올리브유 가게가 모여 있습니다. 1872년부터 시장 상인들에게 음식을 팔아 온 ‘네르보네’는 람프레도토 샌드위치로 유명합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/mercato-1.jpg",
+       "credit": "Warburg, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:FI_mercato_01.JPG"
       },
       {
        "title": "2층 푸드홀",
        "sub": "매일 늦게까지",
        "text": "파스타, 피자, 젤라토 등 여러 가게가 모인 푸드코트입니다. 대부분 23시 전후까지 열어 가볍게 먹기 좋습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/mercato-2.jpg",
+       "credit": "Sailko, CC BY 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Mercato_centrale,_fi,_primo_piano_02.JPG"
       },
       {
        "title": "산 로렌초 가죽 시장",
        "sub": "시장 주변 노점",
        "text": "메르카토 첸트랄레 주변 거리에는 가죽 제품 노점이 늘어서 있습니다. 가격은 흥정이 기본입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/mercato-3.jpg",
+       "credit": "Freepenguin, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Mercato_di_San_Lorenzo_(Florence).JPG"
       }
      ],
      "stories": [
@@ -2306,22 +2380,25 @@
        "title": "팔라티나 미술관",
        "sub": "1층(유럽식) · 대공의 회화 컬렉션",
        "text": "메디치 가문이 모은 회화가 궁전 방마다 빽빽하게 걸려 있습니다. 왕실 아파트에서는 사보이아 왕가가 살던 화려한 방을 볼 수 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/pitti-1.jpg",
+       "credit": "Zairon, CC BY 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Firenze_Palazzo_Pitti_Interno_Sala_di_Marte_Soffitto_1.jpg"
       },
       {
        "title": "부온탈렌티 동굴",
        "sub": "Grotta del Buontalenti",
        "text": "베르나르도 부온탈렌티가 만든 정원의 대표 동굴입니다. 종유석처럼 꾸민 벽 속에 조각이 숨어 있는 환상적인 공간입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/pitti-2.jpg",
+       "credit": "Yair Haklai, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Grotta_del_Buontalenti.jpg"
       },
       {
        "title": "카페하우스",
        "sub": "18세기 로코코 정자",
        "text": "토스카나에서 보기 드문 로코코 양식 정자입니다. 정원 언덕 위에서 피렌체 시내를 내려다볼 수 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/pitti-3.jpg",
+       "credit": "Sailko, CC BY 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Boboli,_la_kaffeehaus_e_panorama_di_firenze,_00.jpg"
       }
      ],
      "stories": [
@@ -2409,15 +2486,17 @@
        "title": "벨베데레의 아폴론",
        "sub": "Apollo del Belvedere · 기원전 330~320년경 레오카레스의 청동상을 2세기 중반 로마에서 대리석으로 복제 · 피오-클레멘티노 팔각 정원",
        "text": "활을 막 쏜 순간의 아폴론입니다. 18세기 미술사가 빙켈만이 ‘고귀한 단순함과 고요한 위대함’이라 칭송해 고전미의 기준이 되었습니다. 1798년 나폴레옹이 루브르로 가져갔다가 1815년 이후 돌아왔습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/vaticani-2.jpg",
+       "credit": "Marie-Lan Nguyen, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Pio-Clementino_Inv1015.jpg"
       },
       {
        "title": "벨베데레 토르소",
        "sub": "Torso del Belvedere · 아테네의 아폴로니오스(네스토르의 아들) 서명 · 기원전 1세기~기원후 1세기 · 피오-클레멘티노",
        "text": "머리와 팔다리가 없는 몸통 조각입니다. 율리우스 2세가 팔다리를 복원해 달라고 하자 미켈란젤로가 ‘손대기엔 너무 아름답다’며 거절했다는 전설이 있습니다. 시스티나 천장의 예언자들과 최후의 심판 속 바르톨로메오의 몸에 이 토르소의 영향이 보입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/vaticani-3.jpg",
+       "credit": "Yair Haklai, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Belvedere_Torso-Vatican_Museums.jpg"
       },
       {
        "title": "지도의 회랑",
@@ -2439,15 +2518,17 @@
        "title": "회화관 대표작",
        "sub": "Pinacoteca Vaticana · 1932년 개관",
        "text": "라파엘로의 마지막 대작 「그리스도의 변용」, 카라바조의 「그리스도의 매장」, 레오나르도의 미완성작 「광야의 성 히에로니무스」, 조토의 「스테파네스키 세폭화」가 있습니다. 가이드 투어 동선에 빠질 수 있으니 원하면 미리 요청하세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/vaticani-6.jpg",
+       "credit": "Raphael, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg"
       },
       {
        "title": "나선형 계단",
        "sub": "Scala del Bramante · 주세페 모모 설계 · 1932년",
        "text": "흔히 ‘브라만테 계단’이라 부르는 출구의 이중 나선 계단은 1932년 주세페 모모가 설계한 현대 계단입니다. 오르는 사람과 내려가는 사람이 마주치지 않는 구조입니다. 1505년 브라만테가 만든 원조 계단은 따로 있으며 일반 동선에서는 보기 어렵습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/vaticani-7.jpg",
+       "credit": "Colin, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Vatican_Museums_Spiral_Staircase_Looking_Up_2012.jpg"
       }
      ],
      "stories": [
@@ -2531,15 +2612,17 @@
        "title": "천장 전체 구성",
        "sub": "Volta della Cappella Sistina · 1508~1512년",
        "text": "천장 중앙에는 천지창조부터 노아 이야기까지 9장면이 이어지고, 가장자리에는 예언자와 무녀들이 앉아 있습니다. 입구 쪽에서 제단 쪽으로 걸으며 보면 이야기 순서와 반대로 보게 되니 가이드 설명을 듣고 방향을 잡으세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sistina-3.jpg",
+       "credit": "Antoine Taveneaux, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Sistine_Chapel_ceiling_02_(brightened).jpg"
       },
       {
        "title": "콘클라베 굴뚝",
        "sub": "Comignolo della Cappella Sistina",
        "text": "교황 선출 투표 용지를 태우는 굴뚝은 평소에는 없고 콘클라베 때만 지붕에 설치됩니다. 검은 연기는 미선출, 흰 연기는 새 교황 선출을 뜻합니다. 성 베드로 광장에서 시스티나 성당 지붕 위치를 확인해 보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/sistina-4.jpg",
+       "credit": "David Lees, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:White_smoke_from_Sistine_Chapel.jpg"
       }
      ],
      "stories": [
@@ -2601,22 +2684,25 @@
        "title": "베르니니의 발다키노",
        "sub": "Baldacchino di San Pietro · 베르니니 · 1623~1634년 · 중앙 제대",
        "text": "베드로 무덤 바로 위, 돔 아래에 선 높이 28.74m의 청동 천개입니다. 꽈배기처럼 꼬인 네 기둥을 따라 교황 우르바노 8세 가문(바르베리니)의 상징인 벌이 곳곳에 붙어 있으니 찾아보세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/san-pietro-2.jpg",
+       "credit": "Jebulon, CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Baldaquin_Bernin_Saint-Pierre_Vatican.jpg"
       },
       {
        "title": "광장의 비밀 원판",
        "sub": "Colonnato del Bernini",
        "text": "오벨리스크와 분수 사이 바닥에 둥근 돌판이 있습니다. 그 위에 서서 회랑을 보면 4줄 기둥이 한 줄로 겹쳐 보입니다.",
        "img": "",
-       "credit": ""
+       "credit": "",
+       "link": "https://www.google.com/search?tbm=isch&q=Centro%20del%20Colonnato%20piazza%20San%20Pietro%20disco"
       },
       {
        "title": "돔 오르기",
        "sub": "Cupola",
        "text": "총 551계단을 오르면 로마 전경과 광장의 열쇠 모양이 한눈에 보입니다. 테라스까지 엘리베이터를 이용하면 계단이 줄어듭니다. 마지막 구간은 좁고 기울어진 통로라 체력이 필요합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/san-pietro-4.jpg",
+       "credit": "Diliff, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:St_Peter's_Square,_Vatican_City_-_April_2007.jpg"
       }
      ],
      "stories": [
@@ -2678,22 +2764,25 @@
        "title": "벨라리움 (차양)",
        "sub": "Velarium",
        "text": "꼭대기 외벽에 튀어나온 돌 받침들은 거대한 천 차양을 걸던 240개의 기둥을 받치던 자리입니다. 햇빛과 비를 막는 개폐식 지붕이었습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/colosseo-1.jpg",
+       "credit": "Jean-Léon Gérôme, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Ave_Caesar_Morituri_te_Salutant_(G%C3%A9r%C3%B4me)_01.jpg"
       },
       {
        "title": "히포게움 (지하 구조)",
        "sub": "Ipogeo",
        "text": "도미티아누스 황제 때 만든 2층 지하 통로입니다. 맹수 우리와 승강기가 있어 경기장 바닥으로 동물과 무대 장치를 깜짝 등장시켰습니다. 외관만 보는 일정이라면 사진으로 구조를 미리 알아 두세요.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/colosseo-2.jpg",
+       "credit": "Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Hypogeum_of_the_Colosseum_seen_from_above,_Rome.jpg"
       },
       {
        "title": "벽의 구멍들",
        "sub": "Fori nelle pietre",
        "text": "외벽 곳곳의 움푹 팬 구멍은 중세에 돌을 고정하던 쇠 꺾쇠를 빼내 가면서 생긴 흔적입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/colosseo-3.jpg",
+       "credit": "FeaturedPics, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
       }
      ],
      "stories": [
@@ -2741,22 +2830,25 @@
        "title": "카이사르 신전 터",
        "sub": "Tempio del Divo Giulio",
        "text": "기원전 44년 암살된 율리우스 카이사르의 시신을 화장한 자리에 아우구스투스가 세운 신전 터입니다. 지금도 꽃을 놓고 가는 사람들이 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/foro-1.jpg",
+       "credit": "Wknight94, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Temple_of_Caesar_3.jpg"
       },
       {
        "title": "개선문 두 개",
        "sub": "Arco di Settimio Severo · Arco di Tito",
        "text": "203년에 세운 셉티미우스 세베루스 개선문과, 예루살렘 정복을 기념한 티투스 개선문이 포로 양 끝에 서 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/foro-2.jpg",
+       "credit": "A. Hunter Wright, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Arch_of_Septimius_Severus_East.jpg"
       },
       {
        "title": "베스타 신전과 원로원",
        "sub": "Tempio di Vesta · Curia Iulia",
        "text": "꺼지지 않는 성화를 지키던 베스타 무녀들의 신전과, 카이사르가 지은 원로원 건물(쿠리아)이 남아 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/foro-3.jpg",
+       "credit": "Wknight94, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Temple_of_Vesta_(Rome).jpg"
       }
      ],
      "stories": [
@@ -2812,8 +2904,9 @@
        "title": "라파엘로의 무덤",
        "sub": "Tomba di Raffaello",
        "text": "아테네 학당을 그린 라파엘로가 이곳에 묻혀 있습니다. 이탈리아 국왕 비토리오 에마누엘레 2세, 움베르토 1세와 마르게리타 왕비의 무덤도 있습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/pantheon-2.jpg",
+       "credit": "Ank Kumar, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:The_tomb_of_Raphael_in_the_Pantheon_in_Rome,_Italy_(Ank_Kumar)_02.jpg"
       }
      ],
      "stories": [
@@ -2870,8 +2963,9 @@
        "title": "오케아노스와 두 해마",
        "sub": "Oceano · 피에트로 브라치",
        "text": "한 마리는 사납게, 한 마리는 얌전하게 조각된 해마는 바다의 거친 모습과 잔잔한 모습을 상징합니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/trevi-2.jpg",
+       "credit": "Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Statue_of_Oceanus_by_Pietro_Bracci,_Trevi_Fountain,_Rome.jpg"
       }
      ],
      "stories": [
@@ -2914,15 +3008,17 @@
        "title": "바르카차 분수",
        "sub": "Fontana della Barcaccia · 피에트로 베르니니(잔 로렌초 베르니니의 아버지) · 1627~1629년",
        "text": "계단 아래 반쯤 가라앉은 낡은 배 모양 분수입니다. 수압이 낮은 곳이라 물을 뿜는 대신 배에서 물이 넘치는 디자인을 택했습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/spagna-1.jpg",
+       "credit": "John Samuel, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Fontana_della_Barcaccia,_Rome.jpg"
       },
       {
        "title": "영화 속 계단",
        "sub": "Vacanze romane",
        "text": "「로마의 휴일」(1953)에서 오드리 헵번이 젤라토를 먹던 곳으로 유명합니다. 하지만 지금은 계단에 앉아 무언가를 먹는 것 자체가 금지입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/spagna-2.jpg",
+       "credit": "Arnaud 25, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_(Rome)_0004.jpg"
       }
      ],
      "stories": [
@@ -2962,15 +3058,17 @@
        "title": "4대강 분수",
        "sub": "Fontana dei Quattro Fiumi · 베르니니 · 1651년 공개",
        "text": "나일강(아프리카), 도나우강(유럽), 갠지스강(아시아), 라플라타강(아메리카)을 상징하는 네 거인이 오벨리스크를 받치고 있습니다. 교황의 권위가 네 대륙에 퍼졌음을 뜻합니다. 꼭대기 오벨리스크는 막센티우스 경기장에서 조각난 채 옮겨 온 것입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/navona-1.jpg",
+       "credit": "Wolfgang Moroder, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Obelisco_Fontana_dei_Fiumi_Piazza_Navona_Roma.jpg"
       },
       {
        "title": "베파나 축제 시장",
        "sub": "Festa di Piazza Navona",
        "text": "2026~2027 시즌은 2026년 12월 5일부터 2027년 1월 6일까지 열립니다. 회전목마, 크리스마스 장식, 사탕 노점이 광장을 채웁니다. 1월 6일이 축제 마지막 날이라 가장 붐빕니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/navona-2.jpg",
+       "credit": "Nicholas Gemini, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Roma)_-_Mercato_Natalizio_01.JPG"
       }
      ],
      "stories": [
@@ -3015,15 +3113,17 @@
        "title": "꼭대기의 대천사 미카엘",
        "sub": "Angelo · 590년 전설",
        "text": "590년 흑사병이 돌 때 대천사 미카엘이 이 건물 위에서 칼을 칼집에 넣는 모습이 보였고 곧 역병이 끝났다는 전설에서 ‘천사의 성’이라는 이름이 생겼습니다. 옥상 테라스에서 바티칸과 테베레강 전망이 뛰어납니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/santangelo-1.jpg",
+       "credit": "Jean-Pol GRANDMONT, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Archange_saint_Michel_-_Castel_Sant'Angelo.jpg"
       },
       {
        "title": "산탄젤로 다리",
        "sub": "Ponte Sant'Angelo",
        "text": "성으로 이어지는 다리 위에 베르니니 공방이 만든 천사상들이 줄지어 서 있습니다. 해 질 녘 산책 코스로 아름답습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/santangelo-2.jpg",
+       "credit": "Jebulon, CC0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Sant'Angelo_bridge,_dusk,_Rome,_Italy.jpg"
       }
      ],
      "stories": [
@@ -3066,15 +3166,17 @@
        "title": "산타 마리아 인 트라스테베레 성당",
        "sub": "Santa Maria in Trastevere",
        "text": "로마에서 가장 오래된 성당 가운데 하나입니다. 정면과 제단 위의 금빛 모자이크가 저녁 조명에 특히 아름답습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/trastevere-1.jpg",
+       "credit": "NateBergin, CC BY 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:01_Santa_Maria_in_Trastevere_Facade.jpg"
       },
       {
        "title": "산타 체칠리아 인 트라스테베레",
        "sub": "Santa Cecilia in Trastevere",
        "text": "음악의 수호성인 체칠리아에게 바친 오래된 성당으로, 관광객이 적어 조용히 둘러보기 좋습니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/trastevere-2.jpg",
+       "credit": "Rita batacchi, CC BY-SA 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Roma_-_Basilica_di_Santa_Cecilia_in_Trastevere_-_2023-09-10_22-00-42_001.JPG"
       }
      ],
      "stories": [
@@ -3122,22 +3224,25 @@
        "title": "5세기 모자이크",
        "sub": "Mosaici paleocristiani",
        "text": "본당 벽과 개선 아치의 모자이크는 고대 말기 성모 마리아를 표현한 가장 오래된 작품들 가운데 하나입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/maggiore-1.jpg",
+       "credit": "Sailko, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Santa_maria_maggiore,_mosaici_navata_01.JPG"
       },
       {
        "title": "살루스 포풀리 로마니 성화",
        "sub": "Salus Populi Romani · 보르게세 경당",
        "text": "‘로마 시민의 구원’이라는 이름의 성모 성화로, 로마 사람들이 가장 아끼는 성화입니다. 프란치스코 교황이 해외 순방 전후마다 찾아와 기도한 곳입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/maggiore-2.jpg",
+       "credit": "LossRom, Public domain, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Salus_Populi_Romani_after_restoration.jpg"
       },
       {
        "title": "베르니니의 무덤과 종탑",
        "sub": "Tomba di Bernini · Campanile",
        "text": "바로크의 거장 베르니니가 이곳에 소박하게 묻혀 있습니다. 14세기 종탑은 높이 약 75m로 로마에서 가장 높은 종탑입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/maggiore-3.jpg",
+       "credit": "Joseolgon, CC BY 4.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Santa_Maria_Maggiore_Tomb_of_Gianlorenzo_Bernini.jpg"
       }
      ],
      "stories": [
@@ -3173,14 +3278,16 @@
        "sub": "Terrazza delle Quadrighe",
        "text": "2007년 설치된 엘리베이터로 옥상에 오르면 콜로세움과 포로 로마노, 로마 시내가 360도로 보입니다. 196계단으로 테라스까지 걸어 오를 수도 있습니다.",
        "img": "",
-       "credit": ""
+       "credit": "",
+       "link": "https://www.google.com/search?tbm=isch&q=Terrazza%20delle%20Quadrighe%20Vittoriano%20vista%20panorama"
       },
       {
        "title": "베네치아 광장",
        "sub": "Piazza Venezia",
        "text": "비토리아노 바로 앞, 로마 주요 도로가 모이는 교통의 중심 광장입니다. 투어 차량이 지나가며 비토리아노 정면을 가장 넓게 볼 수 있는 곳입니다.",
-       "img": "",
-       "credit": ""
+       "img": "img/know/vittoriano-2.jpg",
+       "credit": "Max Ryazanov, CC BY-SA 3.0, via Wikimedia Commons",
+       "credit_u": "https://commons.wikimedia.org/wiki/File:Vittoriano_Altare_della_Patria_2013-09-16.jpg"
       }
      ],
      "stories": [
