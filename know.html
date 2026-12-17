@@ -83,6 +83,12 @@
   .lab p { font-size: 0.93rem; line-height: 1.65; margin: 0; }
   .lab .cap-credit { padding: 6px 14px 0; overflow-wrap: anywhere; }
 
+  /* 우리 메모(포스트잇) */
+  .memo { position: relative; display: inline-block; max-width: min(30em, calc(100% - 12px)); margin: 22px 0 4px 6px; padding: 16px 18px 14px; background: #FFF3A8; color: #3B3418; font-size: 0.98rem; line-height: 1.6; transform: rotate(-1.2deg); box-shadow: 0 1px 1px rgba(0,0,0,0.08), 0 6px 12px -6px rgba(0,0,0,0.25); }
+  .memo::before { content: ""; position: absolute; top: -9px; left: 50%; width: 64px; height: 18px; margin-left: -32px; background: rgba(255,255,255,0.55); box-shadow: 0 0 0 1px rgba(0,0,0,0.04); transform: rotate(2deg); }
+  .memo b { display: block; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.04em; color: #8A7618; margin-bottom: 2px; }
+  @media print { .memo { transform: none; box-shadow: none; border: 1px solid #ccc; } }
+
   /* 이야기 */
   .stories { margin: 0; padding: 0; list-style: none; }
   .stories li { font-family: var(--serif); line-height: 1.85; padding: 4px 0 4px 18px; border-left: 3px solid var(--c); margin: 0 0 14px; max-width: 38em; }
@@ -136,6 +142,7 @@ function sightHtml(s) {
     (s.when ? '<span class="when">' + esc(s.when) + "</span>" : "");
   if (s.photo) h += '<figure class="s-photo"><img src="' + esc(s.photo) + '" alt="' + esc(s.name) + '" loading="lazy"></figure>';
   if (s.history && s.history.length) h += '<div class="history">' + s.history.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>";
+  if (s.memo) h += '<aside class="memo" aria-label="우리 메모"><b>📌 우리 메모</b>' + esc(s.memo) + "</aside>";
   if (s.highlights && s.highlights.length) {
     h += "<h3>꼭 볼 것</h3><div class=\"labels\">" + s.highlights.map(function (x) {
       return '<div class="lab">' + (x.img ? '<img src="' + esc(x.img) + '" alt="' + esc(x.title) + '" loading="lazy">' : (x.link ? '<a class="pic-link" href="' + esc(x.link) + '" target="_blank" rel="noopener">사진 보기<small>인터넷 연결 필요</small></a>' : "")) +
